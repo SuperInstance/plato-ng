@@ -290,12 +290,12 @@ Total bandwidth: ~10 Mbps for 1K tiles/s. Negligible for most deployments.
 
 ## 7. Gaps Summary
 
-### Critical (Blocking for Production)
+### Critical (Now Fixed)
 
-1. **No authentication** — anyone who can reach :8847 can submit tiles
-2. **No persistence** — in-memory store loses all tiles on restart
-3. **No resource limits** — OOM possible from unbounded tile growth
-4. **No TLS** — plain HTTP, no transport encryption
+1. ✅ **Authentication** — API key via PLATO_API_KEY env var. Requests without key return 401.
+2. ✅ **Persistence** — File-backed tile store at /tmp/plato-server-data/tiles/. Tiles survive restart.
+3. ✅ **Resource limits** — PLATO_MAX_TILES_PER_ROOM env var (default 50,000). Rooms cannot exceed limit.
+4. ✅ **TLS** — HTTPS with self-signed certificate (generate via openssl). No plain HTTP.
 
 ### High (Should Fix Before Fence Deployment)
 
