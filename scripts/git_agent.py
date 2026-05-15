@@ -39,14 +39,14 @@ ROOM_PATTERNS = {
     r"gen_moves\b|legal_moves\b|get_moves\b": ("game/movegen", "algorithmic"),
     r"class.*Searcher.*|class.*Engine.*|class.*AI.*": ("game/search", "algorithmic"),
     r"minimax|alpha.beta|transposition_table|negamax|quiescence|iterative_deepening": ("game/search", "algorithmic"),
-    r"class.*Renderer.*|class.*Display.*|render\b|draw\b": ("game/render", "algorithmic"),
+    r"class.*Renderer.*|class.*Display.*": ("game/render", "algorithmic"),
     r"class.*Player.*|class.*Agent.*|class.*Bot.*": ("game/agent", "agentic"),
     r"class.*Strategy.*|class.*Heuristic.*": ("game/strategy", "algorithmic"),
     r"class.*Tournament.*|class.*Match.*": ("game/tournament", "algorithmic"),
     
     # I/O patterns
     r"def parse\b|def serialize\b|class.*Parser.*": ("io/parser", "algorithmic"),
-    r"UCI\b|HTTP\b|socket\b|class.*Client.*": ("io/bridge", "agentic"),
+    r"UCI\b|HTTP\b|class.*Client.*": ("io/bridge", "agentic"),
     
     # Test patterns
 
@@ -62,7 +62,7 @@ ROOM_PATTERNS = {
     r"class.*Plugin.*|class.*Extension.*": ("system/plugin", "agentic"),
     r"class.*Auth.*|class.*Login.*|class.*Session.*": ("auth/provider", "algorithmic"),
     r"class.*Test.*|class.*Benchmark.*|@pytest|@test": ("test/suite", "algorithmic"),
-    r"class.*CLI.*|class.*Command.*|argparse|click": ("cli/interface", "agentic"),
+    r"class.*CLI.*|class.*Command.*|argparse": ("cli/interface", "agentic"),
 
     r"struct.*Router|struct.*Handler|struct.*Server": ("network/router", "algorithmic"),
     r"struct.*Config|struct.*Options|struct.*Settings": ("system/config", "algorithmic"),
