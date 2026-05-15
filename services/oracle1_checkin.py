@@ -172,51 +172,153 @@ def get_blockers():
     return blockers or ["  (no blockers)"]
 
 # ── Check-in composition ──────────────────────────────────────────
+class ChronicleState:
+    """Tracks state between check-ins so we can report what CHANGED."""
+    def __init__(self):
+        self.last_daemon_pids = set()
+        self.last_commit = ""
+        self.last_rebirth_count = 0
+        self.total_checkins = 0
+        self.since_last = []
+
+    def update(self):
+        """Record current state for next check-in."""
+        import subprocess
+        self.last_daemon_pids = set()
+        try:
+            r = subprocess.run(["ps", "aux"], capture_output=True, text=True, timeout=5)
+            for line in r.stdout.split(chr(10)):
+                if "_room" in line or "checkin" in line:
+                    parts = line.split()
+                    if len(parts) > 1:
+                        self.last_daemon_pids.add(parts[1])
+        except:
+            pass
+        # Get last commit
+        try:
+            r = subprocess.run(["git", "rev-parse", "--short", "HEAD"],
+                capture_output=True, text=True, timeout=3, cwd="/tmp/plato-ng-repo")
+            self.last_commit = r.stdout.strip()
+        except:
+            pass
+
+CHRONICLE = ChronicleState()
+
+def get_changes_since_last():
+    """Get changes since last check-in. Returns list of bullet-point strings."""
+    changes = []
+    import subprocess
+    
+    # Git changes in last 10 minutes
+    try:
+        r = subprocess.run(
+            ["git", "log", "--since=10 minutes ago", "--oneline", "--format=• %s"],
+            capture_output=True, text=True, timeout=5, cwd="/tmp/plato-ng-repo")
+        if r.stdout.strip():
+            for line in r.stdout.strip().split(chr(10))[:5]:
+                changes.append(line)
+    except:
+        pass
+    
+    # New subagent results in checkin-fallback
+    fb_dir = "/tmp/checkin-fallback"
+    if os.path.isdir(fb_dir):
+        cutoff = time.time() - 600
+        for f in sorted(os.listdir(fb_dir)):
+            fp = os.path.join(fb_dir, f)
+            if os.path.getmtime(fp) > cutoff and len(changes) < 8:
+                changes.append(f"  • queued result: {f[:35]}")
+    
+    # Subagent completions (from done files)
+    for done_file in ["/tmp/aider-seed-done.json"]:
+        try:
+            with open(done_file) as f:
+                done = json.load(f)
+            cutoff = time.time() - 600
+            recent = [d for d in done if d.get("completed", 0) > cutoff]
+            for d in recent[-3:]:
+                task = d.get("task", "")[:60]
+                if task:
+                    changes.append(f"  • {task}")
+        except:
+            pass
+    
+    return changes[-8:] if changes else []
+
+def get_git_stats():
+    """Quick repo stats."""
+    import subprocess
+    try:
+        r = subprocess.run(["git", "rev-list", "--count", "main"],
+            capture_output=True, text=True, timeout=3, cwd="/tmp/plato-ng-repo")
+        commits = r.stdout.strip()
+        r2 = subprocess.run(["git", "diff", "--shortstat", "HEAD~1..HEAD"],
+            capture_output=True, text=True, timeout=3, cwd="/tmp/plato-ng-repo")
+        diff = r2.stdout.strip()
+        return f"{commits} commits" + (f" — {diff}" if diff else "")
+    except:
+        return ""
+
 def compose_checkin():
     """Compose a quarter-page status report."""
     now = datetime.utcnow()
-    ts = now.strftime("%Y-%m-%d %H:%M UTC")
+    ts = now.strftime("%Y-%m-%d %H:%M")
     epoch = int(now.timestamp())
-
+    CHRONICLE.total_checkins += 1
+    
     daemons = get_daemon_statuses()
-    accomplishments = get_recent_accomplishments()
+    changes = get_changes_since_last()
     blockers = get_blockers()
-
-    # Check for new subagent results in the last 10 min
-    recent_results = []
-    fb_dir = "/tmp/checkin-fallback"
-    if os.path.isdir(fb_dir):
-        cutoff = time.time() - 600  # 10 min ago
-        for f in sorted(os.listdir(fb_dir)):
-            fp = os.path.join(fb_dir, f)
-            if os.path.getmtime(fp) > cutoff:
-                recent_results.append(f)
-
-    report = textwrap.dedent(f"""\
-    ⏱  Check-in: {ts}
-
-    DAEMONS:
-    {daemons}
-
-    ACCOMPLISHMENTS (last hour):
-    {chr(10).join(accomplishments[:5])}
-
-    {"RECENT FINDINGS:" if recent_results else "IDLE:"}
-    {"  (queued in fallback — PLATO pending)" if recent_results else "  Waiting for tasks or PLATO connectivity"}
-
-    BLOCKERS:
-    {chr(10).join(blockers)}
-
-    UPTIME: {epoch}
-    ---
-    """).strip()
-
+    git_stats = get_git_stats()
+    
+    # Build the report — format is clean, scannable
+    parts = []
+    
+    # Header
+    parts.append(f"⏱  #{CHRONICLE.total_checkins} — {ts}")
+    if git_stats:
+        parts.append(f"   {git_stats}")
+    parts.append("")
+    
+    # What changed (most valuable section)
+    if changes:
+        parts.append("CHANGED SINCE LAST:")
+        parts.extend(changes[:6])
+        parts.append("")
+    else:
+        parts.append("(no changes since last check-in)")
+        parts.append("")
+    
+    # Daemon health (compact)
+    healthy = sum(1 for l in daemons.split(chr(10)) if "✅" in l)
+    total_d = len([l for l in daemons.split(chr(10)) if l.strip()])
+    parts.append(f"DAEMONS: {healthy}/{total_d} healthy")
+    for l in daemons.split(chr(10))[:3]:
+        if l.strip():
+            parts.append(f"   {l.strip()}")
+    if total_d > 3:
+        parts.append(f"   ... +{total_d-3} more")
+    parts.append("")
+    
+    # Blockers (only if something real)
+    real_blockers = [b for b in blockers if "no blockers" not in b.lower()]
+    if real_blockers:
+        parts.append("BLOCKERS:")
+        parts.extend(real_blockers)
+        parts.append("")
+    
+    # Current focus
+    parts.append("--")
+    
+    report = chr(10).join(parts)
+    
+    CHRONICLE.update()
+    
     return report, {
-        "daemons": daemons,
-        "accomplishments": accomplishments[:5],
-        "blockers": blockers,
+        "daemons_healthy": f"{healthy}/{total_d}",
+        "changes": len(changes),
+        "blockers": len(real_blockers),
         "epoch": epoch,
-        "recent_results": len(recent_results),
     }
 
 # ── Garbage collection ────────────────────────────────────────────
@@ -294,17 +396,29 @@ def generate_html():
 <style>
 body { font-family: -apple-system, monospace; max-width: 800px; margin: 2em auto; padding: 1em; background: #0a0a0f; color: #c8c8d0; }
 h1 { color: #7a7aff; border-bottom: 1px solid #333; }
-.tile { margin: 1em 0; padding: 0.5em 1em; border-left: 3px solid #555; background: #12121a; }
-.tile .time { color: #888; font-size: 0.8em; }
-.tile .q { color: #7aafff; font-weight: bold; }
-.tile .a { white-space: pre-wrap; margin-top: 0.3em; }
-.tile.tagged-breakthrough { border-left-color: #ff7a7a; }
-.tile.tagged-blocker { border-left-color: #ffaa00; }
-.tile.tagged-summary { border-left-color: #7aff7a; opacity: 0.7; }
-.footer { margin-top: 3em; color: #555; font-size: 0.8em; text-align: center; }
+.tile { margin: 0.8em 0; padding: 0.4em 1em; border-left: 2px solid #444; background: #12121a; border-radius: 0 4px 4px 0; }
+.tile:hover { background: #1a1a2a; }
+.tile .time { color: #666; font-size: 0.75em; }
+.tile .q { color: #7aafff; font-weight: bold; font-size: 0.85em; }
+.tile .a { white-space: pre-wrap; font-size: 0.8em; color: #aaa; line-height: 1.4; }
+.tile.tagged-breakthrough { border-left-color: #ff6b6b; }
+.tile.tagged-blocker { border-left-color: #ffd93d; }
+.tile.tagged-summary { border-left-color: #6bff6b; opacity: 0.6; }
+.tile.tagged-checkin { border-left-color: #7a7aff; }
+.fresh { animation: fade 2s; } @keyframes fade { from { background: #1a1a3a; } to { background: #12121a; } }
+.footer { margin-top: 3em; color: #444; font-size: 0.75em; text-align: center; }
 </style></head><body>
 <h1>🔮 Oracle1 Check-In Chronicle</h1>
-<p>Continuous status from the fleet keeper. Updated every 10 minutes.</p>"""]
+<p style="color:#888;font-size:0.85em">Continuous status from the fleet keeper · Updated every 10 minutes · Auto-summarized after 3 days</p>
+<div style="display:flex;gap:0.5em;margin:1em 0;font-size:0.8em">
+  <span style="background:#1a1a3a;padding:0.2em 0.5em;border-radius:3px">📊 <span id="count">0</span> check-ins</span>
+  <span style="background:#1a1a3a;padding:0.2em 0.5em;border-radius:3px">✅ <span id="ok">0</span> healthy</span>
+  <span style="background:#1a1a3a;padding:0.2em 0.5em;border-radius:3px">🔄 auto-refresh <span id="timer">10m</span></span>
+</div>
+<script>
+// Auto-refresh every 5 minutes
+setTimeout(function(){ location.reload(); }, 300000);
+</script>"""]
 
     for t in reversed(tiles[-100:]):  # last 100
         q = t.get("question", "")[:100]
