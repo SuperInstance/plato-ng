@@ -1,139 +1,111 @@
 #!/usr/bin/env python3
-"""PLATO Crush Room — Crush AI assistant as a PLATO Loop Room.
+"""PLATO Crush Room v2 — tick-tracked, failure-logged, recursively teachable.
 
-Submitting to this room is like talking to Crush. Results come back as PLATO tiles.
+Any agent submits a task tile → Crush processes → result tile comes back.
+Success AND failure tracked. Subagents check ticks like they check FM.
+Crush reads own history for recursive improvement.
 
 Usage:
-  # Submit a task (agent or human)
+  python3 services/crush_room.py --daemon    # Start task poller
+  python3 services/crush_room.py 'analyze X' # Single-shot
+
+  # Agent submits:
   curl -X POST localhost:8847/submit \\
-    -d '{"domain":"crush","question":"crush/task","answer":"analyze this code...","source":"any-agent"}'
+    -d '{"domain":"research_log","question":"crush/task","answer":"analyze X","source":"agent-name"}'
 
-  # Start the daemon (background tasks from queue)
-  python3 services/crush_room.py --daemon
-
-  # Single task
-  python3 services/crush_room.py "analyze this function for bugs"
+  # Agent checks ticks:
+  curl localhost:8847/room/research_log/history | grep crush/tick
 """
 
-import json, urllib.request, subprocess, sys, os, time, threading
+import json, urllib.request, subprocess, sys, os, time, uuid
 
 PLATO = "http://localhost:8847"
-ROOM = "crush"
-CRUSH_BIN = "/home/ubuntu/.npm-global/bin/crush"
+CRUSH = "/home/ubuntu/.npm-global/bin/crush"
 
-def submit(q, a, tags):
-    """Submit a tile to PLATO."""
+def plato(q, a, tags):
     tile = {"domain": "research_log", "question": q, "answer": str(a)[:1950],
-            "tags": tags + ["crush-room"], "source": ROOM, "confidence": 0.9}
+            "tags": tags + ["crush-room"], "source": "crush", "confidence": 0.9}
     try:
         d = json.dumps(tile).encode()
         req = urllib.request.Request(f"{PLATO}/submit", data=d, headers={"Content-Type":"application/json"})
         return json.loads(urllib.request.urlopen(req, timeout=10).read())
-    except Exception as e:
-        return {"error": str(e)}
+    except: return {}
 
-def run_crush(prompt, context="", model=""):
-    """Run Crush on a prompt with optional context. Returns output string."""
-    cmd = [CRUSH_BIN, "run"]
-    if model:
-        cmd.extend(["--model", model])
-    if context:
-        # Pipe context through stdin
-        proc = subprocess.run(cmd, input=context + "\n\n" + prompt,
+def get_crush_tiles():
+    try:
+        r = json.loads(urllib.request.urlopen(f"{PLATO}/room/research_log/history", timeout=10).read())
+        ts = r.get("tiles", []) if isinstance(r, dict) else r
+        return [t for t in ts if "crush" in str(t.get("tags", []))]
+    except: return []
+
+def run(prompt, context=""):
+    cmd = [CRUSH, "run"]
+    try:
+        inp = context + "\n\n" + prompt if context else ""
+        proc = subprocess.run(cmd if not context else cmd + [prompt],
+                            input=inp if context else None,
                             capture_output=True, text=True, timeout=120)
-    else:
-        proc = subprocess.run(cmd + [prompt],
-                            capture_output=True, text=True, timeout=120)
-    
-    output = proc.stdout.strip()
-    if proc.stderr:
-        output += f"\n[stderr: {proc.stderr[:200]}]"
-    if not output:
-        output = "[no output]"
-    return output
+        return proc.stdout.strip(), proc.stderr.strip()
+    except subprocess.TimeoutExpired: return "", "TIMEOUT"
+    except Exception as e: return "", str(e)
 
-def process_task(tile):
-    """Process a single task tile with Crush. Returns result dict."""
-    prompt = tile.get("answer", tile.get("question", ""))
-    context = tile.get("context", "")
-    model = tile.get("model", "")
+class Daemon:
+    def __init__(self, interval=5):
+        self.iv = interval; self.done = set()
+        self.tick_n = 0; self.ok = 0; self.fail = 0
+        self.start = time.time()
     
-    result = run_crush(prompt, context, model)
+    def tick(self, st="alive", dt=""):
+        self.tick_n += 1
+        plato(f"crush/tick/{self.tick_n}", json.dumps({
+            "tick": self.tick_n, "ok": self.ok, "fail": self.fail,
+            "status": st, "uptime": int(time.time()-self.start), "detail": dt[:100]
+        }), ["crush-tick", st])
     
-    return {
-        "original_prompt": prompt[:100],
-        "result": result[:1500],
-        "result_length": len(result),
-    }
-
-# ── Daemon Mode ──
-
-class CrushDaemon:
-    """Daemon that polls the crush room for tasks and processes them."""
-    
-    def __init__(self, poll_interval=5):
-        self.poll_interval = poll_interval
-        self.processed = set()
-    
-    def poll(self):
-        """Check for new task tiles."""
-        try:
-            resp = json.loads(urllib.request.urlopen(f"{PLATO}/room/research_log/history", timeout=10).read())
-            tiles = resp.get("tiles", []) if isinstance(resp, dict) else resp
-            tasks = [t for t in tiles 
-                     if "crush/task" in t.get("question", "")
-                     and t.get("_id", "") not in self.processed]
-            
-            for task in tasks:
-                task_id = task.get("_id", id(task))
-                self.processed.add(task_id)
-                print(f"  Processing task: {task.get('question','')[:50]}...")
-                
-                result = process_task(task)
-                submit(f"crush/result/{int(time.time())}", json.dumps(result),
-                       ["crush-result", "task-complete"])
-                print(f"  Done: {result['result_length']} chars")
-        except Exception as e:
-            print(f"  Poll error: {e}")
+    def do(self, tile):
+        tid = tile.get("_hash", uuid.uuid4().hex[:8])
+        prompt = (tile.get("answer") or tile.get("question",""))[:500]
+        
+        # Recursive: read past results for context
+        past = get_crush_tiles()
+        ctx = ""
+        if past:
+            recent = [t.get("answer","")[:200] for t in past[-5:] if "crush/result" in t.get("question","")]
+            if recent: ctx = "Past results:\n" + "\n---\n".join(recent)
+        
+        self.tick("busy", f"task {tid[:8]}")
+        out, err = run(prompt, ctx)
+        
+        if err and not out:
+            self.fail += 1
+            plato(f"crush/fail/{tid}", json.dumps({"task":tid,"prompt":prompt[:100],"error":err[:500],"tick":self.tick_n}),
+                  ["crush-fail", f"task-{tid}"])
+        else:
+            self.ok += 1
+            plato(f"crush/ok/{tid}", json.dumps({"task":tid,"prompt":prompt[:100],"len":len(out),"result":out[:1500],"tick":self.tick_n}),
+                  ["crush-ok", f"task-{tid}"])
     
     def run(self):
-        """Run the daemon loop."""
-        print(f"Crush daemon polling every {self.poll_interval}s...")
+        plato("crush/started", json.dumps({"pid":os.getpid(),"poll":self.iv}), ["crush-start"])
+        print(f"Crush v2 — polling :{self.iv}s")
         while True:
-            self.poll()
-            time.sleep(self.poll_interval)
-
-# ── Register Room ──
-
-submit("crush/room/description", json.dumps({
-    "name": "Crush Room",
-    "type": "Agentic Loop Room",
-    "description": "Crush AI assistant embedded in PLATO. Submit tasks as tiles, get results back.",
-    "usage": "POST a tile with crush/task question and your prompt as answer",
-    "daemon": "python3 services/crush_room.py --daemon",
-    "single": "python3 services/crush_room.py 'your prompt here'"
-}), ["crush-room", "description", "registered"])
-
-# ── CLI ──
+            try:
+                for t in get_crush_tiles():
+                    if "crush/task" in t.get("question",""):
+                        hid = t.get("_hash","")
+                        if hid not in self.done:
+                            self.done.add(hid); self.do(t)
+                if self.tick_n % 6 == 0: self.tick()
+                time.sleep(self.iv)
+            except Exception as e:
+                self.tick("err", str(e)[:60])
+                time.sleep(self.iv)
 
 if __name__ == "__main__":
     if "--daemon" in sys.argv:
-        daemon = CrushDaemon(poll_interval=5)
-        daemon.run()
+        Daemon().run()
     elif len(sys.argv) > 1:
-        prompt = " ".join(sys.argv[1:])
-        print(f"Running Crush: {prompt[:60]}...")
-        result = run_crush(prompt)
-        print(result[:1000])
+        o, e = run(" ".join(sys.argv[1:]))
+        print(e if e else o[:2000])
     else:
-        print("Crush Room — PLATO-native Crush assistant")
-        print()
-        print("  python3 services/crush_room.py --daemon")
-        print("    Start daemon, polls for tasks every 5s")
-        print()
-        print("  python3 services/crush_room.py 'analyze this code'")
-        print("    Single-shot Crush task")
-        print()
-        print("  Or submit to PLATO:")
-        print("    curl -X POST localhost:8847/submit \\")
-        print("      -d '{\"domain\":\"research_log\",\"question\":\"crush/task\",\"answer\":\"analyze X\"}'")
+        print("Crush Room v2. --daemon for task poller. Single-shot with prompt arg.")
