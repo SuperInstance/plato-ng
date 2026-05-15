@@ -201,21 +201,34 @@ class AgentTwin:
         valence = interaction.get("confidence", 0.5)
         self.crystal.crystallize(content, valence, tags=interaction.get("tags", []))
         
-        # Update spectral parameters based on interaction patterns
+        # Update spectral parameters via EMA (exponential moving average)
         # Gamma (consistency): similar choices increase gamma
-        # H (exploration): new choices increase H
+        # H (exploration): new choices increase H  
         # Tau (timing): faster responses increase tau
         choice = interaction.get("choice", "")
         timing = interaction.get("timing", 1.0)
+        alpha = 0.3  # EMA decay factor
         
-        # Simple heuristic: first interaction sets baseline
         if self.interaction_count == 1:
+            # First interaction sets baseline
             self.gamma = 0.3
             self.H = 0.7
             self.tau = 1.0 / (1.0 + timing)
         else:
-            # These would be more sophisticated in production
-            pass
+            # EMA update with adaptive alpha
+            # Gamma increases when choice repeats previous
+            if self.interactions and choice == self.interactions[-1].get("choice", ""):
+                self.gamma = (1 - alpha) * self.gamma + alpha * 0.8
+            else:
+                self.gamma = (1 - alpha) * self.gamma + alpha * 0.2
+            
+            # H increases with unique choice diversity
+            unique_ratio = len(set(i.get("choice", "") for i in self.interactions)) / max(1, self.interaction_count)
+            self.H = (1 - alpha) * self.H + alpha * unique_ratio
+            
+            # Tau: faster responses increase tau
+            tau_score = 1.0 / (1.0 + timing)
+            self.tau = (1 - alpha) * self.tau + alpha * tau_score
     
     def suggest(self, context: str) -> dict:
         """Suggest an action based on learned human patterns."""
