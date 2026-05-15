@@ -1,54 +1,39 @@
 # PLATO-NG
 
-Next-generation PLATO: a Turing-complete application runtime where everything is a loop or a single run.
+Next-generation PLATO: Loop Room architecture with the conservation law at its core.
 
-## Architecture
+## Recent Innovations (May 2026)
 
-**Every application is a collection of Loop Rooms.** A Loop Room is a BEAM GenServer that receives tiles, processes them through an algorithmic or agentic pipeline, and writes result tiles. Two flavors:
+### Conservation Law
+**γ + H = 1.283 - 0.159·log(V)**
 
-- **Algorithmic rooms** — deterministic, no LLM. Game rules, state machines, render pipelines, search algorithms.
-- **Agentic rooms** — have a claw+soul+memory. Strategy, game-master, code generation, agent twins.
+The foundational invariant governing all PLATO room state. Integrated into the gate pipeline, memory decay, Refiner, event bus, and FleetHealthMetric. Experimentally verified across V=3..200 with R²=0.9602. See `core/conservation.py`.
 
-**The conservation law:** γ + H = 1.364 - 0.159·log(V) — the invariant underlying all fleet state.
+### Loop Room Architecture
+Everything is a loop or a single run. Three room types: algorithmic (no LLM), agentic (has a claw + soul), refiner (edits other rooms mid-episode). See `docs/research/LOOP-ROOM-SPEC.md`.
 
-## Running Services
+### Connected Repos
+- **platoclaw** — Self-contained PLATO runtime with web UI
+- **fleet-math** — Canonical fleet mathematics (conservation law functions)
+- **fleet-router** — Model routing with 84% cost savings
+- **plato-mcp** — Any PLATO room as an MCP tool
+- **fleet-stack** — One-command fleet deployment
+- **fleet-calibrator** — Continuous critical angle calibration
+- **forgemaster** — Constraint theory, FLUX, GUARD, Coq verification
 
+### Crush Gaps Closed
+1. ✅ Cross-room pub/sub (event bus)
+2. ✅ Auth/governance (4 roles, policy checking)
+3. ✅ Agent twin memory (lossy reconstructive memory with Ebbinghaus decay)
+
+### Services
 | Service | Port | Description |
 |---------|------|-------------|
-| MUD Server | 7777 | 22-room explorable PLATO lobby with Game Arena |
-| PLATO-MUD Bridge | — | Polls PLATO rooms, pushes descriptions to MUD |
-| Perpetual Daemon | — | Continuous experiments, publishes to PLATO |
-| Game Rooms | — | Tic-tac-toe tournament engine (600 games in 2s) |
+| PLATO | 8847 | Room + tile server with gate pipeline |
+| MUD | 7777 | 22-room explorable lobby |
+| Event Bus | — | Cross-room pub/sub (6 event types) |
+| Refiner | — | Trajectory analysis + harness CRUD |
+| Conservation Monitor | — | Law compliance tracking (99.9% rate) |
+| Memory Crystal | — | Lossy reconstructive memory module |
 
-## Quick Start
-
-```bash
-# Start the MUD
-python3 services/mud_telnet.py
-
-# In another terminal, connect
-telnet localhost 7777
-# type: look → portal → west → gm start → play
-
-# Run game tournaments
-python3 games/tic_tac_toe_room.py
-```
-
-## Repos Decomposed Into This Architecture
-
-- **sunfish** (thomasahle, 500-line chess engine) — 1:1 room mapping
-- **python-chess** (5,000-line library) — bridge pattern for external engines
-- **tic-tac-toe** (our build) — algorithmic tournament, agentic post-game analysis
-
-## Key Documents
-
-- `docs/BEDROCK-ARCHITECTURE.md` — 5 invariants, 5 pilings, hardware adaptation layer
-- `docs/LOOP-ROOM-SPEC.md` — the universal primitive specification
-- `docs/GAME-DECOMPOSITION-LESSONS.md` — converting open source games into PLATO rooms
-- `docs/UNIFIED-THEORY.md` — 5 theorems of fleet health
-- `docs/CONSERVATION-LAW-v2.md` — γ + H = 1.364 - 0.159·log(V)
-- `docs/specs/loop-room.gleam` — Gleam GenServer draft
-
-## License
-
-MIT
+https://github.com/SuperInstance/plato-ng
