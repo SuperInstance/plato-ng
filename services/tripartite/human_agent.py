@@ -35,7 +35,7 @@ HUMAN_PROFILE = {
 class HumanAgent:
     """The Human Agent (γ) — knows the human deeply."""
     
-    def __init__(self, orchestrator):
+    def __init__(self, orchestrator, persisted_state: dict = None):
         self.orch = orchestrator
         self.room = ROOM
         self.profile = dict(HUMAN_PROFILE)
@@ -46,6 +46,13 @@ class HumanAgent:
         self._running = False
         self.score = 0.75
         self.score_history = []
+        
+        # Restore persisted state if available
+        if persisted_state:
+            self.score = persisted_state.get("score", self.score)
+            self.iteration = persisted_state.get("iteration", 0)
+            self.score_history = list(persisted_state.get("score_history", []))
+            self.profile = dict(persisted_state.get("profile", HUMAN_PROFILE))
     
     def current_score(self) -> float:
         return self.score

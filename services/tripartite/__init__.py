@@ -20,6 +20,8 @@ import sys, os, time, json, threading, uuid
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
+from .memory_bridge import MemoryBridge
+
 PLATO = "http://localhost:8847"
 
 def plato_post(room, question, answer, tags=None, source="tripartite"):
@@ -126,15 +128,24 @@ class TripartiteOrchestrator:
       2. Agents write filters for each other
       3. Each agent's self-filter is refined based on received filters
       4. Repeat until convergence
+    
+    With --persist enabled:
+      - Filter state is crystallized to MemoryCrystal each iteration
+      - State is restored from MemoryCrystal on restart
+      - Gamma (Human) persists across ALL application sessions
+      - Tau (Hardware) persists across ALL deployments
+      - H (Application) is session-local only
     """
     
-    def __init__(self):
+    def __init__(self, persist: bool = False):
         self.agents = {}
         self.iteration = 0
         self.max_iterations = 20
         self.convergence_threshold = 0.05
         self.done = False
         self._lock = threading.Lock()
+        self.persist = persist
+        self.bridge = MemoryBridge(persist=persist) if persist else None
     
     def spawn(self):
         """Start all three agents as daemon threads."""
@@ -142,9 +153,14 @@ class TripartiteOrchestrator:
         from .app_agent import ApplicationAgent
         from .hw_agent import HardwareAgent
         
-        gamma = HumanAgent(self)
+        # Load persisted state for cross-session agents
+        loaded_states = {}
+        if self.bridge:
+            loaded_states = self.bridge.load_all()
+        
+        gamma = HumanAgent(self, persisted_state=loaded_states.get("gamma"))
         h = ApplicationAgent(self)
-        tau = HardwareAgent(self)
+        tau = HardwareAgent(self, persisted_state=loaded_states.get("tau"))
         
         self.agents = {"gamma": gamma, "h": h, "tau": tau}
         
@@ -200,6 +216,10 @@ class TripartiteOrchestrator:
                 self.tick("converged", "all filters stable")
                 break
             
+            # Persist state after each iteration (if enabled)
+            if self.bridge:
+                self.bridge.save_all(self.agents, self.iteration)
+            
             # Also converge if score oscillation is stable (not growing)
             if self.iteration > 3:
                 recent_scores = [a.score_history[-3:] for a in self.agents.values()]
@@ -224,6 +244,7 @@ def main():
     parser = argparse.ArgumentParser(description="Tripartite Agent System")
     parser.add_argument("--daemon", action="store_true", help="Run as daemon")
     parser.add_argument("--init", action="store_true", help="Initialize human context first")
+    parser.add_argument("--persist", action="store_true", help="Enable memory-backed filter persistence")
     args = parser.parse_args()
     
     if args.init:
@@ -236,7 +257,9 @@ def main():
     
     if args.daemon:
         print("Starting Tripartite Agent System (daemon mode)...")
-        orch = TripartiteOrchestrator().spawn()
+        if args.persist:
+            print("  [persist] Memory-backed filter persistence enabled")
+        orch = TripartiteOrchestrator(persist=args.persist).spawn()
         print("All three agents running. Press Ctrl+C to stop.")
         try:
             converged = orch.orchestrate()
