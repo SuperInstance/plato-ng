@@ -1,40 +1,30 @@
 #!/usr/bin/env python3
-"""PLATO-NG launcher — starts all services."""
-import subprocess, sys, os, time
+"""PLATO-NG: harness standard, PRM scoring, Refiner Room — all in one launcher."""
+import sys, json, time, os
 
-SERVICES = {
-    "mud": "services/mud_telnet.py",
-    "bridge": "services/plato_mud_bridge.py",
-    "daemon": "scripts/perpetual-daemon-v2.py",
-}
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-def start(name, script):
-    print(f"Starting {name}...")
-    p = subprocess.Popen([sys.executable, script], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    time.sleep(1)
-    if p.poll() is None:
-        print(f"  {name} running (PID {p.pid})")
-    else:
-        print(f"  {name} FAILED to start")
-    return p
+from harness import new_harness, validate, patch
+from prm import score_tile, score_trajectory, is_stuck
+from refiner import refine
+
+def status():
+    print("PLATO-NG Modules")
+    print("=" * 40)
+    print("  harness/   — (p,G,K,M) standard")
+    print("  prm/       — Process Reward Model scoring")
+    print("  refiner/   — trajectory analysis + harness edits")
+    print()
+    print("Test harness:")
+    h = new_harness(prompt="test agent", sub_agents=["bot"], skills=["skill1"])
+    print(f"  validate: {validate(h)}")
+    print()
+    print("Test PRM:")
+    tiles = [{"answer": "test", "confidence": 0.9, "tags": ["t"], "provenance": {"signed": True}}]
+    print(f"  scores: {score_trajectory(tiles, 5)}")
+    print()
+    print("Test refiner (readymade):")
+    print("  python3 -c 'from refiner import refine; import json; print(json.dumps(refine(\"research_log\", interval=10), indent=2))'")
 
 if __name__ == "__main__":
-    print("PLATO-NG Launcher")
-    print("=" * 40)
-    processes = {}
-    for name, script in SERVICES.items():
-        if os.path.exists(script):
-            processes[name] = start(name, script)
-        else:
-            print(f"  {name}: script not found")
-    
-    print(f"\n{len(processes)} services running")
-    print("MUD: telnet localhost 7777")
-    print("PLATO: curl localhost:8847")
-    
-    try:
-        while True: time.sleep(60)
-    except KeyboardInterrupt:
-        for name, p in processes.items():
-            p.terminate()
-        print("\nAll services stopped.")
+    status()
