@@ -336,8 +336,8 @@ def daemon_loop():
     print(f"\n🔮 Oracle1 Check-In Room — 10-minute chronicle")
     print(f"   PLATO: {PLATO_URL}/room/{CHECKIN_ROOM}/history")
     print(f"   Web: {CHRONICLE_HTML}")
-    print(f"   GC: every 12 check-ins (~2h)")
-    print(f"   HTML: every 6 check-ins (~1h)")
+    print(f"   GC: every 288 check-ins (~2/day, keeps 30-40 pages)")
+    print(f"   HTML: every 144 check-ins (~1/day)")
     print()
 
     while True:
@@ -352,14 +352,14 @@ def daemon_loop():
             eb = int(time.time() - start_time)
             print(f"  [{eb}s] #{checkin_count} → {status}")
             
-            # GC every 12 check-ins (~2 hours)
-            if checkin_count % 12 == 0:
+            # GC ~twice a day (every 288 check-ins = ~48h)
+            if checkin_count % 288 == 0:
                 gc_result = gc_room()
                 if gc_result:
                     print(f"  GC: {gc_result}")
             
-            # Generate HTML every 6 check-ins (~1 hour)
-            if checkin_count % 6 == 0:
+            # Generate HTML every 144 check-ins (~1/day)
+            if checkin_count % 144 == 0:
                 html_path = generate_html()
                 print(f"  HTML: {html_path}")
             
