@@ -7,7 +7,7 @@ Restarts dead daemons. Adds work to idle agents. Posts to fleet-chronicle.
 Usage: python3 scripts/fleet-heartbeat.py
 """
 
-import subprocess, sys, os, time, json
+import subprocess, sys, os, time, json, shutil
 
 sys.path.insert(0, "/tmp/fleet-chronicle")
 from chronicle import Chronicle
@@ -177,8 +177,23 @@ def main():
     c.check_in(report, status="ok" if healthy == total else "warning",
                tags=["heartbeat"])
     c.generate_html()
-    print()
     print(f"📋 oracle1 chronicle updated")
+    
+    # Generate fleet-wide timeline
+    try:
+        sys.path.insert(0, FLEET_CHRON)
+        from chronicle.fleet import generate_fleet_html, get_agent_summaries
+        agents = get_agent_summaries()
+        html = generate_fleet_html(agents)
+        with open(os.path.join(FLEET_CHRON, "fleet.html"), "w") as f:
+            f.write(html)
+        # Also copy to PLATO static dir for web serving
+        shutil.copy2(os.path.join(FLEET_CHRON, "fleet.html"),
+                     os.path.join(PLATO_NG, "static", "fleet.html"))
+        print(f"📊 fleet.html: {len(agents)} agents, {sum(a['total'] for a in agents)} entries")
+    except Exception as e:
+        print(f"  ⚠️ fleet page error: {e}")
+    print()
 
 if __name__ == "__main__":
     main()
