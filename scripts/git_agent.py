@@ -38,7 +38,7 @@ ROOM_PATTERNS = {
     r"class.*Move.*": ("game/move", "algorithmic"),
     r"gen_moves\b|legal_moves\b|get_moves\b": ("game/movegen", "algorithmic"),
     r"class.*Searcher.*|class.*Engine.*|class.*AI.*": ("game/search", "algorithmic"),
-    r"search\b|minimax\b|alpha.beta\b|iterative": ("game/search", "algorithmic"),
+    r"minimax|alpha.beta|transposition_table|negamax|quiescence|iterative_deepening": ("game/search", "algorithmic"),
     r"class.*Renderer.*|class.*Display.*|render\b|draw\b": ("game/render", "algorithmic"),
     r"class.*Player.*|class.*Agent.*|class.*Bot.*": ("game/agent", "agentic"),
     r"class.*Strategy.*|class.*Heuristic.*": ("game/strategy", "algorithmic"),
