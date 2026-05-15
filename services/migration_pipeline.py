@@ -76,7 +76,7 @@ def size(): return len(store)
 import json, urllib.request, time
 PLATO = "{plato_url}"
 ROOM = "{room_id}"
-def handle(method, path, body=None):
+def handle(method="GET", path="", body=None):
     if method == "GET":
         try:
             resp = json.loads(urllib.request.urlopen(f"{{PLATO}}/room/{{ROOM}}/history", timeout=5).read())
