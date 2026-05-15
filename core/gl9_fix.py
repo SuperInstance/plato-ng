@@ -697,7 +697,7 @@ class GL9HolonomyConsensus:
                 if cur not in parent:
                     parent[cur] = None
                 for nb in adj.get(cur, set()):
-                    if nb not in visited:
+                    if nb not in visited and nb not in parent:
                         parent[nb] = cur
                         tree_edges.add((min(cur, nb), max(cur, nb)))
                         stack.append(nb)
@@ -1206,13 +1206,31 @@ def compare_so3_gl9(
         mixed = 0.7 * common_vector + 0.3 * individual
         agents_9d.append(IntentVector(mixed / np.linalg.norm(mixed)))
 
+    # Build more complex topology: ring + cross-edges for multiple cycles
+    def _build_neighbors(i: int, n: int) -> list[int]:
+        """Build a multi-cycle topology."""
+        base = [(i - 1) % n, (i + 1) % n]
+        # Add cross-edges to create additional cycles
+        if i == 0:
+            base.append(3)
+        elif i == 3:
+            base.append(0)
+            base.append(5)
+        elif i == 5:
+            base.append(3)
+        elif i == 2:
+            base.append(6)
+        elif i == 6:
+            base.append(2)
+        return sorted(set(base))
+
     # Build SO(3) consensus
     so3_consensus = GL9HolonomyConsensus(tolerance=0.5)
     for i in range(n_agents):
         v3 = so3_project(agents_9d[i].data)
-        angle = float(np.linalg.norm(v3)) * 0.1
+        angle = float(np.linalg.norm(v3)) * 0.05
         if angle > _EPS:
-            axis = v3 / (angle * 10.0) if angle > _EPS else np.array([1.0, 0.0, 0.0])
+            axis = v3 / float(np.linalg.norm(v3))
             so3_mat = so3_rotation_matrix(axis, angle)
         else:
             so3_mat = np.eye(3, dtype=np.float64)
@@ -1220,7 +1238,7 @@ def compare_so3_gl9(
             id=i,
             transform=GL9Matrix.so3_embedding(so3_mat),
             intent=agents_9d[i],
-            neighbors=[(i - 1) % n_agents, (i + 1) % n_agents],
+            neighbors=_build_neighbors(i, n_agents),
         ))
 
     so3_result = so3_consensus.check_consensus()
@@ -1233,7 +1251,7 @@ def compare_so3_gl9(
             id=i,
             transform=transform,
             intent=agents_9d[i],
-            neighbors=[(i - 1) % n_agents, (i + 1) % n_agents],
+            neighbors=_build_neighbors(i, n_agents),
         ))
 
     gl9_result = gl9_consensus.check_consensus()
