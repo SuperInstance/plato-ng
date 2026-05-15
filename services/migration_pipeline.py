@@ -131,7 +131,7 @@ print("PLATO room running.")
         template = TEMPLATES.get(room['type'], TEMPLATES.get('cli/interface', ''))
         
         if template:
-            code = template.format(
+            code = safe_format(template, 
                 room_type=room['type'],
                 repo_name=decomposition.get('name', 'repo'),
                 plato_url=PLATO,
@@ -149,6 +149,14 @@ print("PLATO room running.")
     return generated
 
 # ── Step 3: Deploy ──
+
+def safe_format(template, **kwargs):
+    """Like str.format but silently passes unformatted placeholders."""
+    import re
+    def replace(m):
+        key = m.group(1)
+        return str(kwargs.get(key, m.group(0)))
+    return re.sub(r'{(\w+)}', replace, template)
 
 def step3_deploy(generated_rooms, repo_name):
     """Push generated room code to PLATO as tiles."""
