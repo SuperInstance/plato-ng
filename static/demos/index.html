@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PLATO-NG Constraint Demos</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0a0a1a;
+      color: #c8d0e0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    header {
+      width: 100%;
+      padding: 3rem 1.5rem 1.5rem;
+      text-align: center;
+      background: linear-gradient(135deg, #0a0a1a 0%, #1a1a3a 100%);
+      border-bottom: 1px solid #2a2a5a;
+    }
+    header h1 {
+      font-size: 2rem;
+      color: #d0d8f0;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+    header p {
+      margin-top: 0.5rem;
+      color: #6a7a9a;
+      font-size: 0.9rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.5rem;
+      padding: 2rem;
+      max-width: 1100px;
+      width: 100%;
+    }
+    .card {
+      background: linear-gradient(145deg, #12122a, #0e0e24);
+      border: 1px solid #2a2a5a;
+      border-radius: 12px;
+      padding: 1.5rem;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+    }
+    .card:hover {
+      border-color: #4a4a8a;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(40, 40, 100, 0.3);
+    }
+    .card h2 {
+      font-size: 1.25rem;
+      color: #8899cc;
+      margin-bottom: 0.75rem;
+    }
+    .card p {
+      font-size: 0.9rem;
+      line-height: 1.5;
+      color: #7a8aaa;
+    }
+    .card .tag {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.25rem 0.75rem;
+      border-radius: 4px;
+      font-size: 0.75rem;
+      background: #1a2a4a;
+      color: #5a8acc;
+      border: 1px solid #2a3a5a;
+    }
+    .card .open-btn {
+      display: inline-block;
+      margin-top: 1rem;
+      margin-left: 0.5rem;
+      padding: 0.4rem 1rem;
+      background: #2a3a6a;
+      color: #c0d0f0;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 0.85rem;
+      border: 1px solid #3a4a7a;
+      transition: background 0.2s;
+    }
+    .card .open-btn:hover {
+      background: #3a4a8a;
+    }
+    .note-box {
+      max-width: 900px;
+      width: 100%;
+      margin: 0 2rem 2rem;
+      padding: 1rem 1.5rem;
+      background: #111128;
+      border: 1px solid #2a2a5a;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      color: #6a8aaa;
+      line-height: 1.6;
+    }
+    .note-box code {
+      background: #1a1a3a;
+      padding: 0.1rem 0.4rem;
+      border-radius: 3px;
+      color: #8ab;
+    }
+    footer {
+      padding: 2rem;
+      color: #4a5a7a;
+      font-size: 0.8rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>⛓ Constraint Demos</h1>
+    <p>Interactive visualizations of PLATO-NG constraint systems</p>
+  </header>
+
+  <div class="grid">
+    <a class="card" href="funnel.html" target="_blank">
+      <h2>🔄 Constraint Funnel</h2>
+      <p>A real-time constraint satisfaction visualization showing how PLATO-NG narrows possibilities through iterative tile refinement. Watch constraints converge as tiles flow through the funnel.</p>
+      <span class="tag">constraints</span>
+      <span class="open-btn">Open →</span>
+    </a>
+
+    <a class="card" href="drift-race.html" target="_blank">
+      <h2>🏎 Drift Race</h2>
+      <p>A physics-based drift racing game demonstrating constraint-guided motion. Each drift arc is computed against track boundaries, momentum, and angle constraints — all rendered in real time.</p>
+      <span class="tag">physics</span>
+      <span class="open-btn">Open →</span>
+    </a>
+
+    <a class="card" href="hex-snap.html" target="_blank">
+      <h2>🔷 Hex Snap</h2>
+      <p>Grid-based hex constraint snapping demo. Elements snap to hexagonal grid positions governed by tile-lattice constraints. Drag and watch the snap-to-grid constraint solver at work.</p>
+      <span class="tag">grid</span>
+      <span class="open-btn">Open →</span>
+    </a>
+  </div>
+
+  <div class="note-box">
+    <strong>⚡ Zero Dependencies</strong> — All three demos are standalone HTML files that work with nothing but a browser. No frameworks, no build tools, no CDN dependencies. Open them directly from the file system or serve them statically via PLATO-NG.
+    <br><br>
+    <strong>Source:</strong> <code>static/demos/</code> — copied from <a href="https://github.com/SuperInstance/constraint-demos" style="color:#6a8acc;">SuperInstance/constraint-demos</a>
+  </div>
+
+  <footer>PLATO-NG · Constraint Visualization Layer</footer>
+</body>
+</html>
