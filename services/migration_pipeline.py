@@ -53,7 +53,7 @@ def step2_generate(decomposition):
 import json, urllib.request
 PLATO = "{plato_url}"
 ROOM = "{room_id}"
-store = {{}}
+store: dict = {}
 def handle(key, value=None):
     if value is not None:
         store[key] = value
