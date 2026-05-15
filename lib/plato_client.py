@@ -2,9 +2,16 @@
 All services and game rooms import from here instead of duplicating code.
 """
 
-import json, urllib.request, time
+import json, urllib.request, time, ssl, os
 
-PLATO_URL = "http://localhost:8847"
+PLATO_URL = os.environ.get("PLATO_URL", "https://localhost:8847")
+PLATO_API_KEY = os.environ.get("PLATO_API_KEY", "")
+
+def _get_ctx():
+    ctx = ssl.create_default_context()
+    ctx.check_hostname = False
+    ctx.verify_mode = ssl.CERT_NONE
+    return ctx
 
 def submit(domain, question, answer, tags=None, source="plato-client", confidence=0.95):
     """Submit a tile to PLATO. Returns status dict."""
@@ -19,11 +26,14 @@ def submit(domain, question, answer, tags=None, source="plato-client", confidenc
     }
     try:
         data = json.dumps(tile).encode()
+        headers = {"Content-Type": "application/json"}
+        if PLATO_API_KEY:
+            headers["Authorization"] = f"Bearer {PLATO_API_KEY}"
         req = urllib.request.Request(
             f"{PLATO_URL}/submit", data=data,
-            headers={"Content-Type": "application/json"}
+            headers=headers
         )
-        resp = json.loads(urllib.request.urlopen(req, timeout=10).read())
+        resp = json.loads(urllib.request.urlopen(req, timeout=10, context=_get_ctx()).read())
         return resp.get("status", "?")
     except Exception as e:
         return f"err:{e}"
@@ -42,12 +52,16 @@ def read_room(room, limit=50):
 def status():
     """Get PLATO server status."""
     try:
+        headers = {}
+        if PLATO_API_KEY:
+            headers["Authorization"] = f"Bearer {PLATO_API_KEY}"
+        req = urllib.request.Request(f"{PLATO_URL}/status", headers=headers)
         resp = json.loads(
-            urllib.request.urlopen(f"{PLATO_URL}/status", timeout=5).read()
+            urllib.request.urlopen(req, timeout=5, context=_get_ctx()).read()
         )
         return resp
-    except:
-        return {"status": "unreachable"}
+    except Exception as e:
+        return {"status": "unreachable", "error": str(e)[:60]}
 
 def submit_result(room, result_dict, result_type, tags=None):
     """Submit a tournament/game result with standard format."""
