@@ -12,13 +12,14 @@ Usage:
 
 import sys, os, time, json, subprocess
 
-# Import the standalone chronicle module
-sys.path.insert(0, "/tmp/oracle1-chronicle")
+# Import from the fleet-chronicle module
+FLEET_CHRONICLE = "/tmp/fleet-chronicle"
+sys.path.insert(0, FLEET_CHRONICLE)
 try:
     from chronicle import PlatoChronicle
 except ImportError:
-    print("ERROR: oracle1-chronicle module not found.")
-    print("Install: cd /tmp/oracle1-chronicle && pip install -e .")
+    print("ERROR: fleet-chronicle not found. Clone:")
+    print(f"  git clone https://github.com/SuperInstance/fleet-chronicle.git {FLEET_CHRONICLE}")
     sys.exit(1)
 
 PLATO_URL = os.environ.get("PLATO_URL", "https://localhost:8847")
