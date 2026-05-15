@@ -64,6 +64,12 @@ ROOM_PATTERNS = {
     r"class.*Test.*|class.*Benchmark.*|@pytest|@test": ("test/suite", "algorithmic"),
     r"class.*CLI.*|class.*Command.*|argparse|click": ("cli/interface", "agentic"),
 
+    r"struct.*Router|struct.*Handler|struct.*Server": ("network/router", "algorithmic"),
+    r"struct.*Config|struct.*Options|struct.*Settings": ("system/config", "algorithmic"),
+    r"struct.*Consensus|struct.*Cycle|struct.*Trust": ("game/state", "algorithmic"),
+    r"struct.*Cache|struct.*Store|HashMap|DashMap": ("data/store", "algorithmic"),
+    r"fn main|fn run|fn execute": ("cli/interface", "agentic"),
+    r"#\[test\]|#\[cfg\(test\)\]": ("test/suite", "algorithmic"),
     # Math & data patterns
     r"class.*Lattice.*|class.*Encoder.*|class.*Analysis": ("math/compute", "algorithmic"),
     r"class.*Metric.*|class.*Health.*|class.*Measure.*": ("math/metrics", "algorithmic"),
@@ -144,7 +150,11 @@ def analyze_repo(repo_path):
         
         for fname in files:
             fpath = os.path.join(root, fname)
-            if os.path.getsize(fpath) > 100000:  # skip files > 100KB
+            try:
+                fsize = os.path.getsize(fpath)
+            except:
+                continue
+            if fsize > 100000:  # skip files > 100KB
                 continue
             try:
                 results.append(analyze_file(fpath))
