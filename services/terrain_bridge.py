@@ -12,12 +12,17 @@ Usage:
   python3 terrain_bridge.py --watch   # Run as a polling service
 """
 
-import json, os, sys, time, hashlib, urllib.request, math
+import json, os, sys, time, hashlib, urllib.request, ssl, math
 from typing import Dict, List, Optional, Tuple
+
+# SSL context for self-signed cert
+_ssl_ctx = ssl.create_default_context()
+_ssl_ctx.check_hostname = False
+_ssl_ctx.verify_mode = ssl.CERT_NONE
 
 # ── Config ─────────────────────────────────────────────────────────────────
 
-PLATO_URL = os.environ.get("PLATO_URL", "http://localhost:8847")
+PLATO_URL = os.environ.get("PLATO_URL", "https://localhost:8847")
 OUTPUT_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "static", "terrain-scenes")
 POLL_INTERVAL = 15  # seconds between polls in watch mode
 MAX_TILES_PER_ROOM = 100
@@ -59,7 +64,7 @@ def plato_get(path: str) -> Optional[dict]:
     """GET a JSON resource from PLATO-NG."""
     try:
         url = f"{PLATO_URL}{path}"
-        resp = urllib.request.urlopen(url, timeout=10)
+        resp = urllib.request.urlopen(url, timeout=10, context=_ssl_ctx)
         return json.loads(resp.read().decode())
     except Exception as e:
         print(f"[terrain-bridge] GET {path} error: {e}")
@@ -72,22 +77,29 @@ def plato_post(path: str, data: dict) -> Optional[dict]:
         payload = json.dumps(data).encode()
         req = urllib.request.Request(url, data=payload,
                                      headers={"Content-Type": "application/json"})
-        resp = urllib.request.urlopen(req, timeout=10)
+        resp = urllib.request.urlopen(req, timeout=10, context=_ssl_ctx)
         return json.loads(resp.read().decode())
     except Exception as e:
         print(f"[terrain-bridge] POST {path} error: {e}")
         return None
 
 def list_rooms() -> List[str]:
-    """Fetch all room names from PLATO-NG via GET /rooms."""
+    """Fetch all room names from PLATO-NG via GET /rooms.
+    
+    The PLATO server returns {room_name: {info}, ...}.
+    Falls back to checking for nested "rooms" or "room_names" keys.
+    """
     data = plato_get("/rooms")
     if not data:
         return []
-    # PLATO-NG may return {"rooms": [...]} or {"rooms": {...}} or a list
     if isinstance(data, list):
         return data
     if isinstance(data, dict):
-        rooms = data.get("rooms", data.get("room_names", []))
+        # If keys are room names (no 'rooms' wrapper), return them directly
+        rooms = data.get("rooms", data.get("room_names", None))
+        if rooms is None:
+            # Direct dict: {room_name: {info}} → just return the keys
+            return [k for k in data.keys() if not k.startswith("_")]
         if isinstance(rooms, dict):
             return list(rooms.keys())
         if isinstance(rooms, list):
@@ -96,7 +108,7 @@ def list_rooms() -> List[str]:
 
 def get_room_tiles(room_name: str) -> List[dict]:
     """Fetch tile history for a specific room."""
-    data = plato_get(f"/room/{room_name}/history")
+    data = plato_get(f"/room/{room_name}")
     if not data:
         return []
     if isinstance(data, list):

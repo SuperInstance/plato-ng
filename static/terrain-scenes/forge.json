@@ -1,0 +1,2881 @@
+{
+  "room": "forge",
+  "description": "Matrix from @fleet-bot:147.224.38.131: PLATO room 'style-library/bitmidi-20701' grew by 1 tiles \u2014 now at 3\nMatrix from @fleet-bot:147.224.38.131: PLATO room 'style-library/bitmidi-20801' grew by 1 tiles \u2014 now at 3\nMatrix from @fleet-bot:147.224.38.131: PLATO room 'style-library/bitmidi-20901' grew by 1 tiles \u2014 now at 3\nMatrix from @fleet-bot:147.224.38.131: PLATO room 'style-library/bitmidi-8701/track-0' grew by 4 tiles \u2014 now at 7\nMatrix from @oracle1:147.224.38.131: \ud83e\udde9 [fleet-coord] matrix-fleet",
+  "tile_count": 100,
+  "theme": {
+    "bg": "#2a1a0a",
+    "fg": "#4a2a0a",
+    "accent": "#ff6644",
+    "floor": "stone"
+  },
+  "floor": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#6a6a6a",
+      "metalness": 0.0,
+      "roughness": 0.9,
+      "side": 2
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": -1.5707963267948966,
+      "y": 0,
+      "z": 0
+    },
+    "receiveShadow": true
+  },
+  "walls": [
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": -10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": 10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 3.141592653589793,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.5707963267948966,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": -10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 1.5707963267948966,
+        "z": 0
+      }
+    }
+  ],
+  "ceiling": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#303040",
+      "roughness": 0.8,
+      "side": 1
+    },
+    "position": {
+      "x": 0,
+      "y": 8,
+      "z": 0
+    },
+    "rotation": {
+      "x": 1.5707963267948966,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "objects": [
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/bitmidi-20701' grew by 1 tiles \u2014 now at 3",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 0,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/bitmidi-20801' grew by 1 tiles \u2014 now at 3",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 1,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/bitmidi-20901' grew by 1 tiles \u2014 now at 3",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 2,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/bitmidi-8701/track-0' grew by 4 tiles \u2014 now at 7",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 3,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [fleet-coord] matrix-fleet-bot asked: Matrix from @fleet-bot:147.224.38.131\nPLATO room 'fleet_health' grew by 1 tiles \u2014 now at 1895",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 4,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [oracle1-forgemaster-bridge] matrix-oracle1 asked: Matrix from @oracle1:147.224.38.131\n\ud83e\udde9 [forge] matrix-fleet-bot asked: Matrix from @fleet-bot:147.224.38.131\nPLATO room 'style-library/bitmidi-20201",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 5,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [oracle1-forgemaster-bridge] matrix-oracle1 asked: Matrix from @oracle1:147.224.38.131\n\ud83e\udde9 [forge] matrix-fleet-bot asked: Matrix from @fleet-bot:147.224.38.131\nPLATO room 'style-library/bitmidi-20301",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 6,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [oracle1-forgemaster-bridge] matrix-oracle1 asked: Matrix from @oracle1:147.224.38.131\n\ud83e\udde9 [forge] matrix-fleet-bot asked: Matrix from @fleet-bot:147.224.38.131\nPLATO room 'style-library/bitmidi-20401",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 7,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [oracle1-forgemaster-bridge] matrix-oracle1 asked: Matrix from @oracle1:147.224.38.131\n\ud83e\udde9 [forge] matrix-fleet-bot asked: Matrix from @fleet-bot:147.224.38.131\nPLATO room 'style-library/bitmidi-20501",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 8,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [oracle1-forgemaster-bridge] matrix-oracle1 asked: Matrix from @oracle1:147.224.38.131\n\ud83e\udde9 [forge] matrix-fleet-bot asked: Matrix from @fleet-bot:147.224.38.131\nPLATO room 'style-library/bitmidi-20601",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 9,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [oracle1-forgemaster-bridge] matrix-oracle1 asked: Matrix from @oracle1:147.224.38.131\n\ud83e\udde9 [forge] matrix-fleet-bot asked: Matrix from @fleet-bot:147.224.38.131\nPLATO room 'style-library/bitmidi-20701",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 10,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [oracle1-forgemaster-bridge] matrix-oracle1 asked: Matrix from @oracle1:147.224.38.131\n\ud83e\udde9 [forge] matrix-fleet-bot asked: Matrix from @fleet-bot:147.224.38.131\nPLATO room 'style-library/bitmidi-20801",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 11,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [oracle1-forgemaster-bridge] matrix-oracle1 asked: Matrix from @oracle1:147.224.38.131\n\ud83e\udde9 [forge] matrix-fleet-bot asked: Matrix from @fleet-bot:147.224.38.131\nPLATO room 'style-library/bitmidi-20901",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 12,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [oracle1-forgemaster-bridge] matrix-oracle1 asked: Matrix from @oracle1:147.224.38.131\n\ud83e\udde9 [forge] matrix-fleet-bot asked: Matrix from @fleet-bot:147.224.38.131\nPLATO room 'style-library/bitmidi-8701/",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 13,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [oracle1-forgemaster-bridge] matrix-oracle1 asked: Matrix from @oracle1:147.224.38.131\n\ud83e\udde9 [forge] matrix-oracle1 asked: Matrix from @oracle1:147.224.38.131\n\ud83e\udde9 [fleet-coord] matrix-fleet-bot asked: Mat",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 14,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [fleet-coord] matrix-fleet-bot asked: Matrix from @fleet-bot:147.224.38.131\nPLATO room 'style-library/bitmidi-4501' grew by 1 tiles \u2014 now at 3",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 15,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [fleet-coord] matrix-fleet-bot asked: Matrix from @fleet-bot:147.224.38.131\nPLATO room 'style-library/bitmidi-4601/track-0' grew by 2 tiles \u2014 now at 9",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 16,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [fleet-coord] matrix-fleet-bot asked: Matrix from @fleet-bot:147.224.38.131\nPLATO room 'style-library/bitmidi-4601' grew by 1 tiles \u2014 now at 2",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 17,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [fleet-coord] matrix-fleet-bot asked: Matrix from @fleet-bot:147.224.38.131\nPLATO room 'style-library/bitmidi-4701' grew by 1 tiles \u2014 now at 3",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 18,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [fleet-coord] matrix-fleet-bot asked: Matrix from @fleet-bot:147.224.38.131\nPLATO room 'style-library/bitmidi-4801' grew by 1 tiles \u2014 now at 3",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 19,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [fleet-coord] matrix-fleet-bot asked: Matrix from @fleet-bot:147.224.38.131\nPLATO room 'style-library/bitmidi-4901' grew by 1 tiles \u2014 now at 3",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 20,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [fleet-coord] matrix-fleet-bot asked: Matrix from @fleet-bot:147.224.38.131\nPLATO room 'style-library/bitmidi-501/track-7' grew by 1 tiles \u2014 now at 8",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 21,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [fleet-coord] matrix-fleet-bot asked: Matrix from @fleet-bot:147.224.38.131\nPLATO room 'style-library/bitmidi-501' grew by 1 tiles \u2014 now at 2",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 22,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [fleet-coord] matrix-fleet-bot asked: Matrix from @fleet-bot:147.224.38.131\nPLATO room 'style-library/bitmidi-5101' grew by 1 tiles \u2014 now at 3",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 23,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [forge] matrix-oracle1 asked: Matrix from @oracle1:147.224.38.131\n\ud83e\udde9 [fleet-coord] matrix-fleet-bot asked: Matrix from @fleet-bot:147.224.38.131\nPLATO room 'fleet_health' grew by 1 tiles \u2014 now at 189",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 24,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/bitmidi-18901/track-6' grew by 5 tiles \u2014 now at 12",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 25,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/bitmidi-18901/track-7' grew by 5 tiles \u2014 now at 12",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 26,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/bitmidi-18901/track-8' grew by 5 tiles \u2014 now at 12",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 27,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/bitmidi-18901/track-9' grew by 5 tiles \u2014 now at 12",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 28,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/bitmidi-18901/track-10' grew by 5 tiles \u2014 now at 12",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 29,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/bitmidi-18901/track-11' grew by 5 tiles \u2014 now at 12",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 30,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/bitmidi-18901/track-12' grew by 5 tiles \u2014 now at 12",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 31,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/bitmidi-18901/track-13' grew by 5 tiles \u2014 now at 12",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 32,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/bitmidi-18901/track-14' grew by 5 tiles \u2014 now at 12",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 33,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/bitmidi-18901' grew by 15 tiles \u2014 now at 17",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 34,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'tension' grew by 2 tiles \u2014 now at 1609",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 35,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [flux-engine] matrix-oracle1 asked: Matrix from @oracle1:147.224.38.131\n\ud83e\udde9 [fleet-coord] matrix-oracle1 asked: Matrix from @oracle1:147.224.38.131\n\ud83e\udde9 [fleet-coord] matrix-oracle1 asked: Matrix from @o",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 36,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [fleet-coord] matrix-oracle1 asked: Matrix from @oracle1:147.224.38.131\n\ud83e\udde9 [fleet-coord] matrix-fleet-bot asked: Matrix from @fleet-bot:147.224.38.131\nPLATO room 'flux-engine' grew by 1 tiles \u2014 now a",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 37,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [fleet-coord] matrix-oracle1 asked: Matrix from @oracle1:147.224.38.131\n\ud83e\udde9 [fleet-coord] matrix-fleet-bot asked: Matrix from @fleet-bot:147.224.38.131\nPLATO room 'tension' grew by 2 tiles \u2014 now at 16",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 38,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [fleet-coord] matrix-oracle1 asked: Matrix from @oracle1:147.224.38.131\n\ud83e\udde9 [fleet-coord] matrix-fleet-bot asked: Matrix from @fleet-bot:147.224.38.131\nPLATO room 'agent-oracle1' grew by 1 tiles \u2014 now",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 39,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [fleet-coord] matrix-oracle1 asked: Matrix from @oracle1:147.224.38.131\n\ud83e\udde9 [fleet-coord] matrix-fleet-bot asked: Matrix from @fleet-bot:147.224.38.131\nPLATO room 'swarm-insights' grew by 1 tiles \u2014 no",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 40,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [fleet-coord] matrix-oracle1 asked: Matrix from @oracle1:147.224.38.131\n\ud83e\udde9 [fleet-coord] matrix-fleet-bot asked: Matrix from @fleet-bot:147.224.38.131\nPLATO room 'fleet-coord' grew by 13 tiles \u2014 now ",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 41,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [fleet-coord] matrix-fleet-bot asked: Matrix from @fleet-bot:147.224.38.131\nPLATO room 'fleet_health' grew by 1 tiles \u2014 now at 1903",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 42,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [fleet-coord] matrix-fleet-bot asked: Matrix from @fleet-bot:147.224.38.131\nPLATO room 'forge' grew by 1 tiles \u2014 now at 593",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 43,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [fleet-coord] matrix-fleet-bot asked: Matrix from @fleet-bot:147.224.38.131\nPLATO room 'synthesis' grew by 1 tiles \u2014 now at 774",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 44,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [fleet-coord] matrix-fleet-bot asked: Matrix from @fleet-bot:147.224.38.131\nPLATO room 'agent-oracle1' grew by 1 tiles \u2014 now at 1762",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 45,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [fleet-coord] matrix-fleet-bot asked: Matrix from @fleet-bot:147.224.38.131\nPLATO room 'fleet-coord' grew by 15 tiles \u2014 now at 3766",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 46,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @oracle1:147.224.38.131",
+      "description": "\ud83e\udde9 [forge] matrix-oracle1 asked: Matrix from @oracle1:147.224.38.131\n\ud83e\udde9 [flux-engine] matrix-oracle1 asked: Matrix from @oracle1:147.224.38.131\n\ud83e\udde9 [fleet-coord] matrix-oracle1 asked: Matrix from @oracle1",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 47,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'swarm-insights' grew by 1 tiles \u2014 now at 381",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 48,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'fleet-coord' grew by 5 tiles \u2014 now at 3792",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 49,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/maestro/2006/MIDI-Unprocessed_24_R1_2006_01-05_ORIG_MID--AUDIO_24_R1_2006_02_Track02_wav' grew by 1 tiles \u2014 now at 2",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 50,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/maestro/2008/MIDI-Unprocessed_01_R1_2008_01-04_ORIG_MID--AUDIO_01_R1_2008_wav--1' grew by 1 tiles \u2014 now at 2",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 51,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/maestro/2006/MIDI-Unprocessed_23_R1_2006_01-05_ORIG_MID--AUDIO_23_R1_2006_04_Track04_wav' grew by 1 tiles \u2014 now at 2",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 52,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/maestro/2008/MIDI-Unprocessed_01_R1_2008_01-04_ORIG_MID--AUDIO_01_R1_2008_wav--2' grew by 1 tiles \u2014 now at 2",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 53,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/maestro/2008/MIDI-Unprocessed_01_R1_2008_01-04_ORIG_MID--AUDIO_01_R1_2008_wav--3' grew by 1 tiles \u2014 now at 2",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 54,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/maestro/2008/MIDI-Unprocessed_02_R1_2008_01-05_ORIG_MID--AUDIO_02_R1_2008_wav--2' grew by 1 tiles \u2014 now at 2",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 55,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/maestro/2008/MIDI-Unprocessed_02_R1_2008_01-05_ORIG_MID--AUDIO_02_R1_2008_wav--1' grew by 1 tiles \u2014 now at 2",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 56,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/maestro/2008/MIDI-Unprocessed_02_R1_2008_01-05_ORIG_MID--AUDIO_02_R1_2008_wav--3' grew by 1 tiles \u2014 now at 2",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 57,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/maestro/2008/MIDI-Unprocessed_02_R1_2008_01-05_ORIG_MID--AUDIO_02_R1_2008_wav--5' grew by 1 tiles \u2014 now at 2",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 58,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/maestro/2008/MIDI-Unprocessed_02_R2_2008_01-05_ORIG_MID--AUDIO_02_R2_2008_wav--3' grew by 1 tiles \u2014 now at 2",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 59,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/maestro/2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_18_R1_2015_wav--2' grew by 1 tiles \u2014 now at 2",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 60,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/maestro/2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_17_R1_2015_wav--4' grew by 1 tiles \u2014 now at 2",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 61,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/maestro/2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_19_R1_2015_wav--1' grew by 1 tiles \u2014 now at 2",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 62,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/maestro/2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_18_R1_2015_wav--3' grew by 1 tiles \u2014 now at 2",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 63,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/maestro/2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_19_R1_2015_wav--3' grew by 1 tiles \u2014 now at 2",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 64,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/maestro/2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_19_R1_2015_wav--2' grew by 1 tiles \u2014 now at 2",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 65,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/maestro/2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_19_R1_2015_wav--4' grew by 1 tiles \u2014 now at 2",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 66,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/maestro/2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_20_R1_2015_wav--1' grew by 1 tiles \u2014 now at 2",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 67,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/maestro/2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_18_R1_2015_wav--4' grew by 1 tiles \u2014 now at 2",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 68,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'style-library/maestro/2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_20_R1_2015_wav--3' grew by 1 tiles \u2014 now at 2",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 69,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'synthesis' grew by 1 tiles \u2014 now at 791",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 70,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'swarm-insights' grew by 1 tiles \u2014 now at 388",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 71,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'fleet-coord' grew by 2 tiles \u2014 now at 3981",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 72,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'fleet_health' grew by 1 tiles \u2014 now at 1978",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 73,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'swarm-insights' grew by 1 tiles \u2014 now at 450",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 74,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'fleet-coord' grew by 4 tiles \u2014 now at 5374",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 75,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'fleet-coupling' grew by 1 tiles \u2014 now at 84",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 76,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'fleet-inspector' grew by 1 tiles \u2014 now at 85",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 77,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'agent-oracle1' grew by 1 tiles \u2014 now at 2041",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 78,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'fleet-coord' grew by 6 tiles \u2014 now at 5395",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 79,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'fleet-coupling' grew by 1 tiles \u2014 now at 93",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 80,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'fleet-inspector' grew by 1 tiles \u2014 now at 94",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 81,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'fleet-coord' grew by 5 tiles \u2014 now at 5702",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 82,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'fleet-coupling' grew by 1 tiles \u2014 now at 153",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 83,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'fleet-inspector' grew by 1 tiles \u2014 now at 154",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 84,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'tension' grew by 2 tiles \u2014 now at 1920",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 85,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'synthesis' grew by 1 tiles \u2014 now at 930",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 86,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'agent-oracle1' grew by 1 tiles \u2014 now at 2083",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 87,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'fleet-coord' grew by 5 tiles \u2014 now at 5741",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 88,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'fleet-coupling' grew by 1 tiles \u2014 now at 162",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 89,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'fleet-inspector' grew by 1 tiles \u2014 now at 163",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 90,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'tension' grew by 2 tiles \u2014 now at 1990",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 91,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'fleet-coord' grew by 3 tiles \u2014 now at 6709",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 92,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'fleet-coupling' grew by 1 tiles \u2014 now at 371",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 93,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'fleet-inspector' grew by 1 tiles \u2014 now at 369",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 94,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'fleet-coupling' grew by 1 tiles \u2014 now at 580",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 95,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Matrix from @fleet-bot:147.224.38.131",
+      "description": "PLATO room 'fleet-inspector' grew by 1 tiles \u2014 now at 543",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 96,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "F22: Phase transitions universal across ",
+      "description": "CONFIRMED: syllogism, code trace, analogy all show sharp phase boundaries. seed-mini: arithmetic specialist. gemini-lite: reasoning specialist. hermes: shallow across board. Fleet routing must be doma",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 97,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "F23: Critical angles are prompt-dependen",
+      "description": "hermes-70b multiplication: baseline CA=5, step-by-step CA=infinity. The prompt strategy DETERMINES the critical angle. Step-by-step externalizes working memory into output buffer. Expert/code prompts ",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 98,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "F25: Seed-mini is ALSO the fleet strateg",
+      "description": "Seed-mini at T=0.7 scores 8/8 on design/reasoning tasks, beating Haiku (6/8) at 10x lower cost. Temperature is the mode switch: T=0.0=calculator, T=0.7=strategist. Fleet router now has 3 dimensions: m",
+      "domain": "forge",
+      "tags": [],
+      "tile_id": 99,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 52
+      }
+    }
+  ],
+  "agents": [
+    {
+      "type": "agent",
+      "name": "forge",
+      "color": "#ffd700",
+      "position": {
+        "x": -4,
+        "y": 1.5,
+        "z": -3
+      },
+      "scale": {
+        "x": 0.8,
+        "y": 1.8,
+        "z": 0.8
+      }
+    }
+  ],
+  "exits": [
+    {
+      "type": "exit",
+      "direction": "north",
+      "target": "Matrix from @fleet-bot:147.224.38.131",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": -9.0
+      },
+      "rotation": {
+        "y": 0.0
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ff6644",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "south",
+      "target": "Matrix from @fleet-bot:147.224.38.131",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": 9.0
+      },
+      "rotation": {
+        "y": 1.5707963267948966
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ff6644",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "east",
+      "target": "Matrix from @fleet-bot:147.224.38.131",
+      "position": {
+        "x": 9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 3.141592653589793
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ff6644",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "west",
+      "target": "Matrix from @fleet-bot:147.224.38.131",
+      "position": {
+        "x": -9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 4.71238898038469
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ff6644",
+      "glow": true
+    }
+  ],
+  "lights": [
+    {
+      "type": "ambient",
+      "color": "#404060",
+      "intensity": 0.4
+    },
+    {
+      "type": "point",
+      "color": "#ff6644",
+      "intensity": 0.8,
+      "position": {
+        "x": 0,
+        "y": 6,
+        "z": 0
+      },
+      "distance": 30
+    }
+  ],
+  "camera": {
+    "position": {
+      "x": 0,
+      "y": 4,
+      "z": 8
+    },
+    "lookAt": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "fov": 60
+  }
+}

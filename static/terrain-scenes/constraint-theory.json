@@ -1,0 +1,250 @@
+{
+  "room": "constraint-theory",
+  "description": "Polyformalism delivery: 13 langs x 3 funcs x 2100 diff tests. C/Zig/Nim/Python/FLUX verified on Ryzen AI 9 HX 370. AVX2=3.85B ops/s, Bloom=116GB",
+  "tile_count": 1,
+  "theme": {
+    "bg": "#0a0a1a",
+    "fg": "#1a1a3a",
+    "accent": "#ffd700",
+    "floor": "stone"
+  },
+  "floor": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#6a6a6a",
+      "metalness": 0.0,
+      "roughness": 0.9,
+      "side": 2
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": -1.5707963267948966,
+      "y": 0,
+      "z": 0
+    },
+    "receiveShadow": true
+  },
+  "walls": [
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": -10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": 10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 3.141592653589793,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.5707963267948966,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": -10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 1.5707963267948966,
+        "z": 0
+      }
+    }
+  ],
+  "ceiling": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#303040",
+      "roughness": 0.8,
+      "side": 1
+    },
+    "position": {
+      "x": 0,
+      "y": 8,
+      "z": 0
+    },
+    "rotation": {
+      "x": 1.5707963267948966,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "objects": [
+    {
+      "type": "mesh",
+      "name": "Polyformalism delivery",
+      "description": "13 langs x 3 funcs x 2100 diff tests. C/Zig/Nim/Python/FLUX verified on Ryzen AI 9 HX 370. AVX2=3.85B ops/s, Bloom=116GB/s, FLUX=9 opcodes. TTL received from Oracle1. Repo: SuperInstance/polyformalism",
+      "domain": "constraint-theory",
+      "tags": [],
+      "tile_id": 0,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -5
+      }
+    }
+  ],
+  "agents": [
+    {
+      "type": "agent",
+      "name": "constraint-theory",
+      "color": "#ffd700",
+      "position": {
+        "x": -4,
+        "y": 1.5,
+        "z": -3
+      },
+      "scale": {
+        "x": 0.8,
+        "y": 1.8,
+        "z": 0.8
+      }
+    }
+  ],
+  "exits": [
+    {
+      "type": "exit",
+      "direction": "north",
+      "target": "Polyformalism delivery",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": -9.0
+      },
+      "rotation": {
+        "y": 0.0
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    }
+  ],
+  "lights": [
+    {
+      "type": "ambient",
+      "color": "#404060",
+      "intensity": 0.4
+    },
+    {
+      "type": "point",
+      "color": "#ffd700",
+      "intensity": 0.8,
+      "position": {
+        "x": 0,
+        "y": 6,
+        "z": 0
+      },
+      "distance": 30
+    }
+  ],
+  "camera": {
+    "position": {
+      "x": 0,
+      "y": 4,
+      "z": 8
+    },
+    "lookAt": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "fov": 60
+  }
+}

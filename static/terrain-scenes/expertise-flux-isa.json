@@ -1,0 +1,411 @@
+{
+  "room": "expertise-flux-isa",
+  "description": "Foundation: Core concepts, prerequisites, and known context for FLUX ISA: FLUX is a virtual ISA (Instruction Set Architecture) bytecode designed for cross-domain cognitive operations. It consist\nStructure: Key relationships, algorithms, and theorems for FLUX ISA: FLUX opcodes are divided into 6 categories: (1) Data: MOV, LD, ST, SWAP, DUP; (2) Arithmetic: ADD, SUB, MUL, DIV, MOD, S\nApplication: Concrete implementations, code examples, and benchmarks for FLUX ISA: FLUX bytecode programs are compi",
+  "tile_count": 5,
+  "theme": {
+    "bg": "#2a1a0a",
+    "fg": "#4a2a0a",
+    "accent": "#ff6644",
+    "floor": "stone"
+  },
+  "floor": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#6a6a6a",
+      "metalness": 0.0,
+      "roughness": 0.9,
+      "side": 2
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": -1.5707963267948966,
+      "y": 0,
+      "z": 0
+    },
+    "receiveShadow": true
+  },
+  "walls": [
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": -10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": 10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 3.141592653589793,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.5707963267948966,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": -10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 1.5707963267948966,
+        "z": 0
+      }
+    }
+  ],
+  "ceiling": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#303040",
+      "roughness": 0.8,
+      "side": 1
+    },
+    "position": {
+      "x": 0,
+      "y": 8,
+      "z": 0
+    },
+    "rotation": {
+      "x": 1.5707963267948966,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "objects": [
+    {
+      "type": "mesh",
+      "name": "Foundation: Core concepts, prerequisites",
+      "description": "FLUX is a virtual ISA (Instruction Set Architecture) bytecode designed for cross-domain cognitive operations. It consists of 58 opcodes organized into categories: data movement, arithmetic, logic, flo",
+      "domain": "expertise-flux-isa",
+      "tags": [],
+      "tile_id": 0,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Structure: Key relationships, algorithms",
+      "description": "FLUX opcodes are divided into 6 categories: (1) Data: MOV, LD, ST, SWAP, DUP; (2) Arithmetic: ADD, SUB, MUL, DIV, MOD, SCALE, NORM; (3) Geometric: SNAP (snap to lattice), DEFLATE (substitution rule), ",
+      "domain": "expertise-flux-isa",
+      "tags": [],
+      "tile_id": 1,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Application: Concrete implementations, c",
+      "description": "FLUX bytecode programs are compiled from PLATO room JSON using the flux-compiler tool. Example program for Eisenstein snap: SNAP E6 (a,b) \u2192 TESS HEX \u2192 SCORE \u2192 REINF. Example for Penrose deflation: LD ",
+      "domain": "expertise-flux-isa",
+      "tags": [],
+      "tile_id": 2,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#7a7a7a",
+        "metalness": 0.0,
+        "roughness": 0.85
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Frontier: Open questions, unknowns, and ",
+      "description": "[?] Is the 58-opcode set complete or are there missing operations for PLATO cognitive workflows? [?] The cross-domain opcode design for SNAP may not generalize to all lattice types. [?] Can FLUX progr",
+      "domain": "expertise-flux-isa",
+      "tags": [],
+      "tile_id": 3,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Metadata: Module summary, version, depen",
+      "description": "MODULE: expertise-flux-isa v1.0. KEY_CONCEPTS: 58 opcodes, 6 categories, cross-domain design, SNAP opcode (snap to lattice), DEFLATE (substitution), TILE/SCORE/REINF (PLATO ops), flux-compiler, flux-e",
+      "domain": "expertise-flux-isa",
+      "tags": [],
+      "tile_id": 4,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -5
+      }
+    }
+  ],
+  "agents": [
+    {
+      "type": "agent",
+      "name": "expertise-flux-isa",
+      "color": "#ffd700",
+      "position": {
+        "x": -4,
+        "y": 1.5,
+        "z": -3
+      },
+      "scale": {
+        "x": 0.8,
+        "y": 1.8,
+        "z": 0.8
+      }
+    }
+  ],
+  "exits": [
+    {
+      "type": "exit",
+      "direction": "north",
+      "target": "Foundation: Core concepts, prerequisites",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": -9.0
+      },
+      "rotation": {
+        "y": 0.0
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ff6644",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "south",
+      "target": "Structure: Key relationships, algorithms",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": 9.0
+      },
+      "rotation": {
+        "y": 1.5707963267948966
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ff6644",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "east",
+      "target": "Application: Concrete implementations, c",
+      "position": {
+        "x": 9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 3.141592653589793
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ff6644",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "west",
+      "target": "Frontier: Open questions, unknowns, and ",
+      "position": {
+        "x": -9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 4.71238898038469
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ff6644",
+      "glow": true
+    }
+  ],
+  "lights": [
+    {
+      "type": "ambient",
+      "color": "#404060",
+      "intensity": 0.4
+    },
+    {
+      "type": "point",
+      "color": "#ff6644",
+      "intensity": 0.8,
+      "position": {
+        "x": 0,
+        "y": 6,
+        "z": 0
+      },
+      "distance": 30
+    }
+  ],
+  "camera": {
+    "position": {
+      "x": 0,
+      "y": 4,
+      "z": 8
+    },
+    "lookAt": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "fov": 60
+  }
+}

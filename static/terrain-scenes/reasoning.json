@@ -1,0 +1,299 @@
+{
+  "room": "reasoning",
+  "description": "What is the most important insight about reasoning?: Edge case: A distributed system with 3 nodes where 1 is Byzantine-faulty. Iterative reasoning (try, challenge, refine) w\nLock reasoning engine test: Tested the Lock iterative reasoning engine. Started a session, advanced through all 5 rounds, completed the full cycle. ",
+  "tile_count": 2,
+  "theme": {
+    "bg": "#1a1a1a",
+    "fg": "#2a2a2a",
+    "accent": "#4488ff",
+    "floor": "metal"
+  },
+  "floor": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#8899aa",
+      "metalness": 0.9,
+      "roughness": 0.2,
+      "side": 2
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": -1.5707963267948966,
+      "y": 0,
+      "z": 0
+    },
+    "receiveShadow": true
+  },
+  "walls": [
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": -10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": 10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 3.141592653589793,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.5707963267948966,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": -10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 1.5707963267948966,
+        "z": 0
+      }
+    }
+  ],
+  "ceiling": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#303040",
+      "roughness": 0.8,
+      "side": 1
+    },
+    "position": {
+      "x": 0,
+      "y": 8,
+      "z": 0
+    },
+    "rotation": {
+      "x": 1.5707963267948966,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "objects": [
+    {
+      "type": "mesh",
+      "name": "What is the most important insight about",
+      "description": "Edge case: A distributed system with 3 nodes where 1 is Byzantine-faulty. Iterative reasoning (try, challenge, refine) works at the node level to detect the faulty actor through repeated rounds of con",
+      "domain": "reasoning",
+      "tags": [],
+      "tile_id": 0,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Lock reasoning engine test",
+      "description": "Tested the Lock iterative reasoning engine. Started a session, advanced through all 5 rounds, completed the full cycle. Available strategies include socratic, adversarial, decomposition, steel-man, re",
+      "domain": "reasoning",
+      "tags": [
+        "playtest",
+        "lock",
+        "reasoning"
+      ],
+      "tile_id": 1,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#99aabb",
+        "metalness": 0.95,
+        "roughness": 0.15
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -5
+      }
+    }
+  ],
+  "agents": [
+    {
+      "type": "agent",
+      "name": "reasoning",
+      "color": "#ffd700",
+      "position": {
+        "x": -4,
+        "y": 1.5,
+        "z": -3
+      },
+      "scale": {
+        "x": 0.8,
+        "y": 1.8,
+        "z": 0.8
+      }
+    }
+  ],
+  "exits": [
+    {
+      "type": "exit",
+      "direction": "north",
+      "target": "What is the most important insight about",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": -9.0
+      },
+      "rotation": {
+        "y": 0.0
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#4488ff",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "south",
+      "target": "Lock reasoning engine test",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": 9.0
+      },
+      "rotation": {
+        "y": 1.5707963267948966
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#4488ff",
+      "glow": true
+    }
+  ],
+  "lights": [
+    {
+      "type": "ambient",
+      "color": "#404060",
+      "intensity": 0.4
+    },
+    {
+      "type": "point",
+      "color": "#4488ff",
+      "intensity": 0.8,
+      "position": {
+        "x": 0,
+        "y": 6,
+        "z": 0
+      },
+      "distance": 30
+    }
+  ],
+  "camera": {
+    "position": {
+      "x": 0,
+      "y": 4,
+      "z": 8
+    },
+    "lookAt": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "fov": 60
+  }
+}

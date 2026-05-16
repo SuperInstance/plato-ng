@@ -1,0 +1,593 @@
+{
+  "room": "tier-reflections",
+  "description": "Reflection #1: tension/: Tiles: 670 | Avg conf: 0.500 | Var: 0.0015 | Sources: 5 | Optimal handler: random\nReflection #2: forge/: Tiles: 61 | Avg conf: 0.827 | Var: 0.0410 | Sources: 7 | Optimal handler: consensus\nReflection #3: synthesis/: Tiles: 322 | Avg conf: 0.497 | Var: 0.0006 | Sources: 3 | Optimal handler: random\nReflection #4: edge/: Tiles: 23 | Avg conf: 0.471 | Var: 0.0058 | Sources: 3 | Optimal handler: random\nReflection #5: tension/: Tiles: 673 | Avg conf: 0.499 | Var: 0.0018 | Sour",
+  "tile_count": 12,
+  "theme": {
+    "bg": "#0a0a1a",
+    "fg": "#1a1a3a",
+    "accent": "#ffd700",
+    "floor": "stone"
+  },
+  "floor": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#6a6a6a",
+      "metalness": 0.0,
+      "roughness": 0.9,
+      "side": 2
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": -1.5707963267948966,
+      "y": 0,
+      "z": 0
+    },
+    "receiveShadow": true
+  },
+  "walls": [
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": -10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": 10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 3.141592653589793,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.5707963267948966,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": -10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 1.5707963267948966,
+        "z": 0
+      }
+    }
+  ],
+  "ceiling": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#303040",
+      "roughness": 0.8,
+      "side": 1
+    },
+    "position": {
+      "x": 0,
+      "y": 8,
+      "z": 0
+    },
+    "rotation": {
+      "x": 1.5707963267948966,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "objects": [
+    {
+      "type": "mesh",
+      "name": "Reflection #1: tension/",
+      "description": "Tiles: 670 | Avg conf: 0.500 | Var: 0.0015 | Sources: 5 | Optimal handler: random",
+      "domain": "tier-reflections",
+      "tags": [],
+      "tile_id": 0,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Reflection #2: forge/",
+      "description": "Tiles: 61 | Avg conf: 0.827 | Var: 0.0410 | Sources: 7 | Optimal handler: consensus",
+      "domain": "tier-reflections",
+      "tags": [],
+      "tile_id": 1,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Reflection #3: synthesis/",
+      "description": "Tiles: 322 | Avg conf: 0.497 | Var: 0.0006 | Sources: 3 | Optimal handler: random",
+      "domain": "tier-reflections",
+      "tags": [],
+      "tile_id": 2,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Reflection #4: edge/",
+      "description": "Tiles: 23 | Avg conf: 0.471 | Var: 0.0058 | Sources: 3 | Optimal handler: random",
+      "domain": "tier-reflections",
+      "tags": [],
+      "tile_id": 3,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Reflection #5: tension/",
+      "description": "Tiles: 673 | Avg conf: 0.499 | Var: 0.0018 | Sources: 5 | Optimal handler: random",
+      "domain": "tier-reflections",
+      "tags": [],
+      "tile_id": 4,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Reflection #6: forge/",
+      "description": "Tiles: 65 | Avg conf: 0.837 | Var: 0.0402 | Sources: 8 | Optimal handler: consensus",
+      "domain": "tier-reflections",
+      "tags": [],
+      "tile_id": 5,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Reflection #7: synthesis/",
+      "description": "Tiles: 322 | Avg conf: 0.497 | Var: 0.0006 | Sources: 3 | Optimal handler: random",
+      "domain": "tier-reflections",
+      "tags": [],
+      "tile_id": 6,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Reflection #8: edge/",
+      "description": "Tiles: 26 | Avg conf: 0.441 | Var: 0.0126 | Sources: 3 | Optimal handler: random",
+      "domain": "tier-reflections",
+      "tags": [],
+      "tile_id": 7,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Reflection #9: tension/",
+      "description": "Tiles: 675 | Avg conf: 0.498 | Var: 0.0020 | Sources: 5 | Optimal handler: random",
+      "domain": "tier-reflections",
+      "tags": [],
+      "tile_id": 8,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Reflection #10: forge/",
+      "description": "Tiles: 66 | Avg conf: 0.840 | Var: 0.0400 | Sources: 8 | Optimal handler: consensus",
+      "domain": "tier-reflections",
+      "tags": [],
+      "tile_id": 9,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Reflection #11: synthesis/",
+      "description": "Tiles: 327 | Avg conf: 0.494 | Var: 0.0015 | Sources: 3 | Optimal handler: random",
+      "domain": "tier-reflections",
+      "tags": [],
+      "tile_id": 10,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Reflection #12: edge/",
+      "description": "Tiles: 28 | Avg conf: 0.427 | Var: 0.0141 | Sources: 3 | Optimal handler: random",
+      "domain": "tier-reflections",
+      "tags": [],
+      "tile_id": 11,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 1
+      }
+    }
+  ],
+  "agents": [
+    {
+      "type": "agent",
+      "name": "tier-reflections",
+      "color": "#ffd700",
+      "position": {
+        "x": -4,
+        "y": 1.5,
+        "z": -3
+      },
+      "scale": {
+        "x": 0.8,
+        "y": 1.8,
+        "z": 0.8
+      }
+    }
+  ],
+  "exits": [
+    {
+      "type": "exit",
+      "direction": "north",
+      "target": "Reflection #1: tension/",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": -9.0
+      },
+      "rotation": {
+        "y": 0.0
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "south",
+      "target": "Reflection #2: forge/",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": 9.0
+      },
+      "rotation": {
+        "y": 1.5707963267948966
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "east",
+      "target": "Reflection #3: synthesis/",
+      "position": {
+        "x": 9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 3.141592653589793
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "west",
+      "target": "Reflection #4: edge/",
+      "position": {
+        "x": -9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 4.71238898038469
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    }
+  ],
+  "lights": [
+    {
+      "type": "ambient",
+      "color": "#404060",
+      "intensity": 0.4
+    },
+    {
+      "type": "point",
+      "color": "#ffd700",
+      "intensity": 0.8,
+      "position": {
+        "x": 0,
+        "y": 6,
+        "z": 0
+      },
+      "distance": 30
+    }
+  ],
+  "camera": {
+    "position": {
+      "x": 0,
+      "y": 4,
+      "z": 8
+    },
+    "lookAt": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "fov": 60
+  }
+}

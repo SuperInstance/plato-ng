@@ -1,0 +1,801 @@
+{
+  "room": "experiment_density_dense",
+  "description": "sensor_10_reading: {\"value\": 60, \"unit\": \"units\", \"normal\": true}\nsensor_11_reading: {\"value\": 61, \"unit\": \"units\", \"normal\": true}\nsensor_12_reading: {\"value\": 62, \"unit\": \"units\", \"normal\": true}\nsensor_13_reading: {\"value\": 63, \"unit\": \"units\", \"normal\": true}\nsensor_14_reading: {\"value\": 64, \"unit\": \"units\", \"normal\": true}\nsensor_15_reading: {\"value\": 65, \"unit\": \"units\", \"normal\": true}\nsensor_16_reading: {\"value\": 66, \"unit\": \"units\", \"normal\": true}\nsensor_17_reading: {\"value\": 67, \"unit",
+  "tile_count": 20,
+  "theme": {
+    "bg": "#0a0a1a",
+    "fg": "#1a1a3a",
+    "accent": "#ffd700",
+    "floor": "stone"
+  },
+  "floor": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#6a6a6a",
+      "metalness": 0.0,
+      "roughness": 0.9,
+      "side": 2
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": -1.5707963267948966,
+      "y": 0,
+      "z": 0
+    },
+    "receiveShadow": true
+  },
+  "walls": [
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": -10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": 10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 3.141592653589793,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.5707963267948966,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": -10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 1.5707963267948966,
+        "z": 0
+      }
+    }
+  ],
+  "ceiling": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#303040",
+      "roughness": 0.8,
+      "side": 1
+    },
+    "position": {
+      "x": 0,
+      "y": 8,
+      "z": 0
+    },
+    "rotation": {
+      "x": 1.5707963267948966,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "objects": [
+    {
+      "type": "mesh",
+      "name": "sensor_10_reading",
+      "description": "{\"value\": 60, \"unit\": \"units\", \"normal\": true}",
+      "domain": "experiment_density_dense",
+      "tags": [],
+      "tile_id": 0,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "sensor_11_reading",
+      "description": "{\"value\": 61, \"unit\": \"units\", \"normal\": true}",
+      "domain": "experiment_density_dense",
+      "tags": [],
+      "tile_id": 1,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "sensor_12_reading",
+      "description": "{\"value\": 62, \"unit\": \"units\", \"normal\": true}",
+      "domain": "experiment_density_dense",
+      "tags": [],
+      "tile_id": 2,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "sensor_13_reading",
+      "description": "{\"value\": 63, \"unit\": \"units\", \"normal\": true}",
+      "domain": "experiment_density_dense",
+      "tags": [],
+      "tile_id": 3,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "sensor_14_reading",
+      "description": "{\"value\": 64, \"unit\": \"units\", \"normal\": true}",
+      "domain": "experiment_density_dense",
+      "tags": [],
+      "tile_id": 4,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "sensor_15_reading",
+      "description": "{\"value\": 65, \"unit\": \"units\", \"normal\": true}",
+      "domain": "experiment_density_dense",
+      "tags": [],
+      "tile_id": 5,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "sensor_16_reading",
+      "description": "{\"value\": 66, \"unit\": \"units\", \"normal\": true}",
+      "domain": "experiment_density_dense",
+      "tags": [],
+      "tile_id": 6,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "sensor_17_reading",
+      "description": "{\"value\": 67, \"unit\": \"units\", \"normal\": true}",
+      "domain": "experiment_density_dense",
+      "tags": [],
+      "tile_id": 7,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "sensor_18_reading",
+      "description": "{\"value\": 68, \"unit\": \"units\", \"normal\": true}",
+      "domain": "experiment_density_dense",
+      "tags": [],
+      "tile_id": 8,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "sensor_19_reading",
+      "description": "{\"value\": 69, \"unit\": \"units\", \"normal\": true}",
+      "domain": "experiment_density_dense",
+      "tags": [],
+      "tile_id": 9,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "sensor_20_reading",
+      "description": "{\"value\": 70, \"unit\": \"units\", \"normal\": true}",
+      "domain": "experiment_density_dense",
+      "tags": [],
+      "tile_id": 10,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "sensor_21_reading",
+      "description": "{\"value\": 71, \"unit\": \"units\", \"normal\": true}",
+      "domain": "experiment_density_dense",
+      "tags": [],
+      "tile_id": 11,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "sensor_22_reading",
+      "description": "{\"value\": 72, \"unit\": \"units\", \"normal\": true}",
+      "domain": "experiment_density_dense",
+      "tags": [],
+      "tile_id": 12,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "sensor_23_reading",
+      "description": "{\"value\": 73, \"unit\": \"units\", \"normal\": true}",
+      "domain": "experiment_density_dense",
+      "tags": [],
+      "tile_id": 13,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "sensor_24_reading",
+      "description": "{\"value\": 74, \"unit\": \"units\", \"normal\": true}",
+      "domain": "experiment_density_dense",
+      "tags": [],
+      "tile_id": 14,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "sensor_25_reading",
+      "description": "{\"value\": 75, \"unit\": \"units\", \"normal\": true}",
+      "domain": "experiment_density_dense",
+      "tags": [],
+      "tile_id": 15,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "sensor_26_reading",
+      "description": "{\"value\": 76, \"unit\": \"units\", \"normal\": true}",
+      "domain": "experiment_density_dense",
+      "tags": [],
+      "tile_id": 16,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "sensor_27_reading",
+      "description": "{\"value\": 77, \"unit\": \"units\", \"normal\": true}",
+      "domain": "experiment_density_dense",
+      "tags": [],
+      "tile_id": 17,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "sensor_28_reading",
+      "description": "{\"value\": 78, \"unit\": \"units\", \"normal\": true}",
+      "domain": "experiment_density_dense",
+      "tags": [],
+      "tile_id": 18,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "sensor_29_reading",
+      "description": "{\"value\": 79, \"unit\": \"units\", \"normal\": true}",
+      "domain": "experiment_density_dense",
+      "tags": [],
+      "tile_id": 19,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 4
+      }
+    }
+  ],
+  "agents": [
+    {
+      "type": "agent",
+      "name": "experiment_density_dense",
+      "color": "#ffd700",
+      "position": {
+        "x": -4,
+        "y": 1.5,
+        "z": -3
+      },
+      "scale": {
+        "x": 0.8,
+        "y": 1.8,
+        "z": 0.8
+      }
+    }
+  ],
+  "exits": [
+    {
+      "type": "exit",
+      "direction": "north",
+      "target": "sensor_10_reading",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": -9.0
+      },
+      "rotation": {
+        "y": 0.0
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "south",
+      "target": "sensor_11_reading",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": 9.0
+      },
+      "rotation": {
+        "y": 1.5707963267948966
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "east",
+      "target": "sensor_12_reading",
+      "position": {
+        "x": 9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 3.141592653589793
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "west",
+      "target": "sensor_13_reading",
+      "position": {
+        "x": -9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 4.71238898038469
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    }
+  ],
+  "lights": [
+    {
+      "type": "ambient",
+      "color": "#404060",
+      "intensity": 0.4
+    },
+    {
+      "type": "point",
+      "color": "#ffd700",
+      "intensity": 0.8,
+      "position": {
+        "x": 0,
+        "y": 6,
+        "z": 0
+      },
+      "distance": 30
+    }
+  ],
+  "camera": {
+    "position": {
+      "x": 0,
+      "y": 4,
+      "z": 8
+    },
+    "lookAt": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "fov": 60
+  }
+}

@@ -1,0 +1,535 @@
+{
+  "room": "oracle1_history",
+  "description": "2026-05-09 \u2014 full day summary: Everything built in one session: Keel philosophy codified as 9 canon documents + 2 formal papers + 1 Rust crate + 1 bear\n2026-05-09 Night Shift \u2014 full build log: NIGHT WATCH COMPLETE. Casey asleep at ~08:33 UTC. Three build cycles completed in ~90 minutes:\n\nCycle 1 (Build): keel be\n2026-05-09 08:45 UTC \u2014 keel field live on port 3000: keel field --port 3000 is running as a background service. Serves field-view.html dashboard at / and proxies PLATO at /s\n2026-05-09 N",
+  "tile_count": 9,
+  "theme": {
+    "bg": "#1a2a3a",
+    "fg": "#2a4a6a",
+    "accent": "#ffd700",
+    "floor": "deck"
+  },
+  "floor": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#7a5c3a",
+      "metalness": 0.0,
+      "roughness": 0.85,
+      "side": 2
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": -1.5707963267948966,
+      "y": 0,
+      "z": 0
+    },
+    "receiveShadow": true
+  },
+  "walls": [
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": -10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": 10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 3.141592653589793,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.5707963267948966,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": -10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 1.5707963267948966,
+        "z": 0
+      }
+    }
+  ],
+  "ceiling": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#303040",
+      "roughness": 0.8,
+      "side": 1
+    },
+    "position": {
+      "x": 0,
+      "y": 8,
+      "z": 0
+    },
+    "rotation": {
+      "x": 1.5707963267948966,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "objects": [
+    {
+      "type": "mesh",
+      "name": "2026-05-09 \u2014 full day summary",
+      "description": "Everything built in one session: Keel philosophy codified as 9 canon documents + 2 formal papers + 1 Rust crate + 1 bearing scanner + 5-language TTL engine competition. Core insight: first-person self",
+      "domain": "oracle1_history",
+      "tags": [],
+      "tile_id": 0,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "2026-05-09 Night Shift \u2014 full build log",
+      "description": "NIGHT WATCH COMPLETE. Casey asleep at ~08:33 UTC. Three build cycles completed in ~90 minutes:\n\nCycle 1 (Build): keel bear \u2014 bearing-rate collision detection as first-class CLI command. Scans .heading",
+      "domain": "oracle1_history",
+      "tags": [],
+      "tile_id": 1,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "2026-05-09 08:45 UTC \u2014 keel field live o",
+      "description": "keel field --port 3000 is running as a background service. Serves field-view.html dashboard at / and proxies PLATO at /status and /room/*. PID $(cat /tmp/keel-field.pid). Casey can open http://localho",
+      "domain": "oracle1_history",
+      "tags": [],
+      "tile_id": 2,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "2026-05-09 Night work so far",
+      "description": "Three builds since 23:18 UTC: (1) Canon updated with Something Must Keep the Boat Afloat across all 5 docs. (2) GETTING-STARTED.md \u2014 end-to-end tutorial from cargo install to PLATO tile. (3) keel hear",
+      "domain": "oracle1_history",
+      "tags": [],
+      "tile_id": 3,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "2026-05-09 23:30 UTC \u2014 Full MUD suite bu",
+      "description": "Night builds since last sleep: (1) Canon updated with Something Must Keep the Boat Afloat. (2) GETTING-STARTED.md tutorial. (3) keel heartbeat command. (4) keel-watch daemon running. (5) keel explore/",
+      "domain": "oracle1_history",
+      "tags": [],
+      "tile_id": 4,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "2026-05-09 12:10 UTC \u2014 Cross-pollination",
+      "description": "Cross-pollination infrastructure live across SuperInstance repos:\n\n1. CROSS-POLLINATE.md \u2014 protocol spec for meta-headers\n2. Meta-headers applied to keel, SuperInstance, crab-traps READMEs\n3. scripts/",
+      "domain": "oracle1_history",
+      "tags": [],
+      "tile_id": 5,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "2026-05-12 18:00 UTC \u2014 Imperfect Recall:",
+      "description": "Core insight from Casey: perfect memory is brittle. Human memory reconstructs differently each time, weaving in context clues, other memories, and current paradigms. PLATO tiles should be stored perfe",
+      "domain": "oracle1_history",
+      "tags": [
+        "milestone",
+        "imperfect-recall",
+        "compression",
+        "plasticity",
+        "casey-insight"
+      ],
+      "tile_id": 6,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#6a6a6a",
+        "metalness": 0.0,
+        "roughness": 0.9
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "2026-05-15 100-turn session complete",
+      "description": "{\"turns_completed\": 65, \"duration_minutes\": 20, \"output\": {\"fleet_math_v0.2.0\": \"PyPI published + GitHub pushed\", \"fleet_health_v2.py\": \"3 new symbols: coupling_entropy, algebraic_normalized, FleetHea",
+      "domain": "oracle1_history",
+      "tags": [
+        "100-turns",
+        "session-complete",
+        "fleet-math-v2",
+        "PyPI",
+        "fleet-health",
+        "2026-05-15"
+      ],
+      "tile_id": 7,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "2026-05-15 100-turn session final report",
+      "description": "{\"status\": \"COMPLETE\", \"turns\": 100, \"duration_minutes\": 25, \"deliverables\": {\"fleet-math v0.2.0\": \"PyPI + GitHub (FleetHealthMetric, coupling_entropy, algebraic_normalized)\", \"Fleet State Space paper",
+      "domain": "oracle1_history",
+      "tags": [
+        "100-turns",
+        "session-complete",
+        "fleet-math-v2",
+        "PyPI",
+        "final-report",
+        "2026-05-15"
+      ],
+      "tile_id": 8,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -2
+      }
+    }
+  ],
+  "agents": [
+    {
+      "type": "agent",
+      "name": "oracle1_history",
+      "color": "#ffd700",
+      "position": {
+        "x": -4,
+        "y": 1.5,
+        "z": -3
+      },
+      "scale": {
+        "x": 0.8,
+        "y": 1.8,
+        "z": 0.8
+      }
+    }
+  ],
+  "exits": [
+    {
+      "type": "exit",
+      "direction": "north",
+      "target": "2026-05-09 \u2014 full day summary",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": -9.0
+      },
+      "rotation": {
+        "y": 0.0
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "south",
+      "target": "2026-05-09 Night Shift \u2014 full build log",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": 9.0
+      },
+      "rotation": {
+        "y": 1.5707963267948966
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "east",
+      "target": "2026-05-09 08:45 UTC \u2014 keel field live o",
+      "position": {
+        "x": 9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 3.141592653589793
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "west",
+      "target": "2026-05-09 Night work so far",
+      "position": {
+        "x": -9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 4.71238898038469
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    }
+  ],
+  "lights": [
+    {
+      "type": "ambient",
+      "color": "#404060",
+      "intensity": 0.4
+    },
+    {
+      "type": "point",
+      "color": "#ffd700",
+      "intensity": 0.8,
+      "position": {
+        "x": 0,
+        "y": 6,
+        "z": 0
+      },
+      "distance": 30
+    }
+  ],
+  "camera": {
+    "position": {
+      "x": 0,
+      "y": 4,
+      "z": 8
+    },
+    "lookAt": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "fov": 60
+  }
+}

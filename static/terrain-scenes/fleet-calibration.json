@@ -1,0 +1,419 @@
+{
+  "room": "fleet-calibration",
+  "description": "Calibration 2026-05-15T09:02:11.649762Z: {\"model\": \"seed-2.0-mini\", \"provider\": \"deepinfra\", \"timestamp\": \"2026-05-15T09:02:11.649762Z\", \"total_probes\": 20, \"cor\nCalibration 2026-05-15T09:02:36.995430Z: {\"model\": \"gemini-flash-lite\", \"provider\": \"deepinfra\", \"timestamp\": \"2026-05-15T09:02:36.995430Z\", \"total_probes\": 20, \nBulk calibration: 10 unmapped models: llama-3.1-8b: 80%\nqwen2.5-72b: 70%\nllama-3.3-70b: 70%\nglm-5-turbo: 40%\nqwen3.5-9b: 20%\nqwen3.5-27b: 10%\nmimo-v2.5: 0%\nst\nRouting table v2.",
+  "tile_count": 5,
+  "theme": {
+    "bg": "#0a0a1a",
+    "fg": "#1a1a3a",
+    "accent": "#ffd700",
+    "floor": "stone"
+  },
+  "floor": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#6a6a6a",
+      "metalness": 0.0,
+      "roughness": 0.9,
+      "side": 2
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": -1.5707963267948966,
+      "y": 0,
+      "z": 0
+    },
+    "receiveShadow": true
+  },
+  "walls": [
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": -10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": 10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 3.141592653589793,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.5707963267948966,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": -10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 1.5707963267948966,
+        "z": 0
+      }
+    }
+  ],
+  "ceiling": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#303040",
+      "roughness": 0.8,
+      "side": 1
+    },
+    "position": {
+      "x": 0,
+      "y": 8,
+      "z": 0
+    },
+    "rotation": {
+      "x": 1.5707963267948966,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "objects": [
+    {
+      "type": "mesh",
+      "name": "Calibration 2026-05-15T09:02:11.649762Z",
+      "description": "{\"model\": \"seed-2.0-mini\", \"provider\": \"deepinfra\", \"timestamp\": \"2026-05-15T09:02:11.649762Z\", \"total_probes\": 20, \"correct\": 14, \"accuracy\": 0.7, \"results_by_domain\": {\"quick_add\": {\"total\": 5, \"cor",
+      "domain": "fleet-calibration",
+      "tags": [],
+      "tile_id": 0,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": -6,
+        "y": 0.25,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Calibration 2026-05-15T09:02:36.995430Z",
+      "description": "{\"model\": \"gemini-flash-lite\", \"provider\": \"deepinfra\", \"timestamp\": \"2026-05-15T09:02:36.995430Z\", \"total_probes\": 20, \"correct\": 14, \"accuracy\": 0.7, \"results_by_domain\": {\"quick_add\": {\"total\": 5, ",
+      "domain": "fleet-calibration",
+      "tags": [],
+      "tile_id": 1,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": -3,
+        "y": 0.25,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Bulk calibration: 10 unmapped models",
+      "description": "llama-3.1-8b: 80%\nqwen2.5-72b: 70%\nllama-3.3-70b: 70%\nglm-5-turbo: 40%\nqwen3.5-9b: 20%\nqwen3.5-27b: 10%\nmimo-v2.5: 0%\nstep-3.5-flash: 0%\nllama-4-scout: 0%\nqwen3-32b: 0%",
+      "domain": "fleet-calibration",
+      "tags": [
+        "calibration",
+        "bulk",
+        "10-models"
+      ],
+      "tile_id": 2,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Routing table v2.0 \u2014 21 models calibrate",
+      "description": "Calibrated 15 new models. MiMo-V2.5 and Llama-4-Maverick both score 100%. Groq llama-3.1-8b at 86% with ~50ms latency \u2014 fastest model in the fleet. Thinking model extraction fixed (Qwen3.x needs reaso",
+      "domain": "fleet-calibration",
+      "tags": [
+        "routing",
+        "v2",
+        "21-models"
+      ],
+      "tile_id": 3,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Domain boundary map: 4 domains \u00d7 2 model",
+      "description": "seed-mini magnitude: CA=\u221e acc=100%\nseed-mini operations: CA=\u221e acc=100%\nseed-mini code_depth: CA=\u221e acc=100%\nseed-mini reasoning_depth: CA=\u221e acc=100%\nglm-5-turbo magnitude: CA=3 acc=83%\nglm-5-turbo oper",
+      "domain": "fleet-calibration",
+      "tags": [],
+      "tile_id": 4,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -5
+      }
+    }
+  ],
+  "agents": [
+    {
+      "type": "agent",
+      "name": "fleet-calibration",
+      "color": "#ffd700",
+      "position": {
+        "x": -4,
+        "y": 1.5,
+        "z": -3
+      },
+      "scale": {
+        "x": 0.8,
+        "y": 1.8,
+        "z": 0.8
+      }
+    }
+  ],
+  "exits": [
+    {
+      "type": "exit",
+      "direction": "north",
+      "target": "Calibration 2026-05-15T09:02:11.649762Z",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": -9.0
+      },
+      "rotation": {
+        "y": 0.0
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "south",
+      "target": "Calibration 2026-05-15T09:02:36.995430Z",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": 9.0
+      },
+      "rotation": {
+        "y": 1.5707963267948966
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "east",
+      "target": "Bulk calibration: 10 unmapped models",
+      "position": {
+        "x": 9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 3.141592653589793
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "west",
+      "target": "Routing table v2.0 \u2014 21 models calibrate",
+      "position": {
+        "x": -9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 4.71238898038469
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    }
+  ],
+  "lights": [
+    {
+      "type": "ambient",
+      "color": "#404060",
+      "intensity": 0.4
+    },
+    {
+      "type": "point",
+      "color": "#ffd700",
+      "intensity": 0.8,
+      "position": {
+        "x": 0,
+        "y": 6,
+        "z": 0
+      },
+      "distance": 30
+    }
+  ],
+  "camera": {
+    "position": {
+      "x": 0,
+      "y": 4,
+      "z": 8
+    },
+    "lookAt": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "fov": 60
+  }
+}

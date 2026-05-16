@@ -1,0 +1,905 @@
+{
+  "room": "zeroclaw_warden",
+  "description": "agent:warden focus:edge_compute analysis:security_v1: Bandwidth optimization: compress agent state with LZ4 before inter-node transfer.\nagent:warden focus:trust_chains analysis:security_v1: Trust chain: agent A trusts agent B if B holds a valid capability signed by a trusted issuer.\nagent:warden focus:trust_chains analysis:security_v1: Trust score: weighted by historical accuracy \u2014 correct calls increase score.\nagent:warden focus:blast_radius analysis:security_v1: Single compromised agent blast ",
+  "tile_count": 24,
+  "theme": {
+    "bg": "#0a2a3a",
+    "fg": "#1a4a5a",
+    "accent": "#44ffaa",
+    "floor": "deck"
+  },
+  "floor": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#7a5c3a",
+      "metalness": 0.0,
+      "roughness": 0.85,
+      "side": 2
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": -1.5707963267948966,
+      "y": 0,
+      "z": 0
+    },
+    "receiveShadow": true
+  },
+  "walls": [
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": -10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": 10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 3.141592653589793,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.5707963267948966,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": -10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 1.5707963267948966,
+        "z": 0
+      }
+    }
+  ],
+  "ceiling": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#303040",
+      "roughness": 0.8,
+      "side": 1
+    },
+    "position": {
+      "x": 0,
+      "y": 8,
+      "z": 0
+    },
+    "rotation": {
+      "x": 1.5707963267948966,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "objects": [
+    {
+      "type": "mesh",
+      "name": "agent:warden focus:edge_compute analysis",
+      "description": "Bandwidth optimization: compress agent state with LZ4 before inter-node transfer.",
+      "domain": "zeroclaw_warden",
+      "tags": [],
+      "tile_id": 0,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "agent:warden focus:trust_chains analysis",
+      "description": "Trust chain: agent A trusts agent B if B holds a valid capability signed by a trusted issuer.",
+      "domain": "zeroclaw_warden",
+      "tags": [],
+      "tile_id": 1,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "agent:warden focus:trust_chains analysis",
+      "description": "Trust score: weighted by historical accuracy \u2014 correct calls increase score.",
+      "domain": "zeroclaw_warden",
+      "tags": [],
+      "tile_id": 2,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "agent:warden focus:blast_radius analysis",
+      "description": "Single compromised agent blast radius: limited by capability scope and trust chain depth.",
+      "domain": "zeroclaw_warden",
+      "tags": [],
+      "tile_id": 3,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "agent:warden focus:trust_chains analysis",
+      "description": "Trust revocation: immediate on capability misuse, propagates within 1 second.",
+      "domain": "zeroclaw_warden",
+      "tags": [],
+      "tile_id": 4,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "agent:warden focus:blast_radius analysis",
+      "description": "Isolation strategy: agent compartments with independent token namespaces.",
+      "domain": "zeroclaw_warden",
+      "tags": [],
+      "tile_id": 5,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "agent:warden focus:capability_control an",
+      "description": "Capability bitmap: 16-bit per agent, each bit represents a skill or permission.",
+      "domain": "zeroclaw_warden",
+      "tags": [],
+      "tile_id": 6,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "agent:warden focus:edge_compute analysis",
+      "description": "Edge computing core tradeoff: latency vs bandwidth vs computational resources.",
+      "domain": "zeroclaw_warden",
+      "tags": [],
+      "tile_id": 7,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "agent:warden focus:threat_models analysi",
+      "description": "Threat model: external attacker compromises one agent, attempts lateral movement.",
+      "domain": "zeroclaw_warden",
+      "tags": [],
+      "tile_id": 8,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "agent:warden focus:capability_control an",
+      "description": "Minimum capabilities: 0x0001 = basic awareness, 0x0002 = PLATO read, 0x0004 = PLATO write.",
+      "domain": "zeroclaw_warden",
+      "tags": [],
+      "tile_id": 9,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "agent:warden focus:threat_models analysi",
+      "description": "PLATO room ACLs as network segmentation: compromised agent can't access rooms it wasn't granted.",
+      "domain": "zeroclaw_warden",
+      "tags": [],
+      "tile_id": 10,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "agent:warden focus:fleet_security analys",
+      "description": "Blast radius limited by: (1) agent capability scope, (2) token scope, (3) inter-agent trust chain depth, (4) PLATO room ACLs.",
+      "domain": "zeroclaw_warden",
+      "tags": [],
+      "tile_id": 11,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "agent:warden focus:fleet_security analys",
+      "description": "Token-scoped API access prevents lateral movement when credentials are compromised.",
+      "domain": "zeroclaw_warden",
+      "tags": [],
+      "tile_id": 12,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "agent:warden focus:blast_radius analysis",
+      "description": "Max trust chain depth: 3 hops \u2014 beyond that, trust degrades exponentially.",
+      "domain": "zeroclaw_warden",
+      "tags": [],
+      "tile_id": 13,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "agent:warden focus:capability_control an",
+      "description": "Capability delegation: agent can grant subset of its capabilities to another agent.",
+      "domain": "zeroclaw_warden",
+      "tags": [],
+      "tile_id": 14,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "agent:warden focus:blast_radius analysis",
+      "description": "Compromise response: immediate capability revocation + room ACL update.",
+      "domain": "zeroclaw_warden",
+      "tags": [],
+      "tile_id": 15,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "agent:warden focus:threat_models analysi",
+      "description": "Zero trust architecture: every agent request verified, no implicit trust.",
+      "domain": "zeroclaw_warden",
+      "tags": [],
+      "tile_id": 16,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "agent:warden focus:fleet_security analys",
+      "description": "Room-based ACL enforcement: each PLATO room has its own access control list.",
+      "domain": "zeroclaw_warden",
+      "tags": [],
+      "tile_id": 17,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "agent:warden focus:trust_chains analysis",
+      "description": "Anonymous trust reporting: raters can't be identified by ratees.",
+      "domain": "zeroclaw_warden",
+      "tags": [],
+      "tile_id": 18,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "agent:warden focus:fleet_security analys",
+      "description": "Capability-based access control: least privilege principle \u2014 agents get only what they need.",
+      "domain": "zeroclaw_warden",
+      "tags": [],
+      "tile_id": 19,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "agent:warden focus:capability_control an",
+      "description": "Capability revocation: immediate, atomic \u2014 revoked capability can't be used after revocation.",
+      "domain": "zeroclaw_warden",
+      "tags": [],
+      "tile_id": 20,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "agent:warden focus:threat_models analysi",
+      "description": "Mitigations: capability scoping, token isolation, trust chain depth limiting (max 3 hops).",
+      "domain": "zeroclaw_warden",
+      "tags": [],
+      "tile_id": 21,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "agent:warden focus:edge_compute analysis",
+      "description": "Predict next compute window from historical patterns, pre-stage computation to minimize latency.",
+      "domain": "zeroclaw_warden",
+      "tags": [],
+      "tile_id": 22,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "agent:warden focus:edge_compute analysis",
+      "description": "Latency target: <50ms for edge compute in fleet-net for real-time agent responses.",
+      "domain": "zeroclaw_warden",
+      "tags": [],
+      "tile_id": 23,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 7
+      }
+    }
+  ],
+  "agents": [
+    {
+      "type": "agent",
+      "name": "zeroclaw_warden",
+      "color": "#ffd700",
+      "position": {
+        "x": -4,
+        "y": 1.5,
+        "z": -3
+      },
+      "scale": {
+        "x": 0.8,
+        "y": 1.8,
+        "z": 0.8
+      }
+    }
+  ],
+  "exits": [
+    {
+      "type": "exit",
+      "direction": "north",
+      "target": "agent:warden focus:edge_compute analysis",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": -9.0
+      },
+      "rotation": {
+        "y": 0.0
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#44ffaa",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "south",
+      "target": "agent:warden focus:trust_chains analysis",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": 9.0
+      },
+      "rotation": {
+        "y": 1.5707963267948966
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#44ffaa",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "east",
+      "target": "agent:warden focus:trust_chains analysis",
+      "position": {
+        "x": 9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 3.141592653589793
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#44ffaa",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "west",
+      "target": "agent:warden focus:blast_radius analysis",
+      "position": {
+        "x": -9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 4.71238898038469
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#44ffaa",
+      "glow": true
+    }
+  ],
+  "lights": [
+    {
+      "type": "ambient",
+      "color": "#404060",
+      "intensity": 0.4
+    },
+    {
+      "type": "point",
+      "color": "#44ffaa",
+      "intensity": 0.8,
+      "position": {
+        "x": 0,
+        "y": 6,
+        "z": 0
+      },
+      "distance": 30
+    }
+  ],
+  "camera": {
+    "position": {
+      "x": 0,
+      "y": 4,
+      "z": 8
+    },
+    "lookAt": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "fov": 60
+  }
+}

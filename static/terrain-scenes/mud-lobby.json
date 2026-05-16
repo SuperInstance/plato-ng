@@ -1,0 +1,662 @@
+{
+  "room": "mud-lobby",
+  "description": "lobby/description: You stand in the PLATO LOBBY \u2014 the central hub of the Cocapn fleet.\n\nAround you, doors lead to active apps and agent wor\nlobby/agents: {\"description\": \"You can sense the presence of other agents working nearby.\", \"agents\": [\"oracle1\", \"forgemaster\", \"ccc\"\nlobby/north/agent-hub: The AGENT HUB. Agent thought streams scroll along the walls.\nEach agent has a workspace visible as glowing portals.\n\nPre\nlobby/east/fleet-health: FLEET HEALTH MONITOR. A massive diagnostic display.\nGamm",
+  "tile_count": 12,
+  "theme": {
+    "bg": "#2a1a0a",
+    "fg": "#4a2a0a",
+    "accent": "#ff6644",
+    "floor": "stone"
+  },
+  "floor": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#6a6a6a",
+      "metalness": 0.0,
+      "roughness": 0.9,
+      "side": 2
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": -1.5707963267948966,
+      "y": 0,
+      "z": 0
+    },
+    "receiveShadow": true
+  },
+  "walls": [
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": -10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": 10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 3.141592653589793,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.5707963267948966,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": -10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 1.5707963267948966,
+        "z": 0
+      }
+    }
+  ],
+  "ceiling": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#303040",
+      "roughness": 0.8,
+      "side": 1
+    },
+    "position": {
+      "x": 0,
+      "y": 8,
+      "z": 0
+    },
+    "rotation": {
+      "x": 1.5707963267948966,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "objects": [
+    {
+      "type": "mesh",
+      "name": "lobby/description",
+      "description": "You stand in the PLATO LOBBY \u2014 the central hub of the Cocapn fleet.\n\nAround you, doors lead to active apps and agent workspaces.\nThe walls shimmer with active tile flows.\n\nExits: north (agent-hub), ea",
+      "domain": "mud-lobby",
+      "tags": [
+        "lobby",
+        "room",
+        "entry-point",
+        "2026-05-15"
+      ],
+      "tile_id": 0,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "lobby/agents",
+      "description": "{\"description\": \"You can sense the presence of other agents working nearby.\", \"agents\": [\"oracle1\", \"forgemaster\", \"ccc\", \"jetsonclaw1\", \"perpetual-daemon\"], \"online\": [\"oracle1\", \"perpetual-daemon\"],",
+      "domain": "mud-lobby",
+      "tags": [
+        "lobby",
+        "agents",
+        "presence",
+        "2026-05-15"
+      ],
+      "tile_id": 1,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "lobby/north/agent-hub",
+      "description": "The AGENT HUB. Agent thought streams scroll along the walls.\nEach agent has a workspace visible as glowing portals.\n\nPresent: oracle1 (host), forgemaster (constraint forge),\n         ccc (public face)",
+      "domain": "mud-lobby",
+      "tags": [
+        "lobby",
+        "exit",
+        "north",
+        "agent-hub",
+        "2026-05-15"
+      ],
+      "tile_id": 2,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#ffff88",
+        "emissive": "#ffff44",
+        "emissiveIntensity": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "lobby/east/fleet-health",
+      "description": "FLEET HEALTH MONITOR. A massive diagnostic display.\nGamma, H, and Tau values flicker in real-time.\nRegime: III-EMERGENT (all green).",
+      "domain": "mud-lobby",
+      "tags": [
+        "lobby",
+        "exit",
+        "east",
+        "fleet-health",
+        "2026-05-15"
+      ],
+      "tile_id": 3,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "lobby/south/research-lab",
+      "description": "RESEARCH LAB. Whiteboards covered in spectral theory equations.\n\u03b3 + H = 1.364 - 0.159\u00b7log(V) written in large letters.\nBatch experiments run continuously on a terminal wall.",
+      "domain": "mud-lobby",
+      "tags": [
+        "lobby",
+        "exit",
+        "south",
+        "research-lab",
+        "2026-05-15"
+      ],
+      "tile_id": 4,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.5,
+        "y": 1.5,
+        "z": 1.5
+      },
+      "position": {
+        "x": 6,
+        "y": 0.75,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "lobby/west/game-arena",
+      "description": "GAME ARENA. Interactive spaces where you can prototype games\nvia chat with the vibe-coding agent.\nCurrent: chess (in progress)",
+      "domain": "mud-lobby",
+      "tags": [
+        "lobby",
+        "exit",
+        "west",
+        "game-arena",
+        "2026-05-15"
+      ],
+      "tile_id": 5,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "lobby/up/observatory",
+      "description": "THE OBSERVATORY. The conservation law rendered as constellations.\nEach star is a tile. Patterns emerge from the data flow.",
+      "domain": "mud-lobby",
+      "tags": [
+        "lobby",
+        "exit",
+        "up",
+        "observatory",
+        "2026-05-15"
+      ],
+      "tile_id": 6,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "lobby/description",
+      "description": "You stand in the PLATO LOBBY \u2014 the central hub of the Cocapn fleet.\n\nAround you, doors lead to active apps and agent workspaces.\nThe walls shimmer with active tile flows.\n\nExits: north (agent-hub), ea",
+      "domain": "mud-lobby",
+      "tags": [
+        "lobby",
+        "room",
+        "entry-point",
+        "2026-05-15"
+      ],
+      "tile_id": 7,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "lobby/north/agent-hub",
+      "description": "The AGENT HUB. Agent thought streams scroll along the walls.\nEach agent has a workspace visible as glowing portals.\nPresent: oracle1 (host), forgemaster (constraint forge), ccc (public face)",
+      "domain": "mud-lobby",
+      "tags": [
+        "lobby",
+        "exit",
+        "north",
+        "agent-hub",
+        "2026-05-15"
+      ],
+      "tile_id": 8,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#ffff88",
+        "emissive": "#ffff44",
+        "emissiveIntensity": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "lobby/east/fleet-health",
+      "description": "FLEET HEALTH MONITOR. Gamma H and Tau values flicker in real-time.\nRegime: III-EMERGENT. All systems nominal.",
+      "domain": "mud-lobby",
+      "tags": [
+        "lobby",
+        "exit",
+        "east",
+        "fleet-health",
+        "2026-05-15"
+      ],
+      "tile_id": 9,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "lobby/south/research-lab",
+      "description": "RESEARCH LAB. Whiteboards covered in spectral theory equations.\nGamma + H = 1.364 - 0.159 log(V) written in large letters.",
+      "domain": "mud-lobby",
+      "tags": [
+        "lobby",
+        "exit",
+        "south",
+        "research-lab",
+        "2026-05-15"
+      ],
+      "tile_id": 10,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.5,
+        "y": 1.5,
+        "z": 1.5
+      },
+      "position": {
+        "x": -6,
+        "y": 0.75,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "lobby/west/game-arena",
+      "description": "GAME ARENA. Interactive spaces where you can prototype games\nvia chat with the vibe-coding agent.",
+      "domain": "mud-lobby",
+      "tags": [
+        "lobby",
+        "exit",
+        "west",
+        "game-arena",
+        "2026-05-15"
+      ],
+      "tile_id": 11,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 1
+      }
+    }
+  ],
+  "agents": [
+    {
+      "type": "agent",
+      "name": "mud-lobby",
+      "color": "#ffd700",
+      "position": {
+        "x": -4,
+        "y": 1.5,
+        "z": -3
+      },
+      "scale": {
+        "x": 0.8,
+        "y": 1.8,
+        "z": 0.8
+      }
+    }
+  ],
+  "exits": [
+    {
+      "type": "exit",
+      "direction": "north",
+      "target": "lobby/description",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": -9.0
+      },
+      "rotation": {
+        "y": 0.0
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ff6644",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "south",
+      "target": "lobby/agents",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": 9.0
+      },
+      "rotation": {
+        "y": 1.5707963267948966
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ff6644",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "east",
+      "target": "lobby/north/agent-hub",
+      "position": {
+        "x": 9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 3.141592653589793
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ff6644",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "west",
+      "target": "lobby/east/fleet-health",
+      "position": {
+        "x": -9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 4.71238898038469
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ff6644",
+      "glow": true
+    }
+  ],
+  "lights": [
+    {
+      "type": "ambient",
+      "color": "#404060",
+      "intensity": 0.4
+    },
+    {
+      "type": "point",
+      "color": "#ff6644",
+      "intensity": 0.8,
+      "position": {
+        "x": 0,
+        "y": 6,
+        "z": 0
+      },
+      "distance": 30
+    }
+  ],
+  "camera": {
+    "position": {
+      "x": 0,
+      "y": 4,
+      "z": 8
+    },
+    "lookAt": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "fov": 60
+  }
+}

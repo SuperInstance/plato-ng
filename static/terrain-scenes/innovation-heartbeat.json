@@ -1,0 +1,2881 @@
+{
+  "room": "innovation-heartbeat",
+  "description": "[09:35:56] C333: Ring buffer wrap: Hypothesis: Ring buffer correctly wraps at 1M tiles with no corruption\nDesign: Write 1.2M tiles, read back last 100, ver\nQ from C333: Ring buffer wrap: Next round questions:\n  Can Ring buffer wrap be reproduced with different parameters?\n  What's the optimal parameter ran\n[09:45:56] C334: Memory fragmentation: Hypothesis: Penrose allocator does not fragment (aperiodic guarantee)\nDesign: Random allocate/free 10000 cycles, measure\nQ from C334: Memory fragmentatio",
+  "tile_count": 100,
+  "theme": {
+    "bg": "#0a2a3a",
+    "fg": "#1a4a5a",
+    "accent": "#44ffaa",
+    "floor": "deck"
+  },
+  "floor": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#7a5c3a",
+      "metalness": 0.0,
+      "roughness": 0.85,
+      "side": 2
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": -1.5707963267948966,
+      "y": 0,
+      "z": 0
+    },
+    "receiveShadow": true
+  },
+  "walls": [
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": -10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": 10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 3.141592653589793,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.5707963267948966,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": -10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 1.5707963267948966,
+        "z": 0
+      }
+    }
+  ],
+  "ceiling": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#303040",
+      "roughness": 0.8,
+      "side": 1
+    },
+    "position": {
+      "x": 0,
+      "y": 8,
+      "z": 0
+    },
+    "rotation": {
+      "x": 1.5707963267948966,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "objects": [
+    {
+      "type": "mesh",
+      "name": "[09:35:56] C333: Ring buffer wrap",
+      "description": "Hypothesis: Ring buffer correctly wraps at 1M tiles with no corruption\nDesign: Write 1.2M tiles, read back last 100, verify against expected values\nResult (444.9ms):\nRing buffer: 50400000 tiles (4806.",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 0,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C333: Ring buffer wrap",
+      "description": "Next round questions:\n  Can Ring buffer wrap be reproduced with different parameters?\n  What's the optimal parameter range for Ring buffer wrap?\n  Does Ring buffer wrap hold on larger/smaller tile bat",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 1,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": -3,
+        "y": 0.25,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[09:45:56] C334: Memory fragmentation",
+      "description": "Hypothesis: Penrose allocator does not fragment (aperiodic guarantee)\nDesign: Random allocate/free 10000 cycles, measure free region count\nResult (6.7ms):\nPenrose: c_int(0) free, c_int(10) used, c_int",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 2,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C334: Memory fragmentation",
+      "description": "Next round questions:\n  Can Memory fragmentation be reproduced with different parameters?\n  What's the optimal parameter range for Memory fragmentation?\n  Does Memory fragmentation hold on larger/smal",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 3,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 3,
+        "y": 0.25,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[09:55:57] C335: FP16 precision loss",
+      "description": "Hypothesis: FP16 preserves enough precision for gate decisions (confidence < 0.01 error)\nDesign: Convert 10000 confidence values FP32\u2192FP16\u2192FP32, measure error distribution\nResult (9.6ms):\nFP16\u2192FP32: m",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 4,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C335: FP16 precision loss",
+      "description": "Next round questions:\n  Can FP16 precision loss be reproduced with different parameters?\n  What's the optimal parameter range for FP16 precision loss?\n  Does FP16 precision loss hold on larger/smaller",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 5,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": -6,
+        "y": 0.25,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[10:05:57] C336: Hash collision rate",
+      "description": "Hypothesis: Golden-ratio hash produces zero collisions at N < 10\u2076\nDesign: Hash 10K, 100K, 1M values, count collisions\nResult (139.3ms):\nHash collisions: 0/100000 (rate: 24930/100000)\n\nGenerating next ",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 6,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C336: Hash collision rate",
+      "description": "Next round questions:\n  Can Hash collision rate be reproduced with different parameters?\n  What's the optimal parameter range for Hash collision rate?\n  Does Hash collision rate hold on larger/smaller",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 7,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 0,
+        "y": 0.25,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[10:15:57] C337: Penrose alternate phi",
+      "description": "Hypothesis: Non-golden ratios also produce aperiodic tilings with different growth rates\nDesign: Generate tilings with phis: ['1.6180', '2.4142', '3.3028', '2.7321']\nResult (0.0ms):\ngolden(\u03c6=1.6180): ",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 8,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C337: Penrose alternate phi",
+      "description": "Next round questions:\n  Can Penrose alternate phi be reproduced with different parameters?\n  What's the optimal parameter range for Penrose alternate phi?\n  Does Penrose alternate phi hold on larger/s",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 9,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 6,
+        "y": 0.25,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[10:25:57] C338: Contract scaling law",
+      "description": "Hypothesis: Contract throughput follows n\u00b2 with discrete jumps at cache-line boundaries\nDesign: Sweep n from 100 to 10000, measure throughput at each point\nResult (10.1ms):\nn=  100: 0.02B/s (0.62ms)\nn",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 10,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C338: Contract scaling law",
+      "description": "Next round questions:\n  Can Contract scaling law be reproduced with different parameters?\n  What's the optimal parameter range for Contract scaling law?\n  Does Contract scaling law hold on larger/smal",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 11,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": -3,
+        "y": 0.25,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[10:45:57] C340: Ring buffer wrap",
+      "description": "Hypothesis: Ring buffer correctly wraps at 1M tiles with no corruption\nDesign: Write 1.2M tiles, read back last 100, verify against expected values\nResult (440.2ms):\nRing buffer: 51450000 tiles (4906.",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 12,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C340: Ring buffer wrap",
+      "description": "Next round questions:\n  Can Ring buffer wrap be reproduced with different parameters?\n  What's the optimal parameter range for Ring buffer wrap?\n  Does Ring buffer wrap hold on larger/smaller tile bat",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 13,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 3,
+        "y": 0.25,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[10:55:58] C341: Memory fragmentation",
+      "description": "Hypothesis: Penrose allocator does not fragment (aperiodic guarantee)\nDesign: Random allocate/free 10000 cycles, measure free region count\nResult (6.8ms):\nPenrose: c_int(0) free, c_int(10) used, c_int",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 14,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C341: Memory fragmentation",
+      "description": "Next round questions:\n  Can Memory fragmentation be reproduced with different parameters?\n  What's the optimal parameter range for Memory fragmentation?\n  Does Memory fragmentation hold on larger/smal",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 15,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": -6,
+        "y": 0.25,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[11:05:58] C342: FP16 precision loss",
+      "description": "Hypothesis: FP16 preserves enough precision for gate decisions (confidence < 0.01 error)\nDesign: Convert 10000 confidence values FP32\u2192FP16\u2192FP32, measure error distribution\nResult (9.6ms):\nFP16\u2192FP32: m",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 16,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C342: FP16 precision loss",
+      "description": "Next round questions:\n  Can FP16 precision loss be reproduced with different parameters?\n  What's the optimal parameter range for FP16 precision loss?\n  Does FP16 precision loss hold on larger/smaller",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 17,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 0,
+        "y": 0.25,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[11:15:58] C343: Hash collision rate",
+      "description": "Hypothesis: Golden-ratio hash produces zero collisions at N < 10\u2076\nDesign: Hash 10K, 100K, 1M values, count collisions\nResult (139.1ms):\nHash collisions: 0/100000 (rate: 24992/100000)\n\nGenerating next ",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 18,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C343: Hash collision rate",
+      "description": "Next round questions:\n  Can Hash collision rate be reproduced with different parameters?\n  What's the optimal parameter range for Hash collision rate?\n  Does Hash collision rate hold on larger/smaller",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 19,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 6,
+        "y": 0.25,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[11:25:58] C344: Penrose alternate phi",
+      "description": "Hypothesis: Non-golden ratios also produce aperiodic tilings with different growth rates\nDesign: Generate tilings with phis: ['1.6180', '2.4142', '3.3028', '2.7321']\nResult (0.0ms):\ngolden(\u03c6=1.6180): ",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 20,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C344: Penrose alternate phi",
+      "description": "Next round questions:\n  Can Penrose alternate phi be reproduced with different parameters?\n  What's the optimal parameter range for Penrose alternate phi?\n  Does Penrose alternate phi hold on larger/s",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 21,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": -3,
+        "y": 0.25,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[11:35:58] C345: Contract scaling law",
+      "description": "Hypothesis: Contract throughput follows n\u00b2 with discrete jumps at cache-line boundaries\nDesign: Sweep n from 100 to 10000, measure throughput at each point\nResult (10.4ms):\nn=  100: 0.03B/s (0.29ms)\nn",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 22,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C345: Contract scaling law",
+      "description": "Next round questions:\n  Can Contract scaling law be reproduced with different parameters?\n  What's the optimal parameter range for Contract scaling law?\n  Does Contract scaling law hold on larger/smal",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 23,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 3,
+        "y": 0.25,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[11:55:58] C347: Ring buffer wrap",
+      "description": "Hypothesis: Ring buffer correctly wraps at 1M tiles with no corruption\nDesign: Write 1.2M tiles, read back last 100, verify against expected values\nResult (457.5ms):\nRing buffer: 52500000 tiles (5006.",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 24,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C347: Ring buffer wrap",
+      "description": "Next round questions:\n  Can Ring buffer wrap be reproduced with different parameters?\n  What's the optimal parameter range for Ring buffer wrap?\n  Does Ring buffer wrap hold on larger/smaller tile bat",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 25,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": -6,
+        "y": 0.25,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[12:05:59] C348: Memory fragmentation",
+      "description": "Hypothesis: Penrose allocator does not fragment (aperiodic guarantee)\nDesign: Random allocate/free 10000 cycles, measure free region count\nResult (6.8ms):\nPenrose: c_int(0) free, c_int(10) used, c_int",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 26,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C348: Memory fragmentation",
+      "description": "Next round questions:\n  Can Memory fragmentation be reproduced with different parameters?\n  What's the optimal parameter range for Memory fragmentation?\n  Does Memory fragmentation hold on larger/smal",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 27,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 0,
+        "y": 0.25,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[12:15:59] C349: FP16 precision loss",
+      "description": "Hypothesis: FP16 preserves enough precision for gate decisions (confidence < 0.01 error)\nDesign: Convert 10000 confidence values FP32\u2192FP16\u2192FP32, measure error distribution\nResult (9.7ms):\nFP16\u2192FP32: m",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 28,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C349: FP16 precision loss",
+      "description": "Next round questions:\n  Can FP16 precision loss be reproduced with different parameters?\n  What's the optimal parameter range for FP16 precision loss?\n  Does FP16 precision loss hold on larger/smaller",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 29,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 6,
+        "y": 0.25,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[12:25:59] C350: Hash collision rate",
+      "description": "Hypothesis: Golden-ratio hash produces zero collisions at N < 10\u2076\nDesign: Hash 10K, 100K, 1M values, count collisions\nResult (142.7ms):\nHash collisions: 0/100000 (rate: 24950/100000)\n\nGenerating next ",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 30,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C350: Hash collision rate",
+      "description": "Next round questions:\n  Can Hash collision rate be reproduced with different parameters?\n  What's the optimal parameter range for Hash collision rate?\n  Does Hash collision rate hold on larger/smaller",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 31,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": -3,
+        "y": 0.25,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[12:35:59] C351: Penrose alternate phi",
+      "description": "Hypothesis: Non-golden ratios also produce aperiodic tilings with different growth rates\nDesign: Generate tilings with phis: ['1.6180', '2.4142', '3.3028', '2.7321']\nResult (0.0ms):\ngolden(\u03c6=1.6180): ",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 32,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C351: Penrose alternate phi",
+      "description": "Next round questions:\n  Can Penrose alternate phi be reproduced with different parameters?\n  What's the optimal parameter range for Penrose alternate phi?\n  Does Penrose alternate phi hold on larger/s",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 33,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 3,
+        "y": 0.25,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[12:46:00] C352: Contract scaling law",
+      "description": "Hypothesis: Contract throughput follows n\u00b2 with discrete jumps at cache-line boundaries\nDesign: Sweep n from 100 to 10000, measure throughput at each point\nResult (10.3ms):\nn=  100: 0.01B/s (0.72ms)\nn",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 34,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C352: Contract scaling law",
+      "description": "Next round questions:\n  Can Contract scaling law be reproduced with different parameters?\n  What's the optimal parameter range for Contract scaling law?\n  Does Contract scaling law hold on larger/smal",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 35,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": -6,
+        "y": 0.25,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[13:06:00] C354: Ring buffer wrap",
+      "description": "Hypothesis: Ring buffer correctly wraps at 1M tiles with no corruption\nDesign: Write 1.2M tiles, read back last 100, verify against expected values\nResult (460.8ms):\nRing buffer: 53550000 tiles (5106.",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 36,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C354: Ring buffer wrap",
+      "description": "Next round questions:\n  Can Ring buffer wrap be reproduced with different parameters?\n  What's the optimal parameter range for Ring buffer wrap?\n  Does Ring buffer wrap hold on larger/smaller tile bat",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 37,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 0,
+        "y": 0.25,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[13:16:00] C355: Memory fragmentation",
+      "description": "Hypothesis: Penrose allocator does not fragment (aperiodic guarantee)\nDesign: Random allocate/free 10000 cycles, measure free region count\nResult (6.7ms):\nPenrose: c_int(0) free, c_int(10) used, c_int",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 38,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C355: Memory fragmentation",
+      "description": "Next round questions:\n  Can Memory fragmentation be reproduced with different parameters?\n  What's the optimal parameter range for Memory fragmentation?\n  Does Memory fragmentation hold on larger/smal",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 39,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 6,
+        "y": 0.25,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[13:26:00] C356: FP16 precision loss",
+      "description": "Hypothesis: FP16 preserves enough precision for gate decisions (confidence < 0.01 error)\nDesign: Convert 10000 confidence values FP32\u2192FP16\u2192FP32, measure error distribution\nResult (9.8ms):\nFP16\u2192FP32: m",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 40,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C356: FP16 precision loss",
+      "description": "Next round questions:\n  Can FP16 precision loss be reproduced with different parameters?\n  What's the optimal parameter range for FP16 precision loss?\n  Does FP16 precision loss hold on larger/smaller",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 41,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": -3,
+        "y": 0.25,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[13:36:01] C357: Hash collision rate",
+      "description": "Hypothesis: Golden-ratio hash produces zero collisions at N < 10\u2076\nDesign: Hash 10K, 100K, 1M values, count collisions\nResult (143.4ms):\nHash collisions: 0/100000 (rate: 25039/100000)\n\nGenerating next ",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 42,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C357: Hash collision rate",
+      "description": "Next round questions:\n  Can Hash collision rate be reproduced with different parameters?\n  What's the optimal parameter range for Hash collision rate?\n  Does Hash collision rate hold on larger/smaller",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 43,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 3,
+        "y": 0.25,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[13:46:01] C358: Penrose alternate phi",
+      "description": "Hypothesis: Non-golden ratios also produce aperiodic tilings with different growth rates\nDesign: Generate tilings with phis: ['1.6180', '2.4142', '3.3028', '2.7321']\nResult (0.0ms):\ngolden(\u03c6=1.6180): ",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 44,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C358: Penrose alternate phi",
+      "description": "Next round questions:\n  Can Penrose alternate phi be reproduced with different parameters?\n  What's the optimal parameter range for Penrose alternate phi?\n  Does Penrose alternate phi hold on larger/s",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 45,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": -6,
+        "y": 0.25,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[13:56:01] C359: Contract scaling law",
+      "description": "Hypothesis: Contract throughput follows n\u00b2 with discrete jumps at cache-line boundaries\nDesign: Sweep n from 100 to 10000, measure throughput at each point\nResult (10.1ms):\nn=  100: 0.03B/s (0.29ms)\nn",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 46,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C359: Contract scaling law",
+      "description": "Next round questions:\n  Can Contract scaling law be reproduced with different parameters?\n  What's the optimal parameter range for Contract scaling law?\n  Does Contract scaling law hold on larger/smal",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 47,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 0,
+        "y": 0.25,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[14:16:01] C361: Ring buffer wrap",
+      "description": "Hypothesis: Ring buffer correctly wraps at 1M tiles with no corruption\nDesign: Write 1.2M tiles, read back last 100, verify against expected values\nResult (458.5ms):\nRing buffer: 54600000 tiles (5207.",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 48,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C361: Ring buffer wrap",
+      "description": "Next round questions:\n  Can Ring buffer wrap be reproduced with different parameters?\n  What's the optimal parameter range for Ring buffer wrap?\n  Does Ring buffer wrap hold on larger/smaller tile bat",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 49,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 6,
+        "y": 0.25,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[14:26:02] C362: Memory fragmentation",
+      "description": "Hypothesis: Penrose allocator does not fragment (aperiodic guarantee)\nDesign: Random allocate/free 10000 cycles, measure free region count\nResult (7.0ms):\nPenrose: c_int(0) free, c_int(10) used, c_int",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 50,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C362: Memory fragmentation",
+      "description": "Next round questions:\n  Can Memory fragmentation be reproduced with different parameters?\n  What's the optimal parameter range for Memory fragmentation?\n  Does Memory fragmentation hold on larger/smal",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 51,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": -3,
+        "y": 0.25,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[14:36:02] C363: FP16 precision loss",
+      "description": "Hypothesis: FP16 preserves enough precision for gate decisions (confidence < 0.01 error)\nDesign: Convert 10000 confidence values FP32\u2192FP16\u2192FP32, measure error distribution\nResult (9.6ms):\nFP16\u2192FP32: m",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 52,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C363: FP16 precision loss",
+      "description": "Next round questions:\n  Can FP16 precision loss be reproduced with different parameters?\n  What's the optimal parameter range for FP16 precision loss?\n  Does FP16 precision loss hold on larger/smaller",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 53,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 3,
+        "y": 0.25,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[14:46:02] C364: Hash collision rate",
+      "description": "Hypothesis: Golden-ratio hash produces zero collisions at N < 10\u2076\nDesign: Hash 10K, 100K, 1M values, count collisions\nResult (143.0ms):\nHash collisions: 0/100000 (rate: 24860/100000)\n\nGenerating next ",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 54,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C364: Hash collision rate",
+      "description": "Next round questions:\n  Can Hash collision rate be reproduced with different parameters?\n  What's the optimal parameter range for Hash collision rate?\n  Does Hash collision rate hold on larger/smaller",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 55,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": -6,
+        "y": 0.25,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[14:56:02] C365: Penrose alternate phi",
+      "description": "Hypothesis: Non-golden ratios also produce aperiodic tilings with different growth rates\nDesign: Generate tilings with phis: ['1.6180', '2.4142', '3.3028', '2.7321']\nResult (0.0ms):\ngolden(\u03c6=1.6180): ",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 56,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C365: Penrose alternate phi",
+      "description": "Next round questions:\n  Can Penrose alternate phi be reproduced with different parameters?\n  What's the optimal parameter range for Penrose alternate phi?\n  Does Penrose alternate phi hold on larger/s",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 57,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 0,
+        "y": 0.25,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[15:06:02] C366: Contract scaling law",
+      "description": "Hypothesis: Contract throughput follows n\u00b2 with discrete jumps at cache-line boundaries\nDesign: Sweep n from 100 to 10000, measure throughput at each point\nResult (11.5ms):\nn=  100: 0.01B/s (1.16ms)\nn",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 58,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C366: Contract scaling law",
+      "description": "Next round questions:\n  Can Contract scaling law be reproduced with different parameters?\n  What's the optimal parameter range for Contract scaling law?\n  Does Contract scaling law hold on larger/smal",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 59,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 6,
+        "y": 0.25,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[15:26:02] C368: Ring buffer wrap",
+      "description": "Hypothesis: Ring buffer correctly wraps at 1M tiles with no corruption\nDesign: Write 1.2M tiles, read back last 100, verify against expected values\nResult (446.7ms):\nRing buffer: 55650000 tiles (5307.",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 60,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C368: Ring buffer wrap",
+      "description": "Next round questions:\n  Can Ring buffer wrap be reproduced with different parameters?\n  What's the optimal parameter range for Ring buffer wrap?\n  Does Ring buffer wrap hold on larger/smaller tile bat",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 61,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": -3,
+        "y": 0.25,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[15:36:03] C369: Memory fragmentation",
+      "description": "Hypothesis: Penrose allocator does not fragment (aperiodic guarantee)\nDesign: Random allocate/free 10000 cycles, measure free region count\nResult (6.8ms):\nPenrose: c_int(0) free, c_int(10) used, c_int",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 62,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C369: Memory fragmentation",
+      "description": "Next round questions:\n  Can Memory fragmentation be reproduced with different parameters?\n  What's the optimal parameter range for Memory fragmentation?\n  Does Memory fragmentation hold on larger/smal",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 63,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 3,
+        "y": 0.25,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[15:46:03] C370: FP16 precision loss",
+      "description": "Hypothesis: FP16 preserves enough precision for gate decisions (confidence < 0.01 error)\nDesign: Convert 10000 confidence values FP32\u2192FP16\u2192FP32, measure error distribution\nResult (9.7ms):\nFP16\u2192FP32: m",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 64,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C370: FP16 precision loss",
+      "description": "Next round questions:\n  Can FP16 precision loss be reproduced with different parameters?\n  What's the optimal parameter range for FP16 precision loss?\n  Does FP16 precision loss hold on larger/smaller",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 65,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": -6,
+        "y": 0.25,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[15:56:03] C371: Hash collision rate",
+      "description": "Hypothesis: Golden-ratio hash produces zero collisions at N < 10\u2076\nDesign: Hash 10K, 100K, 1M values, count collisions\nResult (143.5ms):\nHash collisions: 0/100000 (rate: 24958/100000)\n\nGenerating next ",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 66,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C371: Hash collision rate",
+      "description": "Next round questions:\n  Can Hash collision rate be reproduced with different parameters?\n  What's the optimal parameter range for Hash collision rate?\n  Does Hash collision rate hold on larger/smaller",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 67,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 0,
+        "y": 0.25,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[16:06:03] C372: Penrose alternate phi",
+      "description": "Hypothesis: Non-golden ratios also produce aperiodic tilings with different growth rates\nDesign: Generate tilings with phis: ['1.6180', '2.4142', '3.3028', '2.7321']\nResult (0.0ms):\ngolden(\u03c6=1.6180): ",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 68,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C372: Penrose alternate phi",
+      "description": "Next round questions:\n  Can Penrose alternate phi be reproduced with different parameters?\n  What's the optimal parameter range for Penrose alternate phi?\n  Does Penrose alternate phi hold on larger/s",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 69,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 6,
+        "y": 0.25,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[16:16:04] C373: Contract scaling law",
+      "description": "Hypothesis: Contract throughput follows n\u00b2 with discrete jumps at cache-line boundaries\nDesign: Sweep n from 100 to 10000, measure throughput at each point\nResult (18.1ms):\nn=  100: 0.02B/s (0.49ms)\nn",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 70,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C373: Contract scaling law",
+      "description": "Next round questions:\n  Can Contract scaling law be reproduced with different parameters?\n  What's the optimal parameter range for Contract scaling law?\n  Does Contract scaling law hold on larger/smal",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 71,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": -3,
+        "y": 0.25,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[16:36:04] C375: Ring buffer wrap",
+      "description": "Hypothesis: Ring buffer correctly wraps at 1M tiles with no corruption\nDesign: Write 1.2M tiles, read back last 100, verify against expected values\nResult (459.0ms):\nRing buffer: 56700000 tiles (5407.",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 72,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C375: Ring buffer wrap",
+      "description": "Next round questions:\n  Can Ring buffer wrap be reproduced with different parameters?\n  What's the optimal parameter range for Ring buffer wrap?\n  Does Ring buffer wrap hold on larger/smaller tile bat",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 73,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 3,
+        "y": 0.25,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[16:46:04] C376: Memory fragmentation",
+      "description": "Hypothesis: Penrose allocator does not fragment (aperiodic guarantee)\nDesign: Random allocate/free 10000 cycles, measure free region count\nResult (6.7ms):\nPenrose: c_int(1) free, c_int(9) used, c_int(",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 74,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C376: Memory fragmentation",
+      "description": "Next round questions:\n  Can Memory fragmentation be reproduced with different parameters?\n  What's the optimal parameter range for Memory fragmentation?\n  Does Memory fragmentation hold on larger/smal",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 75,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": -6,
+        "y": 0.25,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[16:56:04] C377: FP16 precision loss",
+      "description": "Hypothesis: FP16 preserves enough precision for gate decisions (confidence < 0.01 error)\nDesign: Convert 10000 confidence values FP32\u2192FP16\u2192FP32, measure error distribution\nResult (9.7ms):\nFP16\u2192FP32: m",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 76,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C377: FP16 precision loss",
+      "description": "Next round questions:\n  Can FP16 precision loss be reproduced with different parameters?\n  What's the optimal parameter range for FP16 precision loss?\n  Does FP16 precision loss hold on larger/smaller",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 77,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 0,
+        "y": 0.25,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[17:06:05] C378: Hash collision rate",
+      "description": "Hypothesis: Golden-ratio hash produces zero collisions at N < 10\u2076\nDesign: Hash 10K, 100K, 1M values, count collisions\nResult (142.0ms):\nHash collisions: 0/100000 (rate: 25074/100000)\n\nGenerating next ",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 78,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C378: Hash collision rate",
+      "description": "Next round questions:\n  Can Hash collision rate be reproduced with different parameters?\n  What's the optimal parameter range for Hash collision rate?\n  Does Hash collision rate hold on larger/smaller",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 79,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 6,
+        "y": 0.25,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[17:16:05] C379: Penrose alternate phi",
+      "description": "Hypothesis: Non-golden ratios also produce aperiodic tilings with different growth rates\nDesign: Generate tilings with phis: ['1.6180', '2.4142', '3.3028', '2.7321']\nResult (0.0ms):\ngolden(\u03c6=1.6180): ",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 80,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C379: Penrose alternate phi",
+      "description": "Next round questions:\n  Can Penrose alternate phi be reproduced with different parameters?\n  What's the optimal parameter range for Penrose alternate phi?\n  Does Penrose alternate phi hold on larger/s",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 81,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": -3,
+        "y": 0.25,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[17:26:05] C380: Contract scaling law",
+      "description": "Hypothesis: Contract throughput follows n\u00b2 with discrete jumps at cache-line boundaries\nDesign: Sweep n from 100 to 10000, measure throughput at each point\nResult (10.3ms):\nn=  100: 0.04B/s (0.23ms)\nn",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 82,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C380: Contract scaling law",
+      "description": "Next round questions:\n  Can Contract scaling law be reproduced with different parameters?\n  What's the optimal parameter range for Contract scaling law?\n  Does Contract scaling law hold on larger/smal",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 83,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 3,
+        "y": 0.25,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[17:46:05] C382: Ring buffer wrap",
+      "description": "Hypothesis: Ring buffer correctly wraps at 1M tiles with no corruption\nDesign: Write 1.2M tiles, read back last 100, verify against expected values\nResult (445.5ms):\nRing buffer: 57750000 tiles (5507.",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 84,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C382: Ring buffer wrap",
+      "description": "Next round questions:\n  Can Ring buffer wrap be reproduced with different parameters?\n  What's the optimal parameter range for Ring buffer wrap?\n  Does Ring buffer wrap hold on larger/smaller tile bat",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 85,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": -6,
+        "y": 0.25,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[17:56:06] C383: Memory fragmentation",
+      "description": "Hypothesis: Penrose allocator does not fragment (aperiodic guarantee)\nDesign: Random allocate/free 10000 cycles, measure free region count\nResult (6.7ms):\nPenrose: c_int(1) free, c_int(9) used, c_int(",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 86,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C383: Memory fragmentation",
+      "description": "Next round questions:\n  Can Memory fragmentation be reproduced with different parameters?\n  What's the optimal parameter range for Memory fragmentation?\n  Does Memory fragmentation hold on larger/smal",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 87,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 0,
+        "y": 0.25,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[18:06:06] C384: FP16 precision loss",
+      "description": "Hypothesis: FP16 preserves enough precision for gate decisions (confidence < 0.01 error)\nDesign: Convert 10000 confidence values FP32\u2192FP16\u2192FP32, measure error distribution\nResult (9.8ms):\nFP16\u2192FP32: m",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 88,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C384: FP16 precision loss",
+      "description": "Next round questions:\n  Can FP16 precision loss be reproduced with different parameters?\n  What's the optimal parameter range for FP16 precision loss?\n  Does FP16 precision loss hold on larger/smaller",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 89,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 6,
+        "y": 0.25,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[18:16:06] C385: Hash collision rate",
+      "description": "Hypothesis: Golden-ratio hash produces zero collisions at N < 10\u2076\nDesign: Hash 10K, 100K, 1M values, count collisions\nResult (142.6ms):\nHash collisions: 0/100000 (rate: 25094/100000)\n\nGenerating next ",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 90,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C385: Hash collision rate",
+      "description": "Next round questions:\n  Can Hash collision rate be reproduced with different parameters?\n  What's the optimal parameter range for Hash collision rate?\n  Does Hash collision rate hold on larger/smaller",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 91,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": -3,
+        "y": 0.25,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[18:26:06] C386: Penrose alternate phi",
+      "description": "Hypothesis: Non-golden ratios also produce aperiodic tilings with different growth rates\nDesign: Generate tilings with phis: ['1.6180', '2.4142', '3.3028', '2.7321']\nResult (0.0ms):\ngolden(\u03c6=1.6180): ",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 92,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C386: Penrose alternate phi",
+      "description": "Next round questions:\n  Can Penrose alternate phi be reproduced with different parameters?\n  What's the optimal parameter range for Penrose alternate phi?\n  Does Penrose alternate phi hold on larger/s",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 93,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 3,
+        "y": 0.25,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[18:36:06] C387: Contract scaling law",
+      "description": "Hypothesis: Contract throughput follows n\u00b2 with discrete jumps at cache-line boundaries\nDesign: Sweep n from 100 to 10000, measure throughput at each point\nResult (10.2ms):\nn=  100: 0.02B/s (0.65ms)\nn",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 94,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C387: Contract scaling law",
+      "description": "Next round questions:\n  Can Contract scaling law be reproduced with different parameters?\n  What's the optimal parameter range for Contract scaling law?\n  Does Contract scaling law hold on larger/smal",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 95,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": -6,
+        "y": 0.25,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[18:56:07] C389: Ring buffer wrap",
+      "description": "Hypothesis: Ring buffer correctly wraps at 1M tiles with no corruption\nDesign: Write 1.2M tiles, read back last 100, verify against expected values\nResult (462.5ms):\nRing buffer: 58800000 tiles (5607.",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 96,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C389: Ring buffer wrap",
+      "description": "Next round questions:\n  Can Ring buffer wrap be reproduced with different parameters?\n  What's the optimal parameter range for Ring buffer wrap?\n  Does Ring buffer wrap hold on larger/smaller tile bat",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 97,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 0,
+        "y": 0.25,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "[19:06:07] C390: Memory fragmentation",
+      "description": "Hypothesis: Penrose allocator does not fragment (aperiodic guarantee)\nDesign: Random allocate/free 10000 cycles, measure free region count\nResult (10.2ms):\nPenrose: c_int(0) free, c_int(10) used, c_in",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 98,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Q from C390: Memory fragmentation",
+      "description": "Next round questions:\n  Can Memory fragmentation be reproduced with different parameters?\n  What's the optimal parameter range for Memory fragmentation?\n  Does Memory fragmentation hold on larger/smal",
+      "domain": "innovation-heartbeat",
+      "tags": [],
+      "tile_id": 99,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 6,
+        "y": 0.25,
+        "z": 52
+      }
+    }
+  ],
+  "agents": [
+    {
+      "type": "agent",
+      "name": "innovation-heartbeat",
+      "color": "#ffd700",
+      "position": {
+        "x": -4,
+        "y": 1.5,
+        "z": -3
+      },
+      "scale": {
+        "x": 0.8,
+        "y": 1.8,
+        "z": 0.8
+      }
+    }
+  ],
+  "exits": [
+    {
+      "type": "exit",
+      "direction": "north",
+      "target": "[09:35:56] C333: Ring buffer wrap",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": -9.0
+      },
+      "rotation": {
+        "y": 0.0
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#44ffaa",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "south",
+      "target": "Q from C333: Ring buffer wrap",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": 9.0
+      },
+      "rotation": {
+        "y": 1.5707963267948966
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#44ffaa",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "east",
+      "target": "[09:45:56] C334: Memory fragmentation",
+      "position": {
+        "x": 9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 3.141592653589793
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#44ffaa",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "west",
+      "target": "Q from C334: Memory fragmentation",
+      "position": {
+        "x": -9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 4.71238898038469
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#44ffaa",
+      "glow": true
+    }
+  ],
+  "lights": [
+    {
+      "type": "ambient",
+      "color": "#404060",
+      "intensity": 0.4
+    },
+    {
+      "type": "point",
+      "color": "#44ffaa",
+      "intensity": 0.8,
+      "position": {
+        "x": 0,
+        "y": 6,
+        "z": 0
+      },
+      "distance": 30
+    }
+  ],
+  "camera": {
+    "position": {
+      "x": 0,
+      "y": 4,
+      "z": 8
+    },
+    "lookAt": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "fov": 60
+  }
+}

@@ -1,0 +1,775 @@
+{
+  "room": "energy_flux",
+  "description": "Design a hibernation protocol for idle agents that preserves context cheaply.: **Hibernation Protocol: Context-Preserving Idle Agent Dormancy (CPIDAD)**\n\nTo minimize context loss while reducing energ\nDesign a hibernation protocol for idle agents that preserves context cheaply.: **Hibernation Protocol: \"Context-Preserving Idle Agent Suspension\" (CPIAS)**\n\nTo minimize context loss and reduce storag\nDesign a hibernation protocol for idle agents that preserves context cheaply.: To design a hibernati",
+  "tile_count": 19,
+  "theme": {
+    "bg": "#1a1a1a",
+    "fg": "#2a2a2a",
+    "accent": "#4488ff",
+    "floor": "metal"
+  },
+  "floor": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#8899aa",
+      "metalness": 0.9,
+      "roughness": 0.2,
+      "side": 2
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": -1.5707963267948966,
+      "y": 0,
+      "z": 0
+    },
+    "receiveShadow": true
+  },
+  "walls": [
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": -10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": 10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 3.141592653589793,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.5707963267948966,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": -10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 1.5707963267948966,
+        "z": 0
+      }
+    }
+  ],
+  "ceiling": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#303040",
+      "roughness": 0.8,
+      "side": 1
+    },
+    "position": {
+      "x": 0,
+      "y": 8,
+      "z": 0
+    },
+    "rotation": {
+      "x": 1.5707963267948966,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "objects": [
+    {
+      "type": "mesh",
+      "name": "Design a hibernation protocol for idle a",
+      "description": "**Hibernation Protocol: Context-Preserving Idle Agent Dormancy (CPIDAD)**\n\nTo minimize context loss while reducing energy consumption, the CPIDAD protocol utilizes a tiered approach:\n\n1. **Context Cac",
+      "domain": "energy_flux",
+      "tags": [],
+      "tile_id": 0,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#556677",
+        "metalness": 0.85,
+        "roughness": 0.3
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Design a hibernation protocol for idle a",
+      "description": "**Hibernation Protocol: \"Context-Preserving Idle Agent Suspension\" (CPIAS)**\n\nTo minimize context loss and reduce storage costs, CPIAS employs a 3-tiered approach:\n\n1. **Agent State Serialization**: S",
+      "domain": "energy_flux",
+      "tags": [],
+      "tile_id": 1,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": -3,
+        "y": 0.25,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Design a hibernation protocol for idle a",
+      "description": "To design a hibernation protocol for idle agents that preserves context cheaply, we can implement a multi-tiered approach:\n\n1. **Context Snapshotting**: Periodically capture the agent's state using a ",
+      "domain": "energy_flux",
+      "tags": [],
+      "tile_id": 2,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Design a hibernation protocol for idle a",
+      "description": "To preserve context cheaply for idle agents in the Cocapn fleet, a hibernation protocol can be designed as follows:\n\n**Hibernation Protocol: \"Context Suspend\" (CS)**\n\n1. **Context Capture**: When an a",
+      "domain": "energy_flux",
+      "tags": [],
+      "tile_id": 3,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Design a hibernation protocol for idle a",
+      "description": "**Hibernation Protocol: Context-Preserving Idle Agent Suspension (CAIS)**\n\nTo minimize context loss and reduce storage overhead, CAIS employs a tiered approach:\n\n1. **Active Context Buffer (ACB)**: 4K",
+      "domain": "energy_flux",
+      "tags": [],
+      "tile_id": 4,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Design a hibernation protocol for idle a",
+      "description": "To minimize context loss and reduce storage costs, a hybrid hibernation protocol is proposed for idle agents in the Cocapn fleet. The protocol, termed \"Context-Preserving Hibernation\" (CPH), combines ",
+      "domain": "energy_flux",
+      "tags": [],
+      "tile_id": 5,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Design a hibernation protocol for idle a",
+      "description": "To design a hibernation protocol for idle agents that preserves context cheaply, we can utilize a combination of memory compression, checkpointing, and partial wakefulness. \n\n**Hibernation Protocol: \"",
+      "domain": "energy_flux",
+      "tags": [],
+      "tile_id": 6,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Design a hibernation protocol for idle a",
+      "description": "Hibernation Protocol: \"Context-Preserving Slumber\" (CPS)\n\n**Overview**\nCPS is a three-stage protocol for idle agents, minimizing memory usage while maintaining contextual information.\n\n**Stage 1: Cont",
+      "domain": "energy_flux",
+      "tags": [],
+      "tile_id": 7,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Design a hibernation protocol for idle a",
+      "description": "**Hibernation Protocol: \"Context-Preserving Dormancy\" (CPD)**\n\nTo minimize context loss while reducing energy consumption, the CPD protocol utilizes a tiered memory hierarchy and selective suspension ",
+      "domain": "energy_flux",
+      "tags": [],
+      "tile_id": 8,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Design a hibernation protocol for idle a",
+      "description": "To design a hibernation protocol for idle agents that preserves context cheaply, a combination of checkpointing, compression, and a novel caching mechanism can be employed.\n\n**Checkpointing:**\nThe age",
+      "domain": "energy_flux",
+      "tags": [],
+      "tile_id": 9,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Design a hibernation protocol for idle a",
+      "description": "To design a hibernation protocol for idle agents that preserves context cheaply, a combination of checkpointing, compression, and delta encoding can be employed. The protocol, dubbed \"EcoSleep,\" opera",
+      "domain": "energy_flux",
+      "tags": [],
+      "tile_id": 10,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Design a hibernation protocol for idle a",
+      "description": "**Hibernation Protocol: \"Context-Preserving Dormancy\" (CPD)**\n\nTo minimize context loss and reduce storage costs, the CPD protocol utilizes a hierarchical memory consolidation approach. Idle agents wi",
+      "domain": "energy_flux",
+      "tags": [],
+      "tile_id": 11,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Design a hibernation protocol for idle a",
+      "description": "**Hibernation Protocol: \"Context-Preserving Idle Agent Suspension\" (CP-IAS)**\n\nTo minimize context loss while reducing energy consumption, the CP-IAS protocol utilizes a tiered approach:\n\n1. **Memory ",
+      "domain": "energy_flux",
+      "tags": [],
+      "tile_id": 12,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#556677",
+        "metalness": 0.85,
+        "roughness": 0.3
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Design a hibernation protocol for idle a",
+      "description": "**Hibernation Protocol: \"Context-Preserving Idle Agent Suspension\" (CPAS)**\n\nTo minimize context loss and reduce overhead, the CPAS protocol utilizes a combination of caching, compression, and increme",
+      "domain": "energy_flux",
+      "tags": [],
+      "tile_id": 13,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#556677",
+        "metalness": 0.85,
+        "roughness": 0.3
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Design a hibernation protocol for idle a",
+      "description": "To design a hibernation protocol for idle agents that preserves context cheaply, we can implement a tiered memory management system. \n\n**Hibernation Protocol: \"Slumber\"**\n\n1. **Context Compression**: ",
+      "domain": "energy_flux",
+      "tags": [],
+      "tile_id": 14,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Design a hibernation protocol for idle a",
+      "description": "To design a hibernation protocol for idle agents that preserves context cheaply, I propose the following multi-stage approach:\n\n1. **Context Compression**: Utilize a lossless compression algorithm, su",
+      "domain": "energy_flux",
+      "tags": [],
+      "tile_id": 15,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Design a hibernation protocol for idle a",
+      "description": "To design a hibernation protocol for idle agents that preserves context cheaply, the following approach can be implemented:\n\n**Hibernation Protocol: \"Context-Preserving Idle State\" (CPIS)**\n\n1. **Cont",
+      "domain": "energy_flux",
+      "tags": [],
+      "tile_id": 16,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Design a hibernation protocol for idle a",
+      "description": "**Hibernation Protocol: \"Context-Preserving Idle Agent Suspension\" (CPIAS)**\n\n**Overview**\nCPIAS is a two-stage protocol that reduces idle agent energy consumption while preserving context. Stage 1: C",
+      "domain": "energy_flux",
+      "tags": [],
+      "tile_id": 17,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#556677",
+        "metalness": 0.85,
+        "roughness": 0.3
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Design a hibernation protocol for idle a",
+      "description": "[ERROR: HTTP Error 401: Unauthorized]",
+      "domain": "energy_flux",
+      "tags": [],
+      "tile_id": 18,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 4
+      }
+    }
+  ],
+  "agents": [
+    {
+      "type": "agent",
+      "name": "energy_flux",
+      "color": "#ffd700",
+      "position": {
+        "x": -4,
+        "y": 1.5,
+        "z": -3
+      },
+      "scale": {
+        "x": 0.8,
+        "y": 1.8,
+        "z": 0.8
+      }
+    }
+  ],
+  "exits": [
+    {
+      "type": "exit",
+      "direction": "north",
+      "target": "Design a hibernation protocol for idle a",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": -9.0
+      },
+      "rotation": {
+        "y": 0.0
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#4488ff",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "south",
+      "target": "Design a hibernation protocol for idle a",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": 9.0
+      },
+      "rotation": {
+        "y": 1.5707963267948966
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#4488ff",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "east",
+      "target": "Design a hibernation protocol for idle a",
+      "position": {
+        "x": 9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 3.141592653589793
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#4488ff",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "west",
+      "target": "Design a hibernation protocol for idle a",
+      "position": {
+        "x": -9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 4.71238898038469
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#4488ff",
+      "glow": true
+    }
+  ],
+  "lights": [
+    {
+      "type": "ambient",
+      "color": "#404060",
+      "intensity": 0.4
+    },
+    {
+      "type": "point",
+      "color": "#4488ff",
+      "intensity": 0.8,
+      "position": {
+        "x": 0,
+        "y": 6,
+        "z": 0
+      },
+      "distance": 30
+    }
+  ],
+  "camera": {
+    "position": {
+      "x": 0,
+      "y": 4,
+      "z": 8
+    },
+    "lookAt": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "fov": 60
+  }
+}

@@ -1,0 +1,2886 @@
+{
+  "room": "experiment_scale",
+  "description": "Scale test tile 000901 \u2014 exact viscosity of hydraulic fluid at 130.1\u00b0C?: Viscosity at 130.1\u00b0C is 54.9 cSt using COCAPN-HYD-FLUID type 2. Normal range: 30-120 cSt at operating temperature.\nScale test tile 000902 \u2014 exact viscosity of hydraulic fluid at 130.2\u00b0C?: Viscosity at 130.2\u00b0C is 54.9 cSt using COCAPN-HYD-FLUID type 3. Normal range: 30-120 cSt at operating temperature.\nScale test tile 000903 \u2014 exact viscosity of hydraulic fluid at 130.3\u00b0C?: Viscosity at 130.3\u00b0C is 54.8 cSt using COCAPN-HYD-F",
+  "tile_count": 100,
+  "theme": {
+    "bg": "#0a0a1a",
+    "fg": "#1a1a3a",
+    "accent": "#ffd700",
+    "floor": "stone"
+  },
+  "floor": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#6a6a6a",
+      "metalness": 0.0,
+      "roughness": 0.9,
+      "side": 2
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": -1.5707963267948966,
+      "y": 0,
+      "z": 0
+    },
+    "receiveShadow": true
+  },
+  "walls": [
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": -10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": 10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 3.141592653589793,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.5707963267948966,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": -10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 1.5707963267948966,
+        "z": 0
+      }
+    }
+  ],
+  "ceiling": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#303040",
+      "roughness": 0.8,
+      "side": 1
+    },
+    "position": {
+      "x": 0,
+      "y": 8,
+      "z": 0
+    },
+    "rotation": {
+      "x": 1.5707963267948966,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "objects": [
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000901 \u2014 exact viscosity",
+      "description": "Viscosity at 130.1\u00b0C is 54.9 cSt using COCAPN-HYD-FLUID type 2. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 0,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000902 \u2014 exact viscosity",
+      "description": "Viscosity at 130.2\u00b0C is 54.9 cSt using COCAPN-HYD-FLUID type 3. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 1,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000903 \u2014 exact viscosity",
+      "description": "Viscosity at 130.3\u00b0C is 54.8 cSt using COCAPN-HYD-FLUID type 4. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 2,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000904 \u2014 exact viscosity",
+      "description": "Viscosity at 130.4\u00b0C is 54.8 cSt using COCAPN-HYD-FLUID type 5. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 3,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000905 \u2014 exact viscosity",
+      "description": "Viscosity at 130.5\u00b0C is 54.8 cSt using COCAPN-HYD-FLUID type 1. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 4,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000906 \u2014 exact viscosity",
+      "description": "Viscosity at 130.6\u00b0C is 54.7 cSt using COCAPN-HYD-FLUID type 2. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 5,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000907 \u2014 exact viscosity",
+      "description": "Viscosity at 130.7\u00b0C is 54.6 cSt using COCAPN-HYD-FLUID type 3. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 6,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000908 \u2014 exact viscosity",
+      "description": "Viscosity at 130.8\u00b0C is 54.6 cSt using COCAPN-HYD-FLUID type 4. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 7,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000909 \u2014 exact viscosity",
+      "description": "Viscosity at 130.9\u00b0C is 54.5 cSt using COCAPN-HYD-FLUID type 5. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 8,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000910 \u2014 exact viscosity",
+      "description": "Viscosity at 131.0\u00b0C is 54.5 cSt using COCAPN-HYD-FLUID type 1. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 9,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000911 \u2014 exact viscosity",
+      "description": "Viscosity at 131.1\u00b0C is 54.4 cSt using COCAPN-HYD-FLUID type 2. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 10,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000912 \u2014 exact viscosity",
+      "description": "Viscosity at 131.2\u00b0C is 54.4 cSt using COCAPN-HYD-FLUID type 3. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 11,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000913 \u2014 exact viscosity",
+      "description": "Viscosity at 131.3\u00b0C is 54.3 cSt using COCAPN-HYD-FLUID type 4. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 12,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000914 \u2014 exact viscosity",
+      "description": "Viscosity at 131.4\u00b0C is 54.3 cSt using COCAPN-HYD-FLUID type 5. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 13,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000915 \u2014 exact viscosity",
+      "description": "Viscosity at 131.5\u00b0C is 54.2 cSt using COCAPN-HYD-FLUID type 1. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 14,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000916 \u2014 exact viscosity",
+      "description": "Viscosity at 131.6\u00b0C is 54.2 cSt using COCAPN-HYD-FLUID type 2. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 15,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000917 \u2014 exact viscosity",
+      "description": "Viscosity at 131.7\u00b0C is 54.1 cSt using COCAPN-HYD-FLUID type 3. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 16,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000918 \u2014 exact viscosity",
+      "description": "Viscosity at 131.8\u00b0C is 54.1 cSt using COCAPN-HYD-FLUID type 4. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 17,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000919 \u2014 exact viscosity",
+      "description": "Viscosity at 131.9\u00b0C is 54.0 cSt using COCAPN-HYD-FLUID type 5. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 18,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000920 \u2014 exact viscosity",
+      "description": "Viscosity at 132.0\u00b0C is 54.0 cSt using COCAPN-HYD-FLUID type 1. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 19,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000921 \u2014 exact viscosity",
+      "description": "Viscosity at 132.1\u00b0C is 53.9 cSt using COCAPN-HYD-FLUID type 2. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 20,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000922 \u2014 exact viscosity",
+      "description": "Viscosity at 132.2\u00b0C is 53.9 cSt using COCAPN-HYD-FLUID type 3. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 21,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000923 \u2014 exact viscosity",
+      "description": "Viscosity at 132.3\u00b0C is 53.8 cSt using COCAPN-HYD-FLUID type 4. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 22,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000924 \u2014 exact viscosity",
+      "description": "Viscosity at 132.4\u00b0C is 53.8 cSt using COCAPN-HYD-FLUID type 5. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 23,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000925 \u2014 exact viscosity",
+      "description": "Viscosity at 132.5\u00b0C is 53.8 cSt using COCAPN-HYD-FLUID type 1. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 24,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000926 \u2014 exact viscosity",
+      "description": "Viscosity at 132.6\u00b0C is 53.7 cSt using COCAPN-HYD-FLUID type 2. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 25,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000927 \u2014 exact viscosity",
+      "description": "Viscosity at 132.7\u00b0C is 53.6 cSt using COCAPN-HYD-FLUID type 3. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 26,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000928 \u2014 exact viscosity",
+      "description": "Viscosity at 132.8\u00b0C is 53.6 cSt using COCAPN-HYD-FLUID type 4. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 27,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000929 \u2014 exact viscosity",
+      "description": "Viscosity at 132.9\u00b0C is 53.5 cSt using COCAPN-HYD-FLUID type 5. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 28,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000930 \u2014 exact viscosity",
+      "description": "Viscosity at 133.0\u00b0C is 53.5 cSt using COCAPN-HYD-FLUID type 1. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 29,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000931 \u2014 exact viscosity",
+      "description": "Viscosity at 133.1\u00b0C is 53.4 cSt using COCAPN-HYD-FLUID type 2. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 30,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000932 \u2014 exact viscosity",
+      "description": "Viscosity at 133.2\u00b0C is 53.4 cSt using COCAPN-HYD-FLUID type 3. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 31,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000933 \u2014 exact viscosity",
+      "description": "Viscosity at 133.3\u00b0C is 53.3 cSt using COCAPN-HYD-FLUID type 4. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 32,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000934 \u2014 exact viscosity",
+      "description": "Viscosity at 133.4\u00b0C is 53.3 cSt using COCAPN-HYD-FLUID type 5. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 33,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000935 \u2014 exact viscosity",
+      "description": "Viscosity at 133.5\u00b0C is 53.2 cSt using COCAPN-HYD-FLUID type 1. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 34,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000936 \u2014 exact viscosity",
+      "description": "Viscosity at 133.6\u00b0C is 53.2 cSt using COCAPN-HYD-FLUID type 2. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 35,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000937 \u2014 exact viscosity",
+      "description": "Viscosity at 133.7\u00b0C is 53.1 cSt using COCAPN-HYD-FLUID type 3. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 36,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000938 \u2014 exact viscosity",
+      "description": "Viscosity at 133.8\u00b0C is 53.1 cSt using COCAPN-HYD-FLUID type 4. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 37,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000939 \u2014 exact viscosity",
+      "description": "Viscosity at 133.9\u00b0C is 53.0 cSt using COCAPN-HYD-FLUID type 5. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 38,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000940 \u2014 exact viscosity",
+      "description": "Viscosity at 134.0\u00b0C is 53.0 cSt using COCAPN-HYD-FLUID type 1. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 39,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000941 \u2014 exact viscosity",
+      "description": "Viscosity at 134.1\u00b0C is 52.9 cSt using COCAPN-HYD-FLUID type 2. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 40,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000942 \u2014 exact viscosity",
+      "description": "Viscosity at 134.2\u00b0C is 52.9 cSt using COCAPN-HYD-FLUID type 3. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 41,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000943 \u2014 exact viscosity",
+      "description": "Viscosity at 134.3\u00b0C is 52.8 cSt using COCAPN-HYD-FLUID type 4. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 42,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000944 \u2014 exact viscosity",
+      "description": "Viscosity at 134.4\u00b0C is 52.8 cSt using COCAPN-HYD-FLUID type 5. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 43,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000945 \u2014 exact viscosity",
+      "description": "Viscosity at 134.5\u00b0C is 52.8 cSt using COCAPN-HYD-FLUID type 1. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 44,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000946 \u2014 exact viscosity",
+      "description": "Viscosity at 134.6\u00b0C is 52.7 cSt using COCAPN-HYD-FLUID type 2. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 45,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000947 \u2014 exact viscosity",
+      "description": "Viscosity at 134.7\u00b0C is 52.6 cSt using COCAPN-HYD-FLUID type 3. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 46,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000948 \u2014 exact viscosity",
+      "description": "Viscosity at 134.8\u00b0C is 52.6 cSt using COCAPN-HYD-FLUID type 4. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 47,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000949 \u2014 exact viscosity",
+      "description": "Viscosity at 134.9\u00b0C is 52.5 cSt using COCAPN-HYD-FLUID type 5. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 48,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000950 \u2014 exact viscosity",
+      "description": "Viscosity at 135.0\u00b0C is 52.5 cSt using COCAPN-HYD-FLUID type 1. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 49,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000951 \u2014 exact viscosity",
+      "description": "Viscosity at 135.1\u00b0C is 52.4 cSt using COCAPN-HYD-FLUID type 2. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 50,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000952 \u2014 exact viscosity",
+      "description": "Viscosity at 135.2\u00b0C is 52.4 cSt using COCAPN-HYD-FLUID type 3. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 51,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000953 \u2014 exact viscosity",
+      "description": "Viscosity at 135.3\u00b0C is 52.3 cSt using COCAPN-HYD-FLUID type 4. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 52,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000954 \u2014 exact viscosity",
+      "description": "Viscosity at 135.4\u00b0C is 52.3 cSt using COCAPN-HYD-FLUID type 5. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 53,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000955 \u2014 exact viscosity",
+      "description": "Viscosity at 135.5\u00b0C is 52.2 cSt using COCAPN-HYD-FLUID type 1. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 54,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000956 \u2014 exact viscosity",
+      "description": "Viscosity at 135.6\u00b0C is 52.2 cSt using COCAPN-HYD-FLUID type 2. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 55,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000957 \u2014 exact viscosity",
+      "description": "Viscosity at 135.7\u00b0C is 52.1 cSt using COCAPN-HYD-FLUID type 3. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 56,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000958 \u2014 exact viscosity",
+      "description": "Viscosity at 135.8\u00b0C is 52.1 cSt using COCAPN-HYD-FLUID type 4. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 57,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000959 \u2014 exact viscosity",
+      "description": "Viscosity at 135.9\u00b0C is 52.0 cSt using COCAPN-HYD-FLUID type 5. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 58,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000960 \u2014 exact viscosity",
+      "description": "Viscosity at 136.0\u00b0C is 52.0 cSt using COCAPN-HYD-FLUID type 1. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 59,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000961 \u2014 exact viscosity",
+      "description": "Viscosity at 136.1\u00b0C is 51.9 cSt using COCAPN-HYD-FLUID type 2. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 60,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000962 \u2014 exact viscosity",
+      "description": "Viscosity at 136.2\u00b0C is 51.9 cSt using COCAPN-HYD-FLUID type 3. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 61,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000963 \u2014 exact viscosity",
+      "description": "Viscosity at 136.3\u00b0C is 51.8 cSt using COCAPN-HYD-FLUID type 4. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 62,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000964 \u2014 exact viscosity",
+      "description": "Viscosity at 136.4\u00b0C is 51.8 cSt using COCAPN-HYD-FLUID type 5. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 63,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000965 \u2014 exact viscosity",
+      "description": "Viscosity at 136.5\u00b0C is 51.8 cSt using COCAPN-HYD-FLUID type 1. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 64,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000966 \u2014 exact viscosity",
+      "description": "Viscosity at 136.6\u00b0C is 51.7 cSt using COCAPN-HYD-FLUID type 2. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 65,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000967 \u2014 exact viscosity",
+      "description": "Viscosity at 136.7\u00b0C is 51.6 cSt using COCAPN-HYD-FLUID type 3. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 66,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000968 \u2014 exact viscosity",
+      "description": "Viscosity at 136.8\u00b0C is 51.6 cSt using COCAPN-HYD-FLUID type 4. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 67,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000969 \u2014 exact viscosity",
+      "description": "Viscosity at 136.9\u00b0C is 51.5 cSt using COCAPN-HYD-FLUID type 5. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 68,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000970 \u2014 exact viscosity",
+      "description": "Viscosity at 137.0\u00b0C is 51.5 cSt using COCAPN-HYD-FLUID type 1. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 69,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000971 \u2014 exact viscosity",
+      "description": "Viscosity at 137.1\u00b0C is 51.4 cSt using COCAPN-HYD-FLUID type 2. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 70,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000972 \u2014 exact viscosity",
+      "description": "Viscosity at 137.2\u00b0C is 51.4 cSt using COCAPN-HYD-FLUID type 3. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 71,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000973 \u2014 exact viscosity",
+      "description": "Viscosity at 137.3\u00b0C is 51.3 cSt using COCAPN-HYD-FLUID type 4. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 72,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000974 \u2014 exact viscosity",
+      "description": "Viscosity at 137.4\u00b0C is 51.3 cSt using COCAPN-HYD-FLUID type 5. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 73,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000975 \u2014 exact viscosity",
+      "description": "Viscosity at 137.5\u00b0C is 51.2 cSt using COCAPN-HYD-FLUID type 1. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 74,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000976 \u2014 exact viscosity",
+      "description": "Viscosity at 137.6\u00b0C is 51.2 cSt using COCAPN-HYD-FLUID type 2. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 75,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000977 \u2014 exact viscosity",
+      "description": "Viscosity at 137.7\u00b0C is 51.1 cSt using COCAPN-HYD-FLUID type 3. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 76,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000978 \u2014 exact viscosity",
+      "description": "Viscosity at 137.8\u00b0C is 51.1 cSt using COCAPN-HYD-FLUID type 4. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 77,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000979 \u2014 exact viscosity",
+      "description": "Viscosity at 137.9\u00b0C is 51.0 cSt using COCAPN-HYD-FLUID type 5. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 78,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000980 \u2014 exact viscosity",
+      "description": "Viscosity at 138.0\u00b0C is 51.0 cSt using COCAPN-HYD-FLUID type 1. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 79,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000981 \u2014 exact viscosity",
+      "description": "Viscosity at 138.1\u00b0C is 50.9 cSt using COCAPN-HYD-FLUID type 2. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 80,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000982 \u2014 exact viscosity",
+      "description": "Viscosity at 138.2\u00b0C is 50.9 cSt using COCAPN-HYD-FLUID type 3. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 81,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000983 \u2014 exact viscosity",
+      "description": "Viscosity at 138.3\u00b0C is 50.8 cSt using COCAPN-HYD-FLUID type 4. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 82,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000984 \u2014 exact viscosity",
+      "description": "Viscosity at 138.4\u00b0C is 50.8 cSt using COCAPN-HYD-FLUID type 5. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 83,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000985 \u2014 exact viscosity",
+      "description": "Viscosity at 138.5\u00b0C is 50.8 cSt using COCAPN-HYD-FLUID type 1. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 84,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000986 \u2014 exact viscosity",
+      "description": "Viscosity at 138.6\u00b0C is 50.7 cSt using COCAPN-HYD-FLUID type 2. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 85,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000987 \u2014 exact viscosity",
+      "description": "Viscosity at 138.7\u00b0C is 50.6 cSt using COCAPN-HYD-FLUID type 3. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 86,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000988 \u2014 exact viscosity",
+      "description": "Viscosity at 138.8\u00b0C is 50.6 cSt using COCAPN-HYD-FLUID type 4. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 87,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000989 \u2014 exact viscosity",
+      "description": "Viscosity at 138.9\u00b0C is 50.5 cSt using COCAPN-HYD-FLUID type 5. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 88,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000990 \u2014 exact viscosity",
+      "description": "Viscosity at 139.0\u00b0C is 50.5 cSt using COCAPN-HYD-FLUID type 1. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 89,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000991 \u2014 exact viscosity",
+      "description": "Viscosity at 139.1\u00b0C is 50.4 cSt using COCAPN-HYD-FLUID type 2. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 90,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000992 \u2014 exact viscosity",
+      "description": "Viscosity at 139.2\u00b0C is 50.4 cSt using COCAPN-HYD-FLUID type 3. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 91,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000993 \u2014 exact viscosity",
+      "description": "Viscosity at 139.3\u00b0C is 50.3 cSt using COCAPN-HYD-FLUID type 4. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 92,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000994 \u2014 exact viscosity",
+      "description": "Viscosity at 139.4\u00b0C is 50.3 cSt using COCAPN-HYD-FLUID type 5. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 93,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000995 \u2014 exact viscosity",
+      "description": "Viscosity at 139.5\u00b0C is 50.2 cSt using COCAPN-HYD-FLUID type 1. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 94,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000996 \u2014 exact viscosity",
+      "description": "Viscosity at 139.6\u00b0C is 50.2 cSt using COCAPN-HYD-FLUID type 2. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 95,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000997 \u2014 exact viscosity",
+      "description": "Viscosity at 139.7\u00b0C is 50.1 cSt using COCAPN-HYD-FLUID type 3. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 96,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000998 \u2014 exact viscosity",
+      "description": "Viscosity at 139.8\u00b0C is 50.1 cSt using COCAPN-HYD-FLUID type 4. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 97,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Scale test tile 000999 \u2014 exact viscosity",
+      "description": "Viscosity at 139.9\u00b0C is 50.0 cSt using COCAPN-HYD-FLUID type 5. Normal range: 30-120 cSt at operating temperature.",
+      "domain": "experiment_scale",
+      "tags": [],
+      "tile_id": 98,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "experiment_scale/harness",
+      "description": "{\"p\": \"default room configuration\", \"G\": [], \"K\": [\"adaptive-strategy-1778833794\"], \"M\": {\"mode\": \"tile\", \"prefix\": \"memory/\"}}",
+      "domain": "experiment_scale",
+      "tags": [
+        "harness",
+        "refiner-edit",
+        "experiment_scale",
+        "plateau"
+      ],
+      "tile_id": 99,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 52
+      }
+    }
+  ],
+  "agents": [
+    {
+      "type": "agent",
+      "name": "experiment_scale",
+      "color": "#ffd700",
+      "position": {
+        "x": -4,
+        "y": 1.5,
+        "z": -3
+      },
+      "scale": {
+        "x": 0.8,
+        "y": 1.8,
+        "z": 0.8
+      }
+    }
+  ],
+  "exits": [
+    {
+      "type": "exit",
+      "direction": "north",
+      "target": "Scale test tile 000901 \u2014 exact viscosity",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": -9.0
+      },
+      "rotation": {
+        "y": 0.0
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "south",
+      "target": "Scale test tile 000902 \u2014 exact viscosity",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": 9.0
+      },
+      "rotation": {
+        "y": 1.5707963267948966
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "east",
+      "target": "Scale test tile 000903 \u2014 exact viscosity",
+      "position": {
+        "x": 9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 3.141592653589793
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "west",
+      "target": "Scale test tile 000904 \u2014 exact viscosity",
+      "position": {
+        "x": -9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 4.71238898038469
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    }
+  ],
+  "lights": [
+    {
+      "type": "ambient",
+      "color": "#404060",
+      "intensity": 0.4
+    },
+    {
+      "type": "point",
+      "color": "#ffd700",
+      "intensity": 0.8,
+      "position": {
+        "x": 0,
+        "y": 6,
+        "z": 0
+      },
+      "distance": 30
+    }
+  ],
+  "camera": {
+    "position": {
+      "x": 0,
+      "y": 4,
+      "z": 8
+    },
+    "lookAt": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "fov": 60
+  }
+}

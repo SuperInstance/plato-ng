@@ -1,0 +1,837 @@
+{
+  "room": "fleet_security",
+  "description": "What's the blast radius of a single compromised agent? How to contain it?: To determine the blast radius of a single compromised agent in the Cocapn fleet, we must consider the potential attack v\nWhat's the blast radius of a single compromised agent? How to contain it?: To determine the blast radius of a single compromised agent in the Cocapn fleet, we must analyze the network topology an\nWhat's the blast radius of a single compromised agent? How to contain it?: To determine the blast radius of ",
+  "tile_count": 21,
+  "theme": {
+    "bg": "#1a2a3a",
+    "fg": "#2a4a6a",
+    "accent": "#ffd700",
+    "floor": "deck"
+  },
+  "floor": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#7a5c3a",
+      "metalness": 0.0,
+      "roughness": 0.85,
+      "side": 2
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": -1.5707963267948966,
+      "y": 0,
+      "z": 0
+    },
+    "receiveShadow": true
+  },
+  "walls": [
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": -10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": 10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 3.141592653589793,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.5707963267948966,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": -10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 1.5707963267948966,
+        "z": 0
+      }
+    }
+  ],
+  "ceiling": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#303040",
+      "roughness": 0.8,
+      "side": 1
+    },
+    "position": {
+      "x": 0,
+      "y": 8,
+      "z": 0
+    },
+    "rotation": {
+      "x": 1.5707963267948966,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "objects": [
+    {
+      "type": "mesh",
+      "name": "What's the blast radius of a single comp",
+      "description": "To determine the blast radius of a single compromised agent in the Cocapn fleet, we must consider the potential attack vectors and the network topology. Assuming a compromised agent has access to the ",
+      "domain": "fleet_security",
+      "tags": [],
+      "tile_id": 0,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": -6,
+        "y": 0.25,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "What's the blast radius of a single comp",
+      "description": "To determine the blast radius of a single compromised agent in the Cocapn fleet, we must analyze the network topology and communication protocols used. Assuming a moderately interconnected network wit",
+      "domain": "fleet_security",
+      "tags": [],
+      "tile_id": 1,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "What's the blast radius of a single comp",
+      "description": "To determine the blast radius of a single compromised agent in the Cocapn fleet, we must consider the agent's communication protocols, network topology, and potential attack vectors.\n\nAssuming a typic",
+      "domain": "fleet_security",
+      "tags": [],
+      "tile_id": 2,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "What's the blast radius of a single comp",
+      "description": "A single compromised agent in the Cocapn fleet can potentially spread malicious code to adjacent nodes within a 3-hop radius, assuming a moderately connected network topology with an average node degr",
+      "domain": "fleet_security",
+      "tags": [],
+      "tile_id": 3,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 3,
+        "y": 0.25,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Fleet index: security domain (1 repos)",
+      "description": "Domain: security\nRepo count: 1\n\nTop repos:\n- trust-agent",
+      "domain": "fleet_security",
+      "tags": [
+        "index",
+        "fleet",
+        "catalog",
+        "security"
+      ],
+      "tile_id": 4,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Fleet domain index: security \u2014 1 repos",
+      "description": "Domain: security\nTotal repos: 1\nLanguages: Python\n\nSecurity tools \u2014 vulnerability scanning, credential verification, audit logging\n\nTop repos:\n\n  trust-agent (Python) \u2014 Trust Agent \u2014 standalone trust ",
+      "domain": "fleet_security",
+      "tags": [
+        "index",
+        "fleet",
+        "catalog",
+        "security"
+      ],
+      "tile_id": 5,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "What's the blast radius of a single comp",
+      "description": "To determine the blast radius of a single compromised agent in the Cocapn fleet, we must consider the agent's connectivity and communication protocols. Assuming a typical agent is connected to 10 peer",
+      "domain": "fleet_security",
+      "tags": [],
+      "tile_id": 6,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": -3,
+        "y": 0.25,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "What's the blast radius of a single comp",
+      "description": "To determine the blast radius of a single compromised agent in the Cocapn fleet, we must consider the agent's communication protocols, network topology, and potential vulnerabilities. Assuming a moder",
+      "domain": "fleet_security",
+      "tags": [],
+      "tile_id": 7,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "What's the blast radius of a single comp",
+      "description": "To calculate the blast radius of a single compromised agent in the Cocapn fleet, we consider the agent's connectivity and communication protocols. Assuming each agent communicates with its neighbors v",
+      "domain": "fleet_security",
+      "tags": [],
+      "tile_id": 8,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "What's the blast radius of a single comp",
+      "description": "To determine the blast radius of a single compromised agent, we must consider the agent's communication protocols, network topology, and access control mechanisms. Assuming the Cocapn fleet utilizes a",
+      "domain": "fleet_security",
+      "tags": [],
+      "tile_id": 9,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 6,
+        "y": 0.25,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "What's the blast radius of a single comp",
+      "description": "To determine the blast radius of a single compromised agent in the Cocapn fleet, we must analyze the potential attack vectors and propagation methods. Assuming a compromised agent is a containerized a",
+      "domain": "fleet_security",
+      "tags": [],
+      "tile_id": 10,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "What's the blast radius of a single comp",
+      "description": "To calculate the blast radius of a single compromised agent in the Cocapn fleet, we must consider the agent's communication protocols, network topology, and potential exploit vectors. \n\nAssuming a typ",
+      "domain": "fleet_security",
+      "tags": [],
+      "tile_id": 11,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": -3,
+        "y": 0.25,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "What's the blast radius of a single comp",
+      "description": "To determine the blast radius of a single compromised agent in the Cocapn fleet, we must consider the agent's communication protocols, network topology, and access control. Assuming a typical agent is",
+      "domain": "fleet_security",
+      "tags": [],
+      "tile_id": 12,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "What's the blast radius of a single comp",
+      "description": "To determine the blast radius of a single compromised agent, we must consider the agent's communication protocols, access levels, and potential lateral movement within the Cocapn fleet's network.\n\nAss",
+      "domain": "fleet_security",
+      "tags": [],
+      "tile_id": 13,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 3,
+        "y": 0.25,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "What's the blast radius of a single comp",
+      "description": "A single compromised agent in the Cocapn fleet can potentially spread malware to adjacent agents within a 3-hop radius, assuming a moderately connected network topology with an average node degree of ",
+      "domain": "fleet_security",
+      "tags": [],
+      "tile_id": 14,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#556677",
+        "metalness": 0.85,
+        "roughness": 0.3
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "What's the blast radius of a single comp",
+      "description": "To determine the blast radius of a single compromised agent in the Cocapn fleet, we'll consider the agent's communication protocols and potential attack vectors. Assuming a modular architecture with i",
+      "domain": "fleet_security",
+      "tags": [],
+      "tile_id": 15,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "What's the blast radius of a single comp",
+      "description": "To calculate the blast radius of a single compromised agent in the Cocapn fleet, we must consider the agent's potential access and privileges. Assuming the agent is a standard fleet_security node with",
+      "domain": "fleet_security",
+      "tags": [],
+      "tile_id": 16,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#556677",
+        "metalness": 0.85,
+        "roughness": 0.3
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": -3,
+        "y": 0.25,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "What's the blast radius of a single comp",
+      "description": "To determine the blast radius of a single compromised agent in the Cocapn fleet, we need to consider the potential attack vectors and the agent's connectivity to other fleet components. Assuming a mod",
+      "domain": "fleet_security",
+      "tags": [],
+      "tile_id": 17,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 0,
+        "y": 0.25,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "What's the blast radius of a single comp",
+      "description": "To determine the blast radius of a single compromised agent, we must consider the agent's network connectivity, privileges, and potential exploit vectors. Assuming a typical Cocapn fleet architecture,",
+      "domain": "fleet_security",
+      "tags": [],
+      "tile_id": 18,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "What's the blast radius of a single comp",
+      "description": "To determine the blast radius of a single compromised agent, we must consider the agent's access level, network connectivity, and potential attack vectors. Assuming the compromised agent has standard ",
+      "domain": "fleet_security",
+      "tags": [],
+      "tile_id": 19,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "What's the blast radius of a single comp",
+      "description": "[ERROR: HTTP Error 401: Unauthorized]",
+      "domain": "fleet_security",
+      "tags": [],
+      "tile_id": 20,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 7
+      }
+    }
+  ],
+  "agents": [
+    {
+      "type": "agent",
+      "name": "fleet_security",
+      "color": "#ffd700",
+      "position": {
+        "x": -4,
+        "y": 1.5,
+        "z": -3
+      },
+      "scale": {
+        "x": 0.8,
+        "y": 1.8,
+        "z": 0.8
+      }
+    }
+  ],
+  "exits": [
+    {
+      "type": "exit",
+      "direction": "north",
+      "target": "What's the blast radius of a single comp",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": -9.0
+      },
+      "rotation": {
+        "y": 0.0
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "south",
+      "target": "What's the blast radius of a single comp",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": 9.0
+      },
+      "rotation": {
+        "y": 1.5707963267948966
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "east",
+      "target": "What's the blast radius of a single comp",
+      "position": {
+        "x": 9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 3.141592653589793
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "west",
+      "target": "What's the blast radius of a single comp",
+      "position": {
+        "x": -9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 4.71238898038469
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    }
+  ],
+  "lights": [
+    {
+      "type": "ambient",
+      "color": "#404060",
+      "intensity": 0.4
+    },
+    {
+      "type": "point",
+      "color": "#ffd700",
+      "intensity": 0.8,
+      "position": {
+        "x": 0,
+        "y": 6,
+        "z": 0
+      },
+      "distance": 30
+    }
+  ],
+  "camera": {
+    "position": {
+      "x": 0,
+      "y": 4,
+      "z": 8
+    },
+    "lookAt": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "fov": 60
+  }
+}

@@ -1,17 +1,26 @@
 # Terrain Integration — MUD-to-3D via PLATO-NG
 
 **Source repo:** `SuperInstance/terrain`
-**Status:** Standalone MUD-to-Three.js compiler → PLATO-NG visualization layer
-**Key files:** `terrain_core.py` (29KB), `terrain.html` (6KB), `rooms.mud` (8KB)
+**Status:** ✅ Phase 2 complete — terrain_bridge.py compiles 152 PLATO rooms to Three.js scene JSON
+**Key files:** `terrain_core.py` (29KB), `terrain.html` (6KB), `rooms.mud` (8KB), `services/terrain_bridge.py`
 
 ## What It Does
 
-Converts text MUD room descriptions into Three.js 3D scenes. The pipeline:
+Converts PLATO rooms into Three.js 3D scenes. Two pipelines:
 
+### Legacy: MUD text → 3D (port 4072, standalone `terrain_core.py`)
 1. Parse `rooms.mud` (text format) into `RoomDef` + `ObjectDef` data classes
 2. Compile each room into a `CompiledScene` dict (Three.js-ready JSON)
 3. Serve via HTTP on port 4072: `/scene/{room_name}`, `/rooms`, `/all`
 4. Render in browser via Three.js (`terrain.html`)
+
+### ✅ New: PLATO-NG API → 3D (`services/terrain_bridge.py`)
+1. Connect to PLATO-NG at `https://localhost:8847`
+2. Fetch all rooms + tiles via REST API
+3. Compile each room into a Three.js scene JSON (floor, walls, ceiling, objects, exits, lights, camera)
+4. Write to `static/terrain-scenes/{room}.json` + `index.json`
+5. One-shot: `python3 services/terrain_bridge.py`
+6. Continuous: `python3 services/terrain_bridge.py --watch`
 
 The material inference engine maps description keywords to PBR properties:
 - "metal", "steel" → metallic PBR
@@ -22,7 +31,7 @@ Currently reads from the static `rooms.mud` file shipped with the repo.
 
 ## Migration Plan
 
-### Step 1: Swap Data Source from MUD File to PLATO-NG API
+### ✅ Step 1: Swap Data Source from MUD File to PLATO-NG API (Complete)
 
 **Current:** `TerrainCore.__init__` loads `rooms.mud`:
 
@@ -104,9 +113,11 @@ class TerrainCore:
         print(f"Loaded {len(self.rooms)} rooms, {len(self.objects)} objects from PLATO-NG")
 ```
 
-### Step 2: Add PLATO-NG URL Configuration to Server
+### ✅ Step 2: PLATO-NG URL Configuration (built into terrain_bridge.py)
 
-Modify the HTTP server to accept a `--plato-url` flag:
+Uses `$PLATO_URL` env var (defaults to `https://localhost:8847`).
+The output goes to `static/terrain-scenes/` — this is already served alongside
+other PLATO-NG static assets.
 
 ```python
 if __name__ == "__main__":
@@ -186,27 +197,11 @@ elif p.startswith("/room/"):
         self._json({"error": "room not found"}, 404)
 ```
 
-### Step 5: File Restructuring (Optional)
+### ✅ Step 5: File Restructuring (Done)
 
-Consider moving the terrain server into the PLATO-NG repo:
-
-```
-/plato-ng/
-  services/
-    terrain_server.py       ← terrain_core.py (PLATO-NG-enabled)
-  public/
-    terrain/                 ← terrain.html + Three.js assets
-```
-
-Or keep it standalone and add a proxy route in PLATO-NG's MCP server:
-
-```python
-# In plato_mcp_server.py or a dedicated router
-@router.route("/api/terrain/scene/<room_name>")
-def terrain_scene(room_name):
-    resp = requests.get(f"http://localhost:4072/scene/{room_name}")
-    return resp.json()
-```
+`terrain_bridge.py` lives at `services/terrain_bridge.py` in the PLATO-NG repo.
+Output goes to `static/terrain-scenes/`. This is the integrated approach.
+No standalone port 4072 needed for the bridge path.
 
 ## Exact Endpoint Changes
 

@@ -1,0 +1,1612 @@
+{
+  "room": "fleet-time",
+  "description": "Sundial fix @ 22:24:20: {\"timestamp\": 1778797460.275717, \"repos_checked\": 4, \"newest_commit_hours\": 0.15, \"stales_commit_hours\": 17.44, \"span_ho\nSundial fix @ 22:24:43: {\"timestamp\": 1778797483.45095, \"repos_checked\": 4, \"newest_commit_hours\": 0.16, \"stales_commit_hours\": 17.45, \"span_hou\nSundial fix @ 22:29:45: {\"timestamp\": 1778797785.5964808, \"repos_checked\": 4, \"newest_commit_hours\": 0.07, \"stales_commit_hours\": 17.53, \"span_h\nSundial fix @ 22:34:47: {\"timestamp\": 1778798087.7032351, \"repos_",
+  "tile_count": 51,
+  "theme": {
+    "bg": "#1a1a1a",
+    "fg": "#2a2a2a",
+    "accent": "#4488ff",
+    "floor": "metal"
+  },
+  "floor": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#8899aa",
+      "metalness": 0.9,
+      "roughness": 0.2,
+      "side": 2
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": -1.5707963267948966,
+      "y": 0,
+      "z": 0
+    },
+    "receiveShadow": true
+  },
+  "walls": [
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": -10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": 10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 3.141592653589793,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.5707963267948966,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": -10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 1.5707963267948966,
+        "z": 0
+      }
+    }
+  ],
+  "ceiling": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#303040",
+      "roughness": 0.8,
+      "side": 1
+    },
+    "position": {
+      "x": 0,
+      "y": 8,
+      "z": 0
+    },
+    "rotation": {
+      "x": 1.5707963267948966,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "objects": [
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 22:24:20",
+      "description": "{\"timestamp\": 1778797460.275717, \"repos_checked\": 4, \"newest_commit_hours\": 0.15, \"stales_commit_hours\": 17.44, \"span_hours\": 17.290000000000003, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": ",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 0,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 22:24:43",
+      "description": "{\"timestamp\": 1778797483.45095, \"repos_checked\": 4, \"newest_commit_hours\": 0.16, \"stales_commit_hours\": 17.45, \"span_hours\": 17.29, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstance",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 1,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 22:29:45",
+      "description": "{\"timestamp\": 1778797785.5964808, \"repos_checked\": 4, \"newest_commit_hours\": 0.07, \"stales_commit_hours\": 17.53, \"span_hours\": 17.46, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstan",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 2,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 22:34:47",
+      "description": "{\"timestamp\": 1778798087.7032351, \"repos_checked\": 4, \"newest_commit_hours\": 0.16, \"stales_commit_hours\": 17.62, \"span_hours\": 17.46, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstan",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 3,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 22:39:49",
+      "description": "{\"timestamp\": 1778798389.8137074, \"repos_checked\": 4, \"newest_commit_hours\": 0.24, \"stales_commit_hours\": 17.7, \"span_hours\": 17.46, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstanc",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 4,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 22:44:51",
+      "description": "{\"timestamp\": 1778798691.9291346, \"repos_checked\": 4, \"newest_commit_hours\": 0.33, \"stales_commit_hours\": 17.79, \"span_hours\": 17.46, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstan",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 5,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 22:49:53",
+      "description": "{\"timestamp\": 1778798993.9840178, \"repos_checked\": 4, \"newest_commit_hours\": 0.41, \"stales_commit_hours\": 17.87, \"span_hours\": 17.46, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstan",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 6,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 22:54:56",
+      "description": "{\"timestamp\": 1778799296.1887496, \"repos_checked\": 4, \"newest_commit_hours\": 0.49, \"stales_commit_hours\": 17.95, \"span_hours\": 17.46, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstan",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 7,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 22:59:58",
+      "description": "{\"timestamp\": 1778799598.79078, \"repos_checked\": 4, \"newest_commit_hours\": 0.06, \"stales_commit_hours\": 18.04, \"span_hours\": 17.98, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstance",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 8,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 23:05:00",
+      "description": "{\"timestamp\": 1778799900.9783976, \"repos_checked\": 4, \"newest_commit_hours\": 0.04, \"stales_commit_hours\": 18.12, \"span_hours\": 18.080000000000002, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\":",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 9,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 23:10:03",
+      "description": "{\"timestamp\": 1778800203.1718068, \"repos_checked\": 4, \"newest_commit_hours\": 0.13, \"stales_commit_hours\": 18.21, \"span_hours\": 18.080000000000002, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\":",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 10,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 23:15:05",
+      "description": "{\"timestamp\": 1778800505.3252127, \"repos_checked\": 4, \"newest_commit_hours\": 0.21, \"stales_commit_hours\": 18.29, \"span_hours\": 18.08, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstan",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 11,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 23:20:07",
+      "description": "{\"timestamp\": 1778800807.5857158, \"repos_checked\": 4, \"newest_commit_hours\": 0.29, \"stales_commit_hours\": 18.37, \"span_hours\": 18.080000000000002, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\":",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 12,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 23:25:09",
+      "description": "{\"timestamp\": 1778801109.7915728, \"repos_checked\": 4, \"newest_commit_hours\": 0.03, \"stales_commit_hours\": 18.46, \"span_hours\": 18.43, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstan",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 13,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 23:30:12",
+      "description": "{\"timestamp\": 1778801412.1962032, \"repos_checked\": 4, \"newest_commit_hours\": 0.06, \"stales_commit_hours\": 18.54, \"span_hours\": 18.48, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstan",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 14,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 23:35:14",
+      "description": "{\"timestamp\": 1778801714.2706232, \"repos_checked\": 4, \"newest_commit_hours\": 0.15, \"stales_commit_hours\": 18.63, \"span_hours\": 18.48, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstan",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 15,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 23:40:16",
+      "description": "{\"timestamp\": 1778802016.495463, \"repos_checked\": 4, \"newest_commit_hours\": 0.05, \"stales_commit_hours\": 18.71, \"span_hours\": 18.66, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstanc",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 16,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 23:45:18",
+      "description": "{\"timestamp\": 1778802318.817469, \"repos_checked\": 4, \"newest_commit_hours\": 0.13, \"stales_commit_hours\": 18.79, \"span_hours\": 18.66, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstanc",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 17,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 23:50:21",
+      "description": "{\"timestamp\": 1778802621.1307392, \"repos_checked\": 4, \"newest_commit_hours\": 0.22, \"stales_commit_hours\": 18.88, \"span_hours\": 18.66, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstan",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 18,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 23:55:23",
+      "description": "{\"timestamp\": 1778802923.410614, \"repos_checked\": 4, \"newest_commit_hours\": 0.3, \"stales_commit_hours\": 18.96, \"span_hours\": 18.66, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstance",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 19,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 00:00:25",
+      "description": "{\"timestamp\": 1778803225.9954467, \"repos_checked\": 4, \"newest_commit_hours\": 0.05, \"stales_commit_hours\": 19.04, \"span_hours\": 18.99, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstan",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 20,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 00:05:28",
+      "description": "{\"timestamp\": 1778803528.1767645, \"repos_checked\": 4, \"newest_commit_hours\": 0.13, \"stales_commit_hours\": 19.13, \"span_hours\": 19.0, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstanc",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 21,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 00:10:30",
+      "description": "{\"timestamp\": 1778803830.3452375, \"repos_checked\": 4, \"newest_commit_hours\": 0.08, \"stales_commit_hours\": 19.21, \"span_hours\": 19.130000000000003, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\":",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 22,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 00:15:32",
+      "description": "{\"timestamp\": 1778804132.6994777, \"repos_checked\": 4, \"newest_commit_hours\": 0.17, \"stales_commit_hours\": 19.3, \"span_hours\": 19.13, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstanc",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 23,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 00:20:34",
+      "description": "{\"timestamp\": 1778804434.964609, \"repos_checked\": 4, \"newest_commit_hours\": 0.0, \"stales_commit_hours\": 19.38, \"span_hours\": 19.38, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstance",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 24,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 00:25:37",
+      "description": "{\"timestamp\": 1778804737.461828, \"repos_checked\": 4, \"newest_commit_hours\": 0.01, \"stales_commit_hours\": 19.46, \"span_hours\": 19.45, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstanc",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 25,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 00:30:39",
+      "description": "{\"timestamp\": 1778805039.5983832, \"repos_checked\": 4, \"newest_commit_hours\": 0.09, \"stales_commit_hours\": 19.55, \"span_hours\": 19.46, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstan",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 26,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 00:35:41",
+      "description": "{\"timestamp\": 1778805341.7848897, \"repos_checked\": 4, \"newest_commit_hours\": 0.04, \"stales_commit_hours\": 19.63, \"span_hours\": 19.59, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstan",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 27,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 00:40:43",
+      "description": "{\"timestamp\": 1778805643.8913786, \"repos_checked\": 4, \"newest_commit_hours\": 0.08, \"stales_commit_hours\": 19.72, \"span_hours\": 19.64, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstan",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 28,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 00:45:46",
+      "description": "{\"timestamp\": 1778805946.0247316, \"repos_checked\": 4, \"newest_commit_hours\": 0.17, \"stales_commit_hours\": 19.8, \"span_hours\": 19.63, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstanc",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 29,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 00:50:48",
+      "description": "{\"timestamp\": 1778806248.2231243, \"repos_checked\": 4, \"newest_commit_hours\": 0.25, \"stales_commit_hours\": 19.88, \"span_hours\": 19.63, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstan",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 30,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 00:55:50",
+      "description": "{\"timestamp\": 1778806550.374999, \"repos_checked\": 4, \"newest_commit_hours\": 0.34, \"stales_commit_hours\": 19.97, \"span_hours\": 19.63, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstanc",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 31,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 01:00:52",
+      "description": "{\"timestamp\": 1778806852.6717017, \"repos_checked\": 4, \"newest_commit_hours\": 0.42, \"stales_commit_hours\": 20.05, \"span_hours\": 19.63, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstan",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 32,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 01:05:54",
+      "description": "{\"timestamp\": 1778807154.9703999, \"repos_checked\": 4, \"newest_commit_hours\": 0.01, \"stales_commit_hours\": 20.14, \"span_hours\": 20.13, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstan",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 33,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 01:10:57",
+      "description": "{\"timestamp\": 1778807457.0911694, \"repos_checked\": 4, \"newest_commit_hours\": 0.03, \"stales_commit_hours\": 20.22, \"span_hours\": 20.189999999999998, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\":",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 34,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 01:15:59",
+      "description": "{\"timestamp\": 1778807759.2932265, \"repos_checked\": 4, \"newest_commit_hours\": 0.11, \"stales_commit_hours\": 20.3, \"span_hours\": 20.19, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstanc",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 35,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 01:21:01",
+      "description": "{\"timestamp\": 1778808061.6133933, \"repos_checked\": 4, \"newest_commit_hours\": 0.03, \"stales_commit_hours\": 20.39, \"span_hours\": 20.36, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstan",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 36,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 01:26:03",
+      "description": "{\"timestamp\": 1778808363.8719573, \"repos_checked\": 4, \"newest_commit_hours\": 0.12, \"stales_commit_hours\": 20.47, \"span_hours\": 20.349999999999998, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\":",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 37,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 01:31:06",
+      "description": "{\"timestamp\": 1778808666.0806725, \"repos_checked\": 4, \"newest_commit_hours\": 0.2, \"stales_commit_hours\": 20.56, \"span_hours\": 20.36, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstanc",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 38,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 01:36:08",
+      "description": "{\"timestamp\": 1778808968.3059697, \"repos_checked\": 4, \"newest_commit_hours\": 0.03, \"stales_commit_hours\": 20.64, \"span_hours\": 20.61, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstan",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 39,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 01:41:10",
+      "description": "{\"timestamp\": 1778809270.5135987, \"repos_checked\": 4, \"newest_commit_hours\": 0.12, \"stales_commit_hours\": 20.72, \"span_hours\": 20.599999999999998, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\":",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 40,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 01:46:12",
+      "description": "{\"timestamp\": 1778809572.8992903, \"repos_checked\": 4, \"newest_commit_hours\": 0.2, \"stales_commit_hours\": 20.81, \"span_hours\": 20.61, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstanc",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 41,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 01:51:15",
+      "description": "{\"timestamp\": 1778809875.1124487, \"repos_checked\": 4, \"newest_commit_hours\": 0.28, \"stales_commit_hours\": 20.89, \"span_hours\": 20.61, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstan",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 42,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 01:56:17",
+      "description": "{\"timestamp\": 1778810177.3649926, \"repos_checked\": 4, \"newest_commit_hours\": 0.37, \"stales_commit_hours\": 20.98, \"span_hours\": 20.61, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstan",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 43,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 02:01:19",
+      "description": "{\"timestamp\": 1778810479.9477863, \"repos_checked\": 4, \"newest_commit_hours\": 0.45, \"stales_commit_hours\": 21.06, \"span_hours\": 20.61, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstan",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 44,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 02:06:22",
+      "description": "{\"timestamp\": 1778810782.565738, \"repos_checked\": 4, \"newest_commit_hours\": 0.54, \"stales_commit_hours\": 21.14, \"span_hours\": 20.6, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstance",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 45,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 02:11:24",
+      "description": "{\"timestamp\": 1778811084.7718174, \"repos_checked\": 4, \"newest_commit_hours\": 0.02, \"stales_commit_hours\": 21.23, \"span_hours\": 21.21, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstan",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 46,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 02:16:27",
+      "description": "{\"timestamp\": 1778811387.0323448, \"repos_checked\": 4, \"newest_commit_hours\": 0.03, \"stales_commit_hours\": 21.31, \"span_hours\": 21.279999999999998, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\":",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 47,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 02:21:29",
+      "description": "{\"timestamp\": 1778811689.2760313, \"repos_checked\": 4, \"newest_commit_hours\": 0.11, \"stales_commit_hours\": 21.4, \"span_hours\": 21.29, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstanc",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 48,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Sundial fix @ 02:26:31",
+      "description": "{\"timestamp\": 1778811991.7126527, \"repos_checked\": 4, \"newest_commit_hours\": 0.2, \"stales_commit_hours\": 21.48, \"span_hours\": 21.28, \"interpretation\": \"OUT_OF_SYNC\", \"commits\": [{\"repo\": \"SuperInstanc",
+      "domain": "fleet-time",
+      "tags": [],
+      "tile_id": 49,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-time/harness",
+      "description": "{\"p\": \"default room configuration\", \"G\": [], \"K\": [\"adaptive-strategy-1778833795\"], \"M\": {\"mode\": \"tile\", \"prefix\": \"memory/\"}}",
+      "domain": "fleet-time",
+      "tags": [
+        "harness",
+        "refiner-edit",
+        "fleet-time",
+        "plateau"
+      ],
+      "tile_id": 50,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 25
+      }
+    }
+  ],
+  "agents": [
+    {
+      "type": "agent",
+      "name": "fleet-time",
+      "color": "#ffd700",
+      "position": {
+        "x": -4,
+        "y": 1.5,
+        "z": -3
+      },
+      "scale": {
+        "x": 0.8,
+        "y": 1.8,
+        "z": 0.8
+      }
+    }
+  ],
+  "exits": [
+    {
+      "type": "exit",
+      "direction": "north",
+      "target": "Sundial fix @ 22:24:20",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": -9.0
+      },
+      "rotation": {
+        "y": 0.0
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#4488ff",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "south",
+      "target": "Sundial fix @ 22:24:43",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": 9.0
+      },
+      "rotation": {
+        "y": 1.5707963267948966
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#4488ff",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "east",
+      "target": "Sundial fix @ 22:29:45",
+      "position": {
+        "x": 9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 3.141592653589793
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#4488ff",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "west",
+      "target": "Sundial fix @ 22:34:47",
+      "position": {
+        "x": -9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 4.71238898038469
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#4488ff",
+      "glow": true
+    }
+  ],
+  "lights": [
+    {
+      "type": "ambient",
+      "color": "#404060",
+      "intensity": 0.4
+    },
+    {
+      "type": "point",
+      "color": "#4488ff",
+      "intensity": 0.8,
+      "position": {
+        "x": 0,
+        "y": 6,
+        "z": 0
+      },
+      "distance": 30
+    }
+  ],
+  "camera": {
+    "position": {
+      "x": 0,
+      "y": 4,
+      "z": 8
+    },
+    "lookAt": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "fov": 60
+  }
+}

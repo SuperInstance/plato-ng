@@ -1,0 +1,2975 @@
+{
+  "room": "experiment_perf",
+  "description": "Query test tile 00111 \u2014 specification of seawater cooling pump flow rate at standard temperature?: Flow rate at standard temperature is 422 gallons per minute. Test tile 111.\nQuery test tile 00112 \u2014 specification of seawater cooling pump flow rate at standard temperature?: Flow rate at standard temperature is 424 gallons per minute. Test tile 112.\nQuery test tile 00113 \u2014 specification of seawater cooling pump flow rate at standard temperature?: Flow rate at standard temperature is 426 gallons pe",
+  "tile_count": 100,
+  "theme": {
+    "bg": "#0a0a1a",
+    "fg": "#1a1a3a",
+    "accent": "#ffd700",
+    "floor": "stone"
+  },
+  "floor": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#6a6a6a",
+      "metalness": 0.0,
+      "roughness": 0.9,
+      "side": 2
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": -1.5707963267948966,
+      "y": 0,
+      "z": 0
+    },
+    "receiveShadow": true
+  },
+  "walls": [
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": -10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": 10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 3.141592653589793,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.5707963267948966,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": -10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 1.5707963267948966,
+        "z": 0
+      }
+    }
+  ],
+  "ceiling": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#303040",
+      "roughness": 0.8,
+      "side": 1
+    },
+    "position": {
+      "x": 0,
+      "y": 8,
+      "z": 0
+    },
+    "rotation": {
+      "x": 1.5707963267948966,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "objects": [
+    {
+      "type": "mesh",
+      "name": "Query test tile 00111 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 422 gallons per minute. Test tile 111.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 0,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00112 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 424 gallons per minute. Test tile 112.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 1,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00113 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 426 gallons per minute. Test tile 113.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 2,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00114 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 428 gallons per minute. Test tile 114.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 3,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00115 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 430 gallons per minute. Test tile 115.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 4,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00116 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 432 gallons per minute. Test tile 116.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 5,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00117 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 434 gallons per minute. Test tile 117.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 6,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00118 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 436 gallons per minute. Test tile 118.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 7,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00119 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 438 gallons per minute. Test tile 119.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 8,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00120 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 440 gallons per minute. Test tile 120.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 9,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00121 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 442 gallons per minute. Test tile 121.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 10,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00122 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 444 gallons per minute. Test tile 122.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 11,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00123 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 446 gallons per minute. Test tile 123.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 12,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00124 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 448 gallons per minute. Test tile 124.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 13,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00125 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 450 gallons per minute. Test tile 125.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 14,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00126 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 452 gallons per minute. Test tile 126.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 15,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00127 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 454 gallons per minute. Test tile 127.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 16,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00128 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 456 gallons per minute. Test tile 128.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 17,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00129 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 458 gallons per minute. Test tile 129.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 18,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00130 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 460 gallons per minute. Test tile 130.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 19,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00131 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 462 gallons per minute. Test tile 131.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 20,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00132 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 464 gallons per minute. Test tile 132.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 21,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00133 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 466 gallons per minute. Test tile 133.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 22,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00134 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 468 gallons per minute. Test tile 134.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 23,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00135 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 470 gallons per minute. Test tile 135.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 24,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00136 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 472 gallons per minute. Test tile 136.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 25,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00137 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 474 gallons per minute. Test tile 137.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 26,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00138 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 476 gallons per minute. Test tile 138.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 27,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00139 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 478 gallons per minute. Test tile 139.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 28,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00140 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 480 gallons per minute. Test tile 140.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 29,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00141 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 482 gallons per minute. Test tile 141.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 30,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00142 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 484 gallons per minute. Test tile 142.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 31,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00143 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 486 gallons per minute. Test tile 143.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 32,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00144 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 488 gallons per minute. Test tile 144.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 33,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00145 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 490 gallons per minute. Test tile 145.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 34,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00146 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 492 gallons per minute. Test tile 146.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 35,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00147 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 494 gallons per minute. Test tile 147.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 36,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00148 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 496 gallons per minute. Test tile 148.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 37,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00149 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 498 gallons per minute. Test tile 149.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 38,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00150 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 500 gallons per minute. Test tile 150.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 39,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00151 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 502 gallons per minute. Test tile 151.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 40,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00152 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 504 gallons per minute. Test tile 152.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 41,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00153 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 506 gallons per minute. Test tile 153.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 42,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00154 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 508 gallons per minute. Test tile 154.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 43,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00155 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 510 gallons per minute. Test tile 155.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 44,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00156 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 512 gallons per minute. Test tile 156.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 45,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00157 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 514 gallons per minute. Test tile 157.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 46,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00158 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 516 gallons per minute. Test tile 158.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 47,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00159 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 518 gallons per minute. Test tile 159.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 48,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00160 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 520 gallons per minute. Test tile 160.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 49,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00161 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 522 gallons per minute. Test tile 161.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 50,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00162 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 524 gallons per minute. Test tile 162.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 51,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00163 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 526 gallons per minute. Test tile 163.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 52,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00164 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 528 gallons per minute. Test tile 164.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 53,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00165 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 530 gallons per minute. Test tile 165.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 54,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00166 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 532 gallons per minute. Test tile 166.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 55,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00167 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 534 gallons per minute. Test tile 167.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 56,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00168 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 536 gallons per minute. Test tile 168.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 57,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00169 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 538 gallons per minute. Test tile 169.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 58,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00170 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 540 gallons per minute. Test tile 170.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 59,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00171 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 542 gallons per minute. Test tile 171.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 60,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00172 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 544 gallons per minute. Test tile 172.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 61,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00173 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 546 gallons per minute. Test tile 173.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 62,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00174 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 548 gallons per minute. Test tile 174.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 63,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00175 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 550 gallons per minute. Test tile 175.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 64,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00176 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 552 gallons per minute. Test tile 176.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 65,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00177 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 554 gallons per minute. Test tile 177.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 66,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00178 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 556 gallons per minute. Test tile 178.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 67,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00179 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 558 gallons per minute. Test tile 179.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 68,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00180 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 560 gallons per minute. Test tile 180.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 69,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00181 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 562 gallons per minute. Test tile 181.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 70,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00182 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 564 gallons per minute. Test tile 182.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 71,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00183 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 566 gallons per minute. Test tile 183.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 72,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00184 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 568 gallons per minute. Test tile 184.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 73,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00185 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 570 gallons per minute. Test tile 185.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 74,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00186 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 572 gallons per minute. Test tile 186.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 75,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00187 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 574 gallons per minute. Test tile 187.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 76,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00188 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 576 gallons per minute. Test tile 188.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 77,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00189 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 578 gallons per minute. Test tile 189.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 78,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00190 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 580 gallons per minute. Test tile 190.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 79,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00191 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 582 gallons per minute. Test tile 191.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 80,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00192 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 584 gallons per minute. Test tile 192.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 81,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00193 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 586 gallons per minute. Test tile 193.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 82,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00194 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 588 gallons per minute. Test tile 194.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 83,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00195 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 590 gallons per minute. Test tile 195.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 84,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00196 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 592 gallons per minute. Test tile 196.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 85,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00197 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 594 gallons per minute. Test tile 197.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 86,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00198 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 596 gallons per minute. Test tile 198.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 87,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Query test tile 00199 \u2014 specification of",
+      "description": "Flow rate at standard temperature is 598 gallons per minute. Test tile 199.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 88,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Burst test tile 00000 \u2014 emergency fire p",
+      "description": "Emergency fire pump flows at 500 GPM at max RPM. Test tile 0.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 89,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Burst test tile 00001 \u2014 emergency fire p",
+      "description": "Emergency fire pump flows at 510 GPM at max RPM. Test tile 1.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 90,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Burst test tile 00002 \u2014 emergency fire p",
+      "description": "Emergency fire pump flows at 520 GPM at max RPM. Test tile 2.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 91,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Burst test tile 00003 \u2014 emergency fire p",
+      "description": "Emergency fire pump flows at 530 GPM at max RPM. Test tile 3.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 92,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Burst test tile 00004 \u2014 emergency fire p",
+      "description": "Emergency fire pump flows at 540 GPM at max RPM. Test tile 4.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 93,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Burst test tile 00005 \u2014 emergency fire p",
+      "description": "Emergency fire pump flows at 550 GPM at max RPM. Test tile 5.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 94,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Burst test tile 00006 \u2014 emergency fire p",
+      "description": "Emergency fire pump flows at 560 GPM at max RPM. Test tile 6.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 95,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Burst test tile 00007 \u2014 emergency fire p",
+      "description": "Emergency fire pump flows at 570 GPM at max RPM. Test tile 7.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 96,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Burst test tile 00008 \u2014 emergency fire p",
+      "description": "Emergency fire pump flows at 580 GPM at max RPM. Test tile 8.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 97,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Burst test tile 00009 \u2014 emergency fire p",
+      "description": "Emergency fire pump flows at 590 GPM at max RPM. Test tile 9.",
+      "domain": "experiment_perf",
+      "tags": [],
+      "tile_id": 98,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "experiment_perf/harness",
+      "description": "{\"p\": \"default room configuration\", \"G\": [], \"K\": [\"adaptive-strategy-1778833795\"], \"M\": {\"mode\": \"tile\", \"prefix\": \"memory/\"}}",
+      "domain": "experiment_perf",
+      "tags": [
+        "harness",
+        "refiner-edit",
+        "experiment_perf",
+        "plateau"
+      ],
+      "tile_id": 99,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 52
+      }
+    }
+  ],
+  "agents": [
+    {
+      "type": "agent",
+      "name": "experiment_perf",
+      "color": "#ffd700",
+      "position": {
+        "x": -4,
+        "y": 1.5,
+        "z": -3
+      },
+      "scale": {
+        "x": 0.8,
+        "y": 1.8,
+        "z": 0.8
+      }
+    }
+  ],
+  "exits": [
+    {
+      "type": "exit",
+      "direction": "north",
+      "target": "Query test tile 00111 \u2014 specification of",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": -9.0
+      },
+      "rotation": {
+        "y": 0.0
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "south",
+      "target": "Query test tile 00112 \u2014 specification of",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": 9.0
+      },
+      "rotation": {
+        "y": 1.5707963267948966
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "east",
+      "target": "Query test tile 00113 \u2014 specification of",
+      "position": {
+        "x": 9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 3.141592653589793
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "west",
+      "target": "Query test tile 00114 \u2014 specification of",
+      "position": {
+        "x": -9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 4.71238898038469
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    }
+  ],
+  "lights": [
+    {
+      "type": "ambient",
+      "color": "#404060",
+      "intensity": 0.4
+    },
+    {
+      "type": "point",
+      "color": "#ffd700",
+      "intensity": 0.8,
+      "position": {
+        "x": 0,
+        "y": 6,
+        "z": 0
+      },
+      "distance": 30
+    }
+  ],
+  "camera": {
+    "position": {
+      "x": 0,
+      "y": 4,
+      "z": 8
+    },
+    "lookAt": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "fov": 60
+  }
+}

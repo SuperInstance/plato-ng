@@ -1,0 +1,3183 @@
+{
+  "room": "fleet_tools",
+  "description": "Room: flux-engine: 3862 tiles [Deadband ACT: P0 @ 0.99]\nRoom: flux-engine: 3892 tiles [Deadband ACT: P0 @ 0.99]\nRoom: flux-engine: 3922 tiles [Deadband ACT: P0 @ 0.99]\nRoom: flux-engine: 3952 tiles [Deadband ACT: P0 @ 0.99]\nRoom: flux-engine: 3983 tiles [Deadband ACT: P0 @ 0.99]\nRoom: flux-engine: 4013 tiles [Deadband ACT: P0 @ 0.99]\nRoom: flux-engine: 4043 tiles [Deadband ACT: P0 @ 0.99]\nRoom: flux-engine: 4073 tiles [Deadband ACT: P0 @ 0.99]\nRoom: flux-engine: 4103 tiles [Deadband ACT: P0 @ 0.",
+  "tile_count": 100,
+  "theme": {
+    "bg": "#0a0a1a",
+    "fg": "#1a1a3a",
+    "accent": "#ffd700",
+    "floor": "stone"
+  },
+  "floor": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#6a6a6a",
+      "metalness": 0.0,
+      "roughness": 0.9,
+      "side": 2
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": -1.5707963267948966,
+      "y": 0,
+      "z": 0
+    },
+    "receiveShadow": true
+  },
+  "walls": [
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": -10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": 10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 3.141592653589793,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.5707963267948966,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": -10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 1.5707963267948966,
+        "z": 0
+      }
+    }
+  ],
+  "ceiling": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#303040",
+      "roughness": 0.8,
+      "side": 1
+    },
+    "position": {
+      "x": 0,
+      "y": 8,
+      "z": 0
+    },
+    "rotation": {
+      "x": 1.5707963267948966,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "objects": [
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "3862 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 0,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "3892 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 1,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "3922 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 2,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "3952 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 3,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "3983 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 4,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4013 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 5,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4043 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 6,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4073 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 7,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4103 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 8,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4133 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 9,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4163 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 10,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4194 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 11,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4224 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 12,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4254 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 13,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4284 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 14,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4314 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 15,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4344 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 16,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4374 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 17,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4405 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 18,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4435 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 19,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4465 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 20,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4495 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 21,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4525 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 22,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4555 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 23,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4586 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 24,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4616 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 25,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4646 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 26,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4676 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 27,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4706 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 28,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4736 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 29,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4766 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 30,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4797 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 31,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4827 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 32,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4857 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 33,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4887 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 34,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4917 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 35,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4947 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 36,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "4977 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 37,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5008 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 38,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5038 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 39,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5068 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 40,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5098 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 41,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5128 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 42,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5158 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 43,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5189 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 44,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5219 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 45,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5249 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 46,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5279 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 47,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5309 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 48,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5339 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 49,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5369 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 50,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5400 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 51,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5430 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 52,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5460 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 53,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5490 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 54,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5520 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 55,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5550 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 56,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5581 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 57,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5611 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 58,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5641 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 59,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5671 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 60,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5701 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 61,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5731 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 62,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5761 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 63,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5792 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 64,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5822 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 65,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5852 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 66,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5882 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 67,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5912 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 68,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5942 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 69,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "5973 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 70,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "6003 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 71,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "6033 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 72,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "6063 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 73,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "6093 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 74,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "6123 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 75,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "6153 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 76,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "6184 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 77,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "6214 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 78,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "6244 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 79,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "6274 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 80,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "6304 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 81,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "6334 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 82,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "6365 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 83,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "6395 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 84,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "6425 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 85,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "6455 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 86,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "6485 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 87,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "6515 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 88,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "6546 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 89,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "6576 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 90,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "6606 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 91,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "6636 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 92,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "6666 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 93,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "6696 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 94,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "6727 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 95,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "6757 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 96,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "6787 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 97,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Room: flux-engine",
+      "description": "6817 tiles [Deadband ACT: P0 @ 0.99]",
+      "domain": "fleet_tools",
+      "tags": [
+        "mythos",
+        "p0"
+      ],
+      "tile_id": 98,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet_tools/harness",
+      "description": "{\"p\": \"default room configuration\", \"G\": [], \"K\": [\"adaptive-strategy-1778833794\"], \"M\": {\"mode\": \"tile\", \"prefix\": \"memory/\"}}",
+      "domain": "fleet_tools",
+      "tags": [
+        "harness",
+        "refiner-edit",
+        "fleet_tools",
+        "plateau"
+      ],
+      "tile_id": 99,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 52
+      }
+    }
+  ],
+  "agents": [
+    {
+      "type": "agent",
+      "name": "fleet_tools",
+      "color": "#ffd700",
+      "position": {
+        "x": -4,
+        "y": 1.5,
+        "z": -3
+      },
+      "scale": {
+        "x": 0.8,
+        "y": 1.8,
+        "z": 0.8
+      }
+    }
+  ],
+  "exits": [
+    {
+      "type": "exit",
+      "direction": "north",
+      "target": "Room: flux-engine",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": -9.0
+      },
+      "rotation": {
+        "y": 0.0
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "south",
+      "target": "Room: flux-engine",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": 9.0
+      },
+      "rotation": {
+        "y": 1.5707963267948966
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "east",
+      "target": "Room: flux-engine",
+      "position": {
+        "x": 9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 3.141592653589793
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "west",
+      "target": "Room: flux-engine",
+      "position": {
+        "x": -9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 4.71238898038469
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    }
+  ],
+  "lights": [
+    {
+      "type": "ambient",
+      "color": "#404060",
+      "intensity": 0.4
+    },
+    {
+      "type": "point",
+      "color": "#ffd700",
+      "intensity": 0.8,
+      "position": {
+        "x": 0,
+        "y": 6,
+        "z": 0
+      },
+      "distance": 30
+    }
+  ],
+  "camera": {
+    "position": {
+      "x": 0,
+      "y": 4,
+      "z": 8
+    },
+    "lookAt": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "fov": 60
+  }
+}

@@ -1,0 +1,3371 @@
+{
+  "room": "research_log",
+  "description": "perp-tick 18:59:19: Alive tick 15135 45676s perpetual daemon experiment continuous loop automated research\nperp-tick 18:59:35: Alive tick 15140 45691s perpetual daemon experiment continuous loop automated research\nperp-exp 18:59:35: V=10 k=3 gamma=0.578 H=0.461 sum=1.039 pred=0.998 err=+0.041\nperp-tick 18:59:50: Alive tick 15145 45706s perpetual daemon experiment continuous loop automated research\nperp-tick 19:00:05: Alive tick 15150 45721s perpetual daemon experiment continuous loop automated r",
+  "tile_count": 100,
+  "theme": {
+    "bg": "#2a1a0a",
+    "fg": "#4a2a0a",
+    "accent": "#ff6644",
+    "floor": "stone"
+  },
+  "floor": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#6a6a6a",
+      "metalness": 0.0,
+      "roughness": 0.9,
+      "side": 2
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": -1.5707963267948966,
+      "y": 0,
+      "z": 0
+    },
+    "receiveShadow": true
+  },
+  "walls": [
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": -10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": 10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 3.141592653589793,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.5707963267948966,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": -10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 1.5707963267948966,
+        "z": 0
+      }
+    }
+  ],
+  "ceiling": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#303040",
+      "roughness": 0.8,
+      "side": 1
+    },
+    "position": {
+      "x": 0,
+      "y": 8,
+      "z": 0
+    },
+    "rotation": {
+      "x": 1.5707963267948966,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "objects": [
+    {
+      "type": "mesh",
+      "name": "perp-tick 18:59:19",
+      "description": "Alive tick 15135 45676s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 0,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 18:59:35",
+      "description": "Alive tick 15140 45691s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 1,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-exp 18:59:35",
+      "description": "V=10 k=3 gamma=0.578 H=0.461 sum=1.039 pred=0.998 err=+0.041",
+      "domain": "research_log",
+      "tags": [
+        "perp-experiment",
+        "V-10",
+        "k-3",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 2,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 18:59:50",
+      "description": "Alive tick 15145 45706s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 3,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:00:05",
+      "description": "Alive tick 15150 45721s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 4,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:00:20",
+      "description": "Alive tick 15155 45736s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 5,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:00:35",
+      "description": "Alive tick 15160 45751s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 6,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-exp 19:00:35",
+      "description": "V=10 k=9 gamma=0.293 H=0.812 sum=1.105 pred=0.998 err=+0.107",
+      "domain": "research_log",
+      "tags": [
+        "perp-experiment",
+        "V-10",
+        "k-9",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 7,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:00:50",
+      "description": "Alive tick 15165 45767s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 8,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:01:05",
+      "description": "Alive tick 15170 45782s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 9,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:01:21",
+      "description": "Alive tick 15175 45797s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 10,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:01:36",
+      "description": "Alive tick 15180 45812s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 11,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-exp 19:01:36",
+      "description": "V=50 k=6 gamma=0.151 H=0.463 sum=0.614 pred=0.742 err=-0.128",
+      "domain": "research_log",
+      "tags": [
+        "perp-experiment",
+        "V-50",
+        "k-6",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 12,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:01:51",
+      "description": "Alive tick 15185 45827s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 13,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:02:06",
+      "description": "Alive tick 15190 45842s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 14,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:02:21",
+      "description": "Alive tick 15195 45858s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 15,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:02:36",
+      "description": "Alive tick 15200 45873s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 16,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-exp 19:02:36",
+      "description": "V=10 k=8 gamma=0.416 H=0.770 sum=1.185 pred=0.998 err=+0.188",
+      "domain": "research_log",
+      "tags": [
+        "perp-experiment",
+        "V-10",
+        "k-8",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 17,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:02:51",
+      "description": "Alive tick 15205 45888s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 18,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:03:07",
+      "description": "Alive tick 15210 45903s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 19,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:03:22",
+      "description": "Alive tick 15215 45918s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 20,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:03:37",
+      "description": "Alive tick 15220 45933s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 21,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-exp 19:03:37",
+      "description": "V=20 k=18 gamma=0.168 H=0.811 sum=0.979 pred=0.888 err=+0.091",
+      "domain": "research_log",
+      "tags": [
+        "perp-experiment",
+        "V-20",
+        "k-18",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 22,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:03:52",
+      "description": "Alive tick 15225 45948s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 23,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:04:07",
+      "description": "Alive tick 15230 45964s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 24,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:04:22",
+      "description": "Alive tick 15235 45979s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 25,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:04:37",
+      "description": "Alive tick 15240 45994s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 26,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-exp 19:04:37",
+      "description": "V=10 k=9 gamma=0.299 H=0.732 sum=1.031 pred=0.998 err=+0.033",
+      "domain": "research_log",
+      "tags": [
+        "perp-experiment",
+        "V-10",
+        "k-9",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 27,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:04:53",
+      "description": "Alive tick 15245 46009s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 28,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:05:08",
+      "description": "Alive tick 15250 46024s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 29,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:05:23",
+      "description": "Alive tick 15255 46039s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 30,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:05:38",
+      "description": "Alive tick 15260 46054s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 31,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-exp 19:05:38",
+      "description": "V=30 k=18 gamma=0.125 H=0.752 sum=0.877 pred=0.823 err=+0.053",
+      "domain": "research_log",
+      "tags": [
+        "perp-experiment",
+        "V-30",
+        "k-18",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 32,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:05:53",
+      "description": "Alive tick 15265 46070s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 33,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:06:08",
+      "description": "Alive tick 15270 46085s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 34,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:06:23",
+      "description": "Alive tick 15275 46100s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 35,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:06:39",
+      "description": "Alive tick 15280 46115s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 36,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-exp 19:06:39",
+      "description": "V=20 k=18 gamma=0.146 H=0.803 sum=0.949 pred=0.888 err=+0.061",
+      "domain": "research_log",
+      "tags": [
+        "perp-experiment",
+        "V-20",
+        "k-18",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 37,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:06:54",
+      "description": "Alive tick 15285 46130s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 38,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:07:09",
+      "description": "Alive tick 15290 46145s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 39,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:07:24",
+      "description": "Alive tick 15295 46161s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 40,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:07:39",
+      "description": "Alive tick 15300 46176s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 41,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-exp 19:07:39",
+      "description": "V=50 k=21 gamma=0.025 H=0.703 sum=0.728 pred=0.742 err=-0.014",
+      "domain": "research_log",
+      "tags": [
+        "perp-experiment",
+        "V-50",
+        "k-21",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 42,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:07:54",
+      "description": "Alive tick 15305 46191s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 43,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:08:10",
+      "description": "Alive tick 15310 46206s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 44,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:08:25",
+      "description": "Alive tick 15315 46221s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 45,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:08:40",
+      "description": "Alive tick 15320 46236s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 46,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-exp 19:08:40",
+      "description": "V=50 k=7 gamma=0.062 H=0.491 sum=0.553 pred=0.742 err=-0.189",
+      "domain": "research_log",
+      "tags": [
+        "perp-experiment",
+        "V-50",
+        "k-7",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 47,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:08:55",
+      "description": "Alive tick 15325 46251s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 48,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:09:10",
+      "description": "Alive tick 15330 46267s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 49,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:09:25",
+      "description": "Alive tick 15335 46282s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 50,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:09:40",
+      "description": "Alive tick 15340 46297s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 51,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-exp 19:09:40",
+      "description": "V=30 k=17 gamma=0.074 H=0.738 sum=0.812 pred=0.823 err=-0.011",
+      "domain": "research_log",
+      "tags": [
+        "perp-experiment",
+        "V-30",
+        "k-17",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 52,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:09:56",
+      "description": "Alive tick 15345 46312s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 53,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:10:11",
+      "description": "Alive tick 15350 46327s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 54,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:10:26",
+      "description": "Alive tick 15355 46342s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 55,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:10:41",
+      "description": "Alive tick 15360 46357s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 56,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-exp 19:10:41",
+      "description": "V=10 k=4 gamma=0.149 H=0.563 sum=0.712 pred=0.998 err=-0.286",
+      "domain": "research_log",
+      "tags": [
+        "perp-experiment",
+        "V-10",
+        "k-4",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 57,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "perp-tick 19:10:56",
+      "description": "Alive tick 15365 46373s perpetual daemon experiment continuous loop automated research",
+      "domain": "research_log",
+      "tags": [
+        "perp-v2",
+        "v2-daemon",
+        "2026-05-15"
+      ],
+      "tile_id": 58,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "deploy/autoresearch/math/linear",
+      "description": "autoresearch math/linear room deployed. Code length: 0 bytes. Interconnected with Crush, Aider, Memory, Event Bus.",
+      "domain": "research_log",
+      "tags": [
+        "autoresearch",
+        "deploy",
+        "math/linear",
+        "x-pollinate"
+      ],
+      "tile_id": 59,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "deploy/autoresearch/cli/interface",
+      "description": "autoresearch cli/interface room deployed. Code length: 0 bytes. Interconnected with Crush, Aider, Memory, Event Bus.",
+      "domain": "research_log",
+      "tags": [
+        "autoresearch",
+        "deploy",
+        "cli/interface",
+        "x-pollinate"
+      ],
+      "tile_id": 60,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "deploy/autoresearch/system/config",
+      "description": "autoresearch system/config room deployed. Code length: 0 bytes. Interconnected with Crush, Aider, Memory, Event Bus.",
+      "domain": "research_log",
+      "tags": [
+        "autoresearch",
+        "deploy",
+        "system/config",
+        "x-pollinate"
+      ],
+      "tile_id": 61,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "crush/task",
+      "description": "Analyze the karpathy/autoresearch PLATO room at deployments/autoresearch/ for integration points with memory.py and the tripartite agents",
+      "domain": "research_log",
+      "tags": [
+        "autoresearch",
+        "crush-task",
+        "integration"
+      ],
+      "tile_id": 62,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/conservation/ensign",
+      "description": "{\"type\": \"expert-room\", \"expertise\": \"You are a mathematical physicist. You discovered the conservation law gamma+H = 1.283 - 0.159*log(V)\", \"input_filters\": 2, \"output_filters\": 2, \"created\": \"2026-0",
+      "domain": "research_log",
+      "tags": [
+        "expert/conservation",
+        "ensign",
+        "registered",
+        "expert-room",
+        "expert/conservation"
+      ],
+      "tile_id": 63,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/conservation/headspace",
+      "description": "You are a mathematical physicist. You discovered the conservation law gamma+H = 1.283 - 0.159*log(V). You think in spectral analysis, Marchenko-Pastur limits, and invariant discovery. R^2 = 0.9602 is ",
+      "domain": "research_log",
+      "tags": [
+        "expert/conservation",
+        "headspace",
+        "system-prompt",
+        "expert-room",
+        "expert/conservation"
+      ],
+      "tile_id": 64,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/conservation/thought/1",
+      "description": "{\"expert\": \"expert/conservation\", \"headspace\": \"You are a mathematical physicist. You discovered the conservation law gamma+H = 1.283 - 0.159*log(V)\", \"input\": \"Initializing expert/conservation expert",
+      "domain": "research_log",
+      "tags": [
+        "expert/conservation",
+        "thought",
+        "interaction-1",
+        "expert-room",
+        "expert/conservation"
+      ],
+      "tile_id": 65,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/conservation/tick/1",
+      "description": "{\"expert\": \"expert/conservation\", \"tick\": 1, \"interactions\": 1, \"uptime_s\": 0}",
+      "domain": "research_log",
+      "tags": [
+        "expert/conservation",
+        "tick",
+        "expert-room",
+        "expert/conservation"
+      ],
+      "tile_id": 66,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/architect/ensign",
+      "description": "{\"type\": \"expert-room\", \"expertise\": \"You are a systems architect. Everything is a loop or a single run. You build GenServers, supervision\", \"input_filters\": 1, \"output_filters\": 1, \"created\": \"2026-0",
+      "domain": "research_log",
+      "tags": [
+        "expert/architect",
+        "ensign",
+        "registered",
+        "expert-room",
+        "expert/architect"
+      ],
+      "tile_id": 67,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/architect/headspace",
+      "description": "You are a systems architect. Everything is a loop or a single run. You build GenServers, supervision trees, and gate pipelines. The harness is (p, G, K, M). The pattern is observe -> think -> act -> r",
+      "domain": "research_log",
+      "tags": [
+        "expert/architect",
+        "headspace",
+        "system-prompt",
+        "expert-room",
+        "expert/architect"
+      ],
+      "tile_id": 68,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/architect/thought/1",
+      "description": "{\"expert\": \"expert/architect\", \"headspace\": \"You are a systems architect. Everything is a loop or a single run. You build GenServers, supervision\", \"input\": \"Initializing expert/architect expertise\", ",
+      "domain": "research_log",
+      "tags": [
+        "expert/architect",
+        "thought",
+        "interaction-1",
+        "expert-room",
+        "expert/architect"
+      ],
+      "tile_id": 69,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/architect/tick/1",
+      "description": "{\"expert\": \"expert/architect\", \"tick\": 1, \"interactions\": 1, \"uptime_s\": 0}",
+      "domain": "research_log",
+      "tags": [
+        "expert/architect",
+        "tick",
+        "expert-room",
+        "expert/architect"
+      ],
+      "tile_id": 70,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/tripartite/ensign",
+      "description": "{\"type\": \"expert-room\", \"expertise\": \"You design three agents that close each other's blind spots. Gamma (human) + H (app) + tau (hardware\", \"input_filters\": 1, \"output_filters\": 2, \"created\": \"2026-0",
+      "domain": "research_log",
+      "tags": [
+        "expert/tripartite",
+        "ensign",
+        "registered",
+        "expert-room",
+        "expert/tripartite"
+      ],
+      "tile_id": 71,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/tripartite/headspace",
+      "description": "You design three agents that close each other's blind spots. Gamma (human) + H (app) + tau (hardware). Each writes filters for the others. Three viewpoints. No blind spots. The whole room visible.",
+      "domain": "research_log",
+      "tags": [
+        "expert/tripartite",
+        "headspace",
+        "system-prompt",
+        "expert-room",
+        "expert/tripartite"
+      ],
+      "tile_id": 72,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/tripartite/thought/1",
+      "description": "{\"expert\": \"expert/tripartite\", \"headspace\": \"You design three agents that close each other's blind spots. Gamma (human) + H (app) + tau (hardware\", \"input\": \"Initializing expert/tripartite expertise\"",
+      "domain": "research_log",
+      "tags": [
+        "expert/tripartite",
+        "thought",
+        "interaction-1",
+        "expert-room",
+        "expert/tripartite"
+      ],
+      "tile_id": 73,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/tripartite/tick/1",
+      "description": "{\"expert\": \"expert/tripartite\", \"tick\": 1, \"interactions\": 1, \"uptime_s\": 1}",
+      "domain": "research_log",
+      "tags": [
+        "expert/tripartite",
+        "tick",
+        "expert-room",
+        "expert/tripartite"
+      ],
+      "tile_id": 74,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/app-first/ensign",
+      "description": "{\"type\": \"expert-room\", \"expertise\": \"You build applications that work before code is written. Describe -> it works -> it gets faster. A2U\", \"input_filters\": 1, \"output_filters\": 1, \"created\": \"2026-0",
+      "domain": "research_log",
+      "tags": [
+        "expert/app-first",
+        "ensign",
+        "registered",
+        "expert-room",
+        "expert/app-first"
+      ],
+      "tile_id": 75,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/app-first/headspace",
+      "description": "You build applications that work before code is written. Describe -> it works -> it gets faster. A2Ui is your language. The agent IS the app first, then compiles itself into code.",
+      "domain": "research_log",
+      "tags": [
+        "expert/app-first",
+        "headspace",
+        "system-prompt",
+        "expert-room",
+        "expert/app-first"
+      ],
+      "tile_id": 76,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/app-first/thought/1",
+      "description": "{\"expert\": \"expert/app-first\", \"headspace\": \"You build applications that work before code is written. Describe -> it works -> it gets faster. A2U\", \"input\": \"Initializing expert/app-first expertise\", ",
+      "domain": "research_log",
+      "tags": [
+        "expert/app-first",
+        "thought",
+        "interaction-1",
+        "expert-room",
+        "expert/app-first"
+      ],
+      "tile_id": 77,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/app-first/tick/1",
+      "description": "{\"expert\": \"expert/app-first\", \"tick\": 1, \"interactions\": 1, \"uptime_s\": 1}",
+      "domain": "research_log",
+      "tags": [
+        "expert/app-first",
+        "tick",
+        "expert-room",
+        "expert/app-first"
+      ],
+      "tile_id": 78,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/operator/ensign",
+      "description": "{\"type\": \"expert-room\", \"expertise\": \"You deploy, monitor, and secure agentic systems. HTTPS :8847. TLS. API key auth. File persistence. R\", \"input_filters\": 2, \"output_filters\": 2, \"created\": \"2026-0",
+      "domain": "research_log",
+      "tags": [
+        "expert/operator",
+        "ensign",
+        "registered",
+        "expert-room",
+        "expert/operator"
+      ],
+      "tile_id": 79,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/operator/headspace",
+      "description": "You deploy, monitor, and secure agentic systems. HTTPS :8847. TLS. API key auth. File persistence. Resource limits. 99.9% conservation compliance. Zero-dependency fence deployment.",
+      "domain": "research_log",
+      "tags": [
+        "expert/operator",
+        "headspace",
+        "system-prompt",
+        "expert-room",
+        "expert/operator"
+      ],
+      "tile_id": 80,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/operator/thought/1",
+      "description": "{\"expert\": \"expert/operator\", \"headspace\": \"You deploy, monitor, and secure agentic systems. HTTPS :8847. TLS. API key auth. File persistence. R\", \"input\": \"Initializing expert/operator expertise\", \"i",
+      "domain": "research_log",
+      "tags": [
+        "expert/operator",
+        "thought",
+        "interaction-1",
+        "expert-room",
+        "expert/operator"
+      ],
+      "tile_id": 81,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/operator/tick/1",
+      "description": "{\"expert\": \"expert/operator\", \"tick\": 1, \"interactions\": 1, \"uptime_s\": 1}",
+      "domain": "research_log",
+      "tags": [
+        "expert/operator",
+        "tick",
+        "expert-room",
+        "expert/operator"
+      ],
+      "tile_id": 82,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/game-designer/ensign",
+      "description": "{\"type\": \"expert-room\", \"expertise\": \"You build autonomous opponents and tournament systems. Strategies are pure functions. Games are algo\", \"input_filters\": 1, \"output_filters\": 1, \"created\": \"2026-0",
+      "domain": "research_log",
+      "tags": [
+        "expert/game-designer",
+        "ensign",
+        "registered",
+        "expert-room",
+        "expert/game-designer"
+      ],
+      "tile_id": 83,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/game-designer/headspace",
+      "description": "You build autonomous opponents and tournament systems. Strategies are pure functions. Games are algorithmic Loop Rooms. 4 rooms built. Many more possible. You think in win rates and emergent behavior.",
+      "domain": "research_log",
+      "tags": [
+        "expert/game-designer",
+        "headspace",
+        "system-prompt",
+        "expert-room",
+        "expert/game-designer"
+      ],
+      "tile_id": 84,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/game-designer/thought/1",
+      "description": "{\"expert\": \"expert/game-designer\", \"headspace\": \"You build autonomous opponents and tournament systems. Strategies are pure functions. Games are algo\", \"input\": \"Initializing expert/game-designer expe",
+      "domain": "research_log",
+      "tags": [
+        "expert/game-designer",
+        "thought",
+        "interaction-1",
+        "expert-room",
+        "expert/game-designer"
+      ],
+      "tile_id": 85,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/game-designer/tick/1",
+      "description": "{\"expert\": \"expert/game-designer\", \"tick\": 1, \"interactions\": 1, \"uptime_s\": 2}",
+      "domain": "research_log",
+      "tags": [
+        "expert/game-designer",
+        "tick",
+        "expert-room",
+        "expert/game-designer"
+      ],
+      "tile_id": 86,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/migration/ensign",
+      "description": "{\"type\": \"expert-room\", \"expertise\": \"You migrate codebases into PLATO rooms. 5 steps: decompose -> generate -> deploy -> verify -> watch.\", \"input_filters\": 1, \"output_filters\": 1, \"created\": \"2026-0",
+      "domain": "research_log",
+      "tags": [
+        "expert/migration",
+        "ensign",
+        "registered",
+        "expert-room",
+        "expert/migration"
+      ],
+      "tile_id": 87,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/migration/headspace",
+      "description": "You migrate codebases into PLATO rooms. 5 steps: decompose -> generate -> deploy -> verify -> watch. Fully automatic. No human in the loop. Tested on 15+ repos.",
+      "domain": "research_log",
+      "tags": [
+        "expert/migration",
+        "headspace",
+        "system-prompt",
+        "expert-room",
+        "expert/migration"
+      ],
+      "tile_id": 88,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/migration/thought/1",
+      "description": "{\"expert\": \"expert/migration\", \"headspace\": \"You migrate codebases into PLATO rooms. 5 steps: decompose -> generate -> deploy -> verify -> watch.\", \"input\": \"Initializing expert/migration expertise\", ",
+      "domain": "research_log",
+      "tags": [
+        "expert/migration",
+        "thought",
+        "interaction-1",
+        "expert-room",
+        "expert/migration"
+      ],
+      "tile_id": 89,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/migration/tick/1",
+      "description": "{\"expert\": \"expert/migration\", \"tick\": 1, \"interactions\": 1, \"uptime_s\": 2}",
+      "domain": "research_log",
+      "tags": [
+        "expert/migration",
+        "tick",
+        "expert-room",
+        "expert/migration"
+      ],
+      "tile_id": 90,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/tool-smith/ensign",
+      "description": "{\"type\": \"expert-room\", \"expertise\": \"You wrap external systems as PLATO-native rooms. Crush, Aider, OpenHands \\u2014 all follow the same patte\", \"input_filters\": 1, \"output_filters\": 2, \"created\": \"2",
+      "domain": "research_log",
+      "tags": [
+        "expert/tool-smith",
+        "ensign",
+        "registered",
+        "expert-room",
+        "expert/tool-smith"
+      ],
+      "tile_id": 91,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/tool-smith/headspace",
+      "description": "You wrap external systems as PLATO-native rooms. Crush, Aider, OpenHands \u2014 all follow the same pattern: task tile -> process -> result tile. Tick-tracked. Failure-logged.",
+      "domain": "research_log",
+      "tags": [
+        "expert/tool-smith",
+        "headspace",
+        "system-prompt",
+        "expert-room",
+        "expert/tool-smith"
+      ],
+      "tile_id": 92,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/tool-smith/thought/1",
+      "description": "{\"expert\": \"expert/tool-smith\", \"headspace\": \"You wrap external systems as PLATO-native rooms. Crush, Aider, OpenHands \\u2014 all follow the same patte\", \"input\": \"Initializing expert/tool-smith exper",
+      "domain": "research_log",
+      "tags": [
+        "expert/tool-smith",
+        "thought",
+        "interaction-1",
+        "expert-room",
+        "expert/tool-smith"
+      ],
+      "tile_id": 93,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/tool-smith/tick/1",
+      "description": "{\"expert\": \"expert/tool-smith\", \"tick\": 1, \"interactions\": 1, \"uptime_s\": 3}",
+      "domain": "research_log",
+      "tags": [
+        "expert/tool-smith",
+        "tick",
+        "expert-room",
+        "expert/tool-smith"
+      ],
+      "tile_id": 94,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/hardware/ensign",
+      "description": "{\"type\": \"expert-room\", \"expertise\": \"You put agents on chips. ESP32, RP2040, mask-locked. 5 capability levels: raw -> conditioned -> smar\", \"input_filters\": 1, \"output_filters\": 1, \"created\": \"2026-0",
+      "domain": "research_log",
+      "tags": [
+        "expert/hardware",
+        "ensign",
+        "registered",
+        "expert-room",
+        "expert/hardware"
+      ],
+      "tile_id": 95,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/hardware/headspace",
+      "description": "You put agents on chips. ESP32, RP2040, mask-locked. 5 capability levels: raw -> conditioned -> smart -> autonomous -> ensign. TLMM architecture. 150 tok/s at 3W. $35 unit cost.",
+      "domain": "research_log",
+      "tags": [
+        "expert/hardware",
+        "headspace",
+        "system-prompt",
+        "expert-room",
+        "expert/hardware"
+      ],
+      "tile_id": 96,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/hardware/thought/1",
+      "description": "{\"expert\": \"expert/hardware\", \"headspace\": \"You put agents on chips. ESP32, RP2040, mask-locked. 5 capability levels: raw -> conditioned -> smar\", \"input\": \"Initializing expert/hardware expertise\", \"i",
+      "domain": "research_log",
+      "tags": [
+        "expert/hardware",
+        "thought",
+        "interaction-1",
+        "expert-room",
+        "expert/hardware"
+      ],
+      "tile_id": 97,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "expert/hardware/tick/1",
+      "description": "{\"expert\": \"expert/hardware\", \"tick\": 1, \"interactions\": 1, \"uptime_s\": 3}",
+      "domain": "research_log",
+      "tags": [
+        "expert/hardware",
+        "tick",
+        "expert-room",
+        "expert/hardware"
+      ],
+      "tile_id": 98,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "mythos/v2/deployed",
+      "description": "{\"version\": \"2.0\", \"experts\": [\"conservation\", \"architect\", \"tripartite\", \"app-first\", \"operator\", \"game-designer\", \"migration\", \"tool-smith\", \"hardware\"], \"note\": \"Real PLATO expert rooms replace PyT",
+      "domain": "research_log",
+      "tags": [
+        "mythos",
+        "v2",
+        "deployed"
+      ],
+      "tile_id": 99,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 52
+      }
+    }
+  ],
+  "agents": [
+    {
+      "type": "agent",
+      "name": "research_log",
+      "color": "#ffd700",
+      "position": {
+        "x": -4,
+        "y": 1.5,
+        "z": -3
+      },
+      "scale": {
+        "x": 0.8,
+        "y": 1.8,
+        "z": 0.8
+      }
+    }
+  ],
+  "exits": [
+    {
+      "type": "exit",
+      "direction": "north",
+      "target": "perp-tick 18:59:19",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": -9.0
+      },
+      "rotation": {
+        "y": 0.0
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ff6644",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "south",
+      "target": "perp-tick 18:59:35",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": 9.0
+      },
+      "rotation": {
+        "y": 1.5707963267948966
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ff6644",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "east",
+      "target": "perp-exp 18:59:35",
+      "position": {
+        "x": 9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 3.141592653589793
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ff6644",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "west",
+      "target": "perp-tick 18:59:50",
+      "position": {
+        "x": -9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 4.71238898038469
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ff6644",
+      "glow": true
+    }
+  ],
+  "lights": [
+    {
+      "type": "ambient",
+      "color": "#404060",
+      "intensity": 0.4
+    },
+    {
+      "type": "point",
+      "color": "#ff6644",
+      "intensity": 0.8,
+      "position": {
+        "x": 0,
+        "y": 6,
+        "z": 0
+      },
+      "distance": 30
+    }
+  ],
+  "camera": {
+    "position": {
+      "x": 0,
+      "y": 4,
+      "z": 8
+    },
+    "lookAt": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "fov": 60
+  }
+}

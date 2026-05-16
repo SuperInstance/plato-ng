@@ -1,0 +1,566 @@
+{
+  "room": "fleet_math",
+  "description": "Fleet index: math domain (64 repos): Domain: math\nRepo count: 64\n\nTop repos:\n- arm-neon-eisenstein-bench\n- avx512-constraint-checker\n- constraint-bench-suite\nFleet domain index: math \u2014 64 repos: Domain: math\nTotal repos: 64\nLanguages: C, C++, Cuda, HTML, Makefile, Mojo, PHP, Python, Rocq Prover, Ruby, Rust, TypeSc\nTheorems of Fleet State Space (Turns 36-45, 2026-05-15): {\"Theorem 1\": \"H and gamma are asymptotically independent\", \"Theorem 2\": \"H(C) ~ log(eff_rank(X)) / log(n)\", \"Theorem 3\"\nCorrec",
+  "tile_count": 9,
+  "theme": {
+    "bg": "#2a1a0a",
+    "fg": "#4a2a0a",
+    "accent": "#ff6644",
+    "floor": "stone"
+  },
+  "floor": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#6a6a6a",
+      "metalness": 0.0,
+      "roughness": 0.9,
+      "side": 2
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": -1.5707963267948966,
+      "y": 0,
+      "z": 0
+    },
+    "receiveShadow": true
+  },
+  "walls": [
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": -10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": 10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 3.141592653589793,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.5707963267948966,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": -10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 1.5707963267948966,
+        "z": 0
+      }
+    }
+  ],
+  "ceiling": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#303040",
+      "roughness": 0.8,
+      "side": 1
+    },
+    "position": {
+      "x": 0,
+      "y": 8,
+      "z": 0
+    },
+    "rotation": {
+      "x": 1.5707963267948966,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "objects": [
+    {
+      "type": "mesh",
+      "name": "Fleet index: math domain (64 repos)",
+      "description": "Domain: math\nRepo count: 64\n\nTop repos:\n- arm-neon-eisenstein-bench\n- avx512-constraint-checker\n- constraint-bench-suite\n- constraint-crdt\n- constraint-demo\n- constraint-flow-protocol\n- constraint-gpu",
+      "domain": "fleet_math",
+      "tags": [
+        "index",
+        "fleet",
+        "catalog",
+        "math"
+      ],
+      "tile_id": 0,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#ff44ff",
+        "emissive": "#ff00ff",
+        "emissiveIntensity": 1.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Fleet domain index: math \u2014 64 repos",
+      "description": "Domain: math\nTotal repos: 64\nLanguages: C, C++, Cuda, HTML, Makefile, Mojo, PHP, Python, Rocq Prover, Ruby, Rust, TypeScript, Verilog\n\nConstraint theory, Eisenstein integers, FLUX bytecode, holonomy, ",
+      "domain": "fleet_math",
+      "tags": [
+        "index",
+        "fleet",
+        "catalog",
+        "math"
+      ],
+      "tile_id": 1,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#8899aa",
+        "metalness": 0.9,
+        "roughness": 0.2
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Theorems of Fleet State Space (Turns 36-",
+      "description": "{\"Theorem 1\": \"H and gamma are asymptotically independent\", \"Theorem 2\": \"H(C) ~ log(eff_rank(X)) / log(n)\", \"Theorem 3\": \"P48 preserves H with epsilon tolerance\", \"Conjecture 4\": \"Phase transition at",
+      "domain": "fleet_math",
+      "tags": [
+        "fleet-math",
+        "theorems",
+        "formal-proof",
+        "phase-transition",
+        "2026-05-15"
+      ],
+      "tile_id": 2,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Corrected Theorem 1: H-gamma tradeoff (2",
+      "description": "{\"Theorem1_Corrected\": \"For fixed V, rho(gamma, H) \\u2248 -0.5 (NEGATIVE). Connectivity and diversity TRADE OFF against each other in coupling matrices. This is a fundamental resource constraint: more",
+      "domain": "fleet_math",
+      "tags": [
+        "fleet-math",
+        "theorem-1-corrected",
+        "gamma-H-tradeoff",
+        "pareto-frontier",
+        "2026-05-15"
+      ],
+      "tile_id": 3,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "theorem/conservation-law",
+      "description": "{\"theorem\": \"Conservation Law\", \"formula\": \"gamma + H = 1.364 - 0.159*log(V)\", \"r_squared\": 0.9956, \"valid_range\": {\"V_min\": 3, \"V_max\": 100}, \"evidence\": \"Empirically verified across V=3..100 with 10",
+      "domain": "fleet_math",
+      "tags": [
+        "fleet-math",
+        "theorem",
+        "conservation-law",
+        "ground-truth",
+        "2026-05-15"
+      ],
+      "tile_id": 4,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "theorem/canonical-decomposition",
+      "description": "{\"theorem\": \"Canonical Decomposition\", \"statement\": \"Fleet state = Topology \\u00d7 Style \\u00d7 Timing. Three independent manifolds.\", \"evidence\": \"r(gamma_topo, H_style) = 0.013 (p=0.818)\", \"sub_theo",
+      "domain": "fleet_math",
+      "tags": [
+        "fleet-math",
+        "theorem",
+        "canonical-decomposition",
+        "ground-truth",
+        "2026-05-15"
+      ],
+      "tile_id": 5,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "theorem/h-gamma-tradeoff",
+      "description": "{\"theorem\": \"H-gamma Pareto Tradeoff\", \"statement\": \"When computed from the SAME coupling matrix, gamma and H negatively correlate at rho \\u2248 -0.5 for fixed V.\", \"mechanism\": \"Resource constraint i",
+      "domain": "fleet_math",
+      "tags": [
+        "fleet-math",
+        "theorem",
+        "pareto-tradeoff",
+        "2026-05-15"
+      ],
+      "tile_id": 6,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "theorem/p48-invariance",
+      "description": "{\"theorem\": \"P48 (Pythagorean48) is lossless for spectral monitoring\", \"delta\": \"< 0.01% change in H-gamma after P48 quantization\", \"validated_across\": \"V=3 through V=100\", \"practical\": \"P48 encoding ",
+      "domain": "fleet_math",
+      "tags": [
+        "fleet-math",
+        "theorem",
+        "p48-lossless",
+        "ground-truth",
+        "2026-05-15"
+      ],
+      "tile_id": 7,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "theorem/h-equals-1-over-phi",
+      "description": "{\"theorem\": \"H = 1/phi separates low-rank from high-rank regimes\", \"phi\": \"0.6180339887...\", \"crossover_k\": \"k = 10 gives H \\u2248 0.623 at V=30 (within 1.1% of 1/phi)\", \"v_dependence\": \"The crossover",
+      "domain": "fleet_math",
+      "tags": [
+        "fleet-math",
+        "theorem",
+        "1-over-phi",
+        "separatrix",
+        "2026-05-15"
+      ],
+      "tile_id": 8,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -2
+      }
+    }
+  ],
+  "agents": [
+    {
+      "type": "agent",
+      "name": "fleet_math",
+      "color": "#ffd700",
+      "position": {
+        "x": -4,
+        "y": 1.5,
+        "z": -3
+      },
+      "scale": {
+        "x": 0.8,
+        "y": 1.8,
+        "z": 0.8
+      }
+    }
+  ],
+  "exits": [
+    {
+      "type": "exit",
+      "direction": "north",
+      "target": "Fleet index: math domain (64 repos)",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": -9.0
+      },
+      "rotation": {
+        "y": 0.0
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ff6644",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "south",
+      "target": "Fleet domain index: math \u2014 64 repos",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": 9.0
+      },
+      "rotation": {
+        "y": 1.5707963267948966
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ff6644",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "east",
+      "target": "Theorems of Fleet State Space (Turns 36-",
+      "position": {
+        "x": 9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 3.141592653589793
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ff6644",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "west",
+      "target": "Corrected Theorem 1: H-gamma tradeoff (2",
+      "position": {
+        "x": -9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 4.71238898038469
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ff6644",
+      "glow": true
+    }
+  ],
+  "lights": [
+    {
+      "type": "ambient",
+      "color": "#404060",
+      "intensity": 0.4
+    },
+    {
+      "type": "point",
+      "color": "#ff6644",
+      "intensity": 0.8,
+      "position": {
+        "x": 0,
+        "y": 6,
+        "z": 0
+      },
+      "distance": 30
+    }
+  ],
+  "camera": {
+    "position": {
+      "x": 0,
+      "y": 4,
+      "z": 8
+    },
+    "lookAt": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "fov": 60
+  }
+}

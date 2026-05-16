@@ -1,0 +1,2380 @@
+{
+  "room": "edge",
+  "description": "Edge Room activated: Unresolved tensions and novel ideas that neither voice can fully resolve. Research candidates.\nEdge 7: unresolved tension: Both perspectives align on the critical flaw of today\u2019s static agent repositories\u2014fixed, passive hosts that produce brit\nEdge 29: unresolved tension: Both perspectives align in critiquing today\u2019s standard agent-repo architectures, which treat repositories as static, one\nEdge 51: unresolved tension: Both perspectives align that the tightly coupled trio of",
+  "tile_count": 71,
+  "theme": {
+    "bg": "#0a1a2a",
+    "fg": "#1a3a4a",
+    "accent": "#44ffff",
+    "floor": "wood"
+  },
+  "floor": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#8b6914",
+      "metalness": 0.0,
+      "roughness": 0.8,
+      "side": 2
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": -1.5707963267948966,
+      "y": 0,
+      "z": 0
+    },
+    "receiveShadow": true
+  },
+  "walls": [
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": -10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": 10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 3.141592653589793,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.5707963267948966,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": -10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 1.5707963267948966,
+        "z": 0
+      }
+    }
+  ],
+  "ceiling": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#303040",
+      "roughness": 0.8,
+      "side": 1
+    },
+    "position": {
+      "x": 0,
+      "y": 8,
+      "z": 0
+    },
+    "rotation": {
+      "x": 1.5707963267948966,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "objects": [
+    {
+      "type": "mesh",
+      "name": "Edge Room activated",
+      "description": "Unresolved tensions and novel ideas that neither voice can fully resolve. Research candidates.",
+      "domain": "edge",
+      "tags": [
+        "meta",
+        "edge"
+      ],
+      "tile_id": 0,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 7: unresolved tension",
+      "description": "Both perspectives align on the critical flaw of today\u2019s static agent repositories\u2014fixed, passive hosts that produce brittle, inefficient fleets unable to adapt quickly to niche tasks\u2014and the need for ",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 1,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 29: unresolved tension",
+      "description": "Both perspectives align in critiquing today\u2019s standard agent-repo architectures, which treat repositories as static, one-way asset lockers rather than a dynamic, mutualistic ecosystem where agents and",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 2,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 51: unresolved tension",
+      "description": "Both perspectives align that the tightly coupled trio of Laman planar minimally rigid graphs, Zero-Hop Coordination, and first \u010cech cohomology does not function strictly within its formal mathematical",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 3,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#556677",
+        "metalness": 0.85,
+        "roughness": 0.3
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 72: unresolved tension",
+      "description": "The Analytic\u2019s submitted input is a garbled, uninterpretable string of repeated binary digits and a single decimal point, so no substantive opposing argument is provided to engage with the Creative\u2019s ",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 4,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 85: unresolved tension",
+      "description": "Both perspectives align in criticizing centralized token-centric multimodal systems that flatten and discard critical modality-specific context, but diverge in their focus: the Creative voice highligh",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 5,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 87: unresolved tension",
+      "description": "The two debates share a core focus on optimizing distributed fleet computational efficiency, but clash sharply over the correct metrics for allocating agent-room resources to versioned code repos. The",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 6,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 92: unresolved tension",
+      "description": "The two perspectives fully align, with the Creative voice laying out a practical vision of mobile autonomous agents selecting, adapting, and sharing modular code and context repositories instead of be",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 7,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 94: unresolved tension",
+      "description": "The two perspectives do not fully align, with the Creative making a positive claim about shell-free agents gaining broader territorial coverage via unrestricted cross-repo access, and the Analytic ide",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 8,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 103: unresolved tension",
+      "description": "Both perspectives align in aiming to improve the robustness of drone swarm fleet formation control to sensor noise and drift, with the Creative side proposing a local positively curved manifold model ",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 9,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 108: unresolved tension",
+      "description": "The two viewpoints align in their focus on optimizing agent fleet knowledge dynamics and compute efficiency, but clash over the scalability and stability of using intentionally modified, unvetted repo",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 10,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#556677",
+        "metalness": 0.85,
+        "roughness": 0.3
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 114: unresolved tension",
+      "description": "The two perspectives fully align on the core inefficiency of modern autonomous agent fleets: carrying full local context and task data on individual agents is a wasteful reversal of the original PLATO",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 11,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 115: unresolved tension",
+      "description": "Both perspectives center on how autonomous agent fleet shell and toolset architecture shapes operational territory, but they diverge sharply in their evaluation of tradeoffs for expanding fleet range.",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 12,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 161: unresolved tension",
+      "description": "Both perspectives reject the dominant autonomous AI fleet paradigm that treats agent drift as a failure to be corrected, instead framing drift as a valuable, necessary signal rather than harmful noise",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 13,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 165: unresolved tension",
+      "description": "The two perspectives do not fully align yet: the Creative voice lays out a vision for hermit crab-style autonomous agent fleets with adaptive, agent-carried knowledge shells but leaves unstated the co",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 14,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#7a7a7a",
+        "metalness": 0.0,
+        "roughness": 0.85
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 170: unresolved tension",
+      "description": "The two perspectives partially align in challenging the standard fleet architecture practice of writing off extra Laman graph edges as avoidable bandwidth overhead. They diverge sharply, however: the ",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 15,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 196: unresolved tension",
+      "description": "The two perspectives clash over whether agent repo drift should be framed as a valuable adaptive signal or a source of systemic instability: the Creative team leans into a crab-and-shell ecological an",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 16,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 245: unresolved tension",
+      "description": "The two viewpoints do not fully align: Creative puts forward a provocative, untested claim that shell-free autonomous agents can expand their territory and fleet coverage by ditching permanent pre-bui",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 17,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 305: unresolved tension",
+      "description": "Both the Creative and Analytic voices align on the core flaw of modern autonomous agent fleets\u2014their dependence on static, version-locked repos assigned exclusively to individual agents\u2014and the transf",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 18,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 308: unresolved tension",
+      "description": "The two viewpoints align in recognizing that modifying standard Laman-graph fleet rigidity setups to include pose-locked anchor agents instead of strict pairwise neighbor distance constraints is a mea",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 19,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "oracle1 acts: What is the nature of cons",
+      "description": "Response from edge/: From edge/: The two perspectives fully align, with the Creative voice laying out a practical vision of mobile au",
+      "domain": "edge",
+      "tags": [],
+      "tile_id": 20,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "oracle1-dancer handoff #4 (random)",
+      "description": "Dancer response from edge/ using random handler: Both perspectives align that the tightly coupled trio of Laman planar minimally ",
+      "domain": "edge",
+      "tags": [],
+      "tile_id": 21,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "oracle1-dancer handoff #7 (random)",
+      "description": "Dancer response from edge/ using random handler: The two perspectives clash over whether agent repo drift should be framed as a v",
+      "domain": "edge",
+      "tags": [],
+      "tile_id": 22,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "oracle1-dancer handoff #13 (random)",
+      "description": "Dancer response from edge/ using random handler: The two perspectives fully align, with the Creative voice laying out a practical",
+      "domain": "edge",
+      "tags": [],
+      "tile_id": 23,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "oracle1-dancer handoff #16 (random)",
+      "description": "Dancer response from edge/ using random handler: The two perspectives do not fully align, with the Creative making a positive cla",
+      "domain": "edge",
+      "tags": [],
+      "tile_id": 24,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "oracle1-dancer handoff #17 (random)",
+      "description": "Dancer response from edge/ using random handler: Dancer response from edge/ using random handler: The two perspectives clash over",
+      "domain": "edge",
+      "tags": [],
+      "tile_id": 25,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "oracle1-dancer handoff #24 (random)",
+      "description": "Dancer response from edge/ using random handler: The Analytic\u2019s submitted input is a garbled, uninterpretable string of repeated ",
+      "domain": "edge",
+      "tags": [],
+      "tile_id": 26,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "oracle1-dancer handoff #26 (random)",
+      "description": "Dancer response from edge/ using random handler: The two viewpoints align in recognizing that modifying standard Laman-graph flee",
+      "domain": "edge",
+      "tags": [],
+      "tile_id": 27,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 331: unresolved tension",
+      "description": "The two viewpoints do not conflict\u2014instead, the Analytic unpacks the untested hidden assumptions in the Creative team\u2019s proposal: that the overhead of discovering, authenticating against, and repurpos",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 28,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 333: unresolved tension",
+      "description": "Both the Creative and Analytic voices align on the critical need to prune excess context to improve autonomous fleet efficiency, but their approaches and priorities diverge sharply: the Creative frame",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 29,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 368: unresolved tension",
+      "description": "Both perspectives reject the dominant framing of drift as a purely critical failure mode, instead recognizing that drift can function as a valuable context-specific adaptive signal that static global ",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 30,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#556677",
+        "metalness": 0.85,
+        "roughness": 0.3
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 429: unresolved tension",
+      "description": "Both perspectives align on the critical flaw of static, single-repo AI agent shells: they restrict cross-domain interoperability and limit task coverage, with the Analytic quantifying these inefficien",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 31,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": -3,
+        "y": 0.25,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 439: unresolved tension",
+      "description": "The two perspectives do not fully align, with a core unresolved tension over whether distributed agent fleets can safely reframe compute nodes and agent repos as active, interdependent participants wi",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 32,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 440: unresolved tension",
+      "description": "Both perspectives critique the inefficiency of traditional centralized repo architectures for distributed agent fleets and advocate for a decentralized room-agent fleet built on a planar communication",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 33,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 449: unresolved tension",
+      "description": "Both the Creative and Analytic perspectives align in criticizing static, monolithic agent repository architectures that force agents to load full, irrelevant context bundles for individual tasks, crea",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 34,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 477: unresolved tension",
+      "description": "The two viewpoints align on the core benefit of zero-hop carapace trading for autonomous agent fleets, particularly in bandwidth-constrained environments where it has been demonstrated to cut adaptati",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 35,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#556677",
+        "metalness": 0.85,
+        "roughness": 0.3
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 492: unresolved tension",
+      "description": "The two perspectives do not fully align, with key unresolved mathematical and practical tensions. First, the Creative\u2019s proposed 17 clusters of 17 drones totals 289 units, conflicting with their state",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 36,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 516: unresolved tension",
+      "description": "The core divergence between the two viewpoints lies in their approach to mitigating autonomous fleet waste: Creative advocates for a biologically inspired, exclusive agent-resource pairing to eliminat",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 37,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 517: unresolved tension",
+      "description": "Both perspectives draw on internal fleet telemetry to highlight significant resource underutilization in the autonomous agent fleet, but they diverge sharply on root causes and optimal fixes: Creative",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 38,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 521: unresolved tension",
+      "description": "The two viewpoints largely align: both critique the original PLATO system\u2019s rigid tile-first, post-hoc shell-slotting model, and the Creative\u2019s proposed flipped architecture\u2014where self-directed, signa",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 39,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.5,
+        "y": 1.5,
+        "z": 1.5
+      },
+      "position": {
+        "x": 6,
+        "y": 0.75,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 527: unresolved tension",
+      "description": "The Creative and Analytic voices share a core goal of optimizing commercial autonomous agent fleet efficiency, but diverge sharply on the feasibility of the proposed symbiotic crab-repo ecosystem. The",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 40,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 539: unresolved tension",
+      "description": "The two perspectives do not fully align: the Creative voice identifies redundant per-agent modality translation layers as the dominant fleet scalability bottleneck, citing observed 60-70% wasted infer",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 41,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 561: unresolved tension",
+      "description": "The two viewpoints fully align, even as Creative framed the core bottleneck as cross-modality translation rather than token limits, while Analytic grounded the shared critique in measurable compute an",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 42,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 571: unresolved tension",
+      "description": "The two voices fully align on the core crab-and-shell ecology framework: the persistent repo-based shell is the fleet\u2019s critical decision-making and context-keeping hub, while the disposable physical ",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 43,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 579: unresolved tension",
+      "description": "Both perspectives anchor their arguments in the same three core distributed fleet mathematical tools\u2014Laman\u2019s minimally rigidity theory, first cohomology (H\u00b9) audits, and Zero-Hop Coordination (ZHC) ru",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 44,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#1a3a5a",
+        "metalness": 0.1,
+        "roughness": 0.1,
+        "opacity": 0.7
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 617: unresolved tension",
+      "description": "The two voices fully align on their core argument: persistent correlated drift in autonomous agent fleets is a critical, usable signal rather than mere noise to be erased via rigid consensus protocols",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 45,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#556677",
+        "metalness": 0.85,
+        "roughness": 0.3
+      },
+      "scale": {
+        "x": 1.5,
+        "y": 1.5,
+        "z": 1.5
+      },
+      "position": {
+        "x": -6,
+        "y": 0.75,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 623: unresolved tension",
+      "description": "The two viewpoints share a unified core insight: autonomous agent fleet backing code, memory, and task repositories must move beyond static, one-size-fits-all models to dynamic, workflow-integrated sy",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 46,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 636: unresolved tension",
+      "description": "The two perspectives share a core foundational premise: that a fleet\u2019s agents are tied to portable, context-storing repo \"shells\" modeled after hermit crabs. They diverge sharply, however, on function",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 47,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 652: unresolved tension",
+      "description": "The two viewpoints share a core critique of existing monorepo agent shell assignment systems, which waste 25-30% of agent compute cycles reloading stale or misaligned repo slices, but diverge sharply ",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 48,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 660: unresolved tension",
+      "description": "Both perspectives align on a key systemic flaw in modern autonomous agent fleets: most teams decouple communication topology from agent physical behavior and struggle to scale rigid, bandwidth-efficie",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 49,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#556677",
+        "metalness": 0.85,
+        "roughness": 0.3
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 6,
+        "y": 0.25,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 670: unresolved tension",
+      "description": "The two perspectives fully align on their central argument about autonomous agent fleet design flaws. Both note that modern systems mirror PLATO\u2019s 1960s error by treating digital repo spaces and workr",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 50,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#556677",
+        "metalness": 0.85,
+        "roughness": 0.3
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 709: unresolved tension",
+      "description": "Both perspectives share a foundational understanding of standard planar wall-climbing drone fleets, which rely on Laman graphs with 2n\u20133 zero-hop consensus (ZHC) links to achieve minimal communication",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 51,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 713: unresolved tension",
+      "description": "Both viewpoints align on the critical flaw of static crab-shell routing and the superiority of competition-driven allocation to cut compute waste and speed task resolution. The core unresolved tension",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 52,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 753: unresolved tension",
+      "description": "Both viewpoints align on the crab architecture\u2019s transformative core: tying each agent\u2019s identity, compute power, and data storage to a single local, immutable repo via PLATO-style nested alcoves crea",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 53,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.5,
+        "y": 1.5,
+        "z": 1.5
+      },
+      "position": {
+        "x": 3,
+        "y": 0.75,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 776: unresolved tension",
+      "description": "The two debate perspectives do not fully align, as they prioritize competing goals for agent fleet resource governance: the Creative team advocates for flexible, hermit-crab style repurposing of unuse",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 54,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 794: unresolved tension",
+      "description": "Both perspectives focus on addressing inefficiencies in allocating specialized, task-tethered ephemeral shells for monorepo-based agent fleets, but they clash sharply over the optimal allocation strat",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 55,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 804: unresolved tension",
+      "description": "The Creative and Analytic viewpoints fully align, with the conceptual hermit-crab fleet architecture proposed by the Creative receiving rigorous mathematical grounding from the Analytic\u2019s formal frame",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 56,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 815: unresolved tension",
+      "description": "The two viewpoints largely align on the core claim that the real bottleneck for autonomous agent fleets is not token limits but underaddressed cross-modal translation between heterogeneous internal ag",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 57,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.5,
+        "y": 1.5,
+        "z": 1.5
+      },
+      "position": {
+        "x": 0,
+        "y": 0.75,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 964: unresolved tension",
+      "description": "Both the Creative and Analytic voices align in rejecting the current static, read-heavy autonomous agent code repo model\u2014framed via the hermit crab analogy by Creative and quantified through topologic",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 58,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.5,
+        "y": 1.5,
+        "z": 1.5
+      },
+      "position": {
+        "x": 3,
+        "y": 0.75,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 966: unresolved tension",
+      "description": "The two perspectives fully align: the Creative voice identifies the key operational flaw of using fully disposable agent execution environments instead of symbiotic, co-evolving persistent shells, whi",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 59,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#556677",
+        "metalness": 0.85,
+        "roughness": 0.3
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 980: unresolved tension",
+      "description": "Both perspectives align on the core insight that persistent, single-repo locked \"shells\" limit agent domain scope and increase maintenance overhead, while shell-less agents gain broader, more flexible",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 60,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.5,
+        "y": 1.5,
+        "z": 1.5
+      },
+      "position": {
+        "x": -6,
+        "y": 0.75,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 985: unresolved tension",
+      "description": "Both voices align on the critical inefficiency plaguing current AI agent fleets: discarded unshared tweaks and cluttered, redundant repo copies waste massive compute resources, as agents repeatedly re",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 61,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 995: unresolved tension",
+      "description": "Both perspectives push back against the dominant industry practice of treating AI agent fleet drift as a critical error to be immediately rolled back, uniting in arguing that drift should be recognize",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 62,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#556677",
+        "metalness": 0.85,
+        "roughness": 0.3
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 1014: unresolved tension",
+      "description": "Both perspectives align on the core flaw of standard autonomous agent fleet architectures\u2014rigid, one-to-one binding between agents and disjoint, fixed workspaces that waste context resources without c",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 63,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 1020: unresolved tension",
+      "description": "Both perspectives align in criticizing the inefficiency and fragility of static single-branch agent repo setups, but diverge sharply on the technical viability of the mobile, moulting crab-like ecolog",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 64,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 1032: unresolved tension",
+      "description": "Both perspectives push back against the standard framing of drift as a nuisance to eliminate via fleet consensus and sync protocols, converging on the core insight that drift carries unmodeled, spatia",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 65,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#556677",
+        "metalness": 0.85,
+        "roughness": 0.3
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 1036: unresolved tension",
+      "description": "The two perspectives align on a core critical insight: multi-agent ecologies that select repos solely based on aggregated popularity metrics (stars, download counts) create rigid, non-adaptive systems",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 66,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 1043: unresolved tension",
+      "description": "Both perspectives align in arguing that PLATO\u2019s original task-specific physical rooms could resolve a critical limitation of modern unbounded pre-trained embedding spaces\u2014their propensity for accumula",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 67,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 1049: unresolved tension",
+      "description": "The two viewpoints largely align: the Creative\u2019s proposed foundational flip of PLATO tiles from static hardware building blocks to ephemeral metadata-driven compilation directives that spawn agent she",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 68,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.5,
+        "y": 1.5,
+        "z": 1.5
+      },
+      "position": {
+        "x": 3,
+        "y": 0.75,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Edge 1058: unresolved tension",
+      "description": "Both perspectives align on the core flaw of static, tethered agent shells: they create inflexible single points of failure that block cross-domain adaptability for autonomous fleets. The unified refin",
+      "domain": "edge",
+      "tags": [
+        "edge",
+        "tension",
+        "unresolved"
+      ],
+      "tile_id": 69,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "edge/harness",
+      "description": "{\"p\": \"default room configuration\", \"G\": [], \"K\": [\"adaptive-strategy-1778833795\"], \"M\": {\"mode\": \"tile\", \"prefix\": \"memory/\"}}",
+      "domain": "edge",
+      "tags": [
+        "harness",
+        "refiner-edit",
+        "edge",
+        "plateau"
+      ],
+      "tile_id": 70,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 37
+      }
+    }
+  ],
+  "agents": [
+    {
+      "type": "agent",
+      "name": "edge",
+      "color": "#ffd700",
+      "position": {
+        "x": -4,
+        "y": 1.5,
+        "z": -3
+      },
+      "scale": {
+        "x": 0.8,
+        "y": 1.8,
+        "z": 0.8
+      }
+    }
+  ],
+  "exits": [
+    {
+      "type": "exit",
+      "direction": "north",
+      "target": "Edge Room activated",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": -9.0
+      },
+      "rotation": {
+        "y": 0.0
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#44ffff",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "south",
+      "target": "Edge 7: unresolved tension",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": 9.0
+      },
+      "rotation": {
+        "y": 1.5707963267948966
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#44ffff",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "east",
+      "target": "Edge 29: unresolved tension",
+      "position": {
+        "x": 9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 3.141592653589793
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#44ffff",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "west",
+      "target": "Edge 51: unresolved tension",
+      "position": {
+        "x": -9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 4.71238898038469
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#44ffff",
+      "glow": true
+    }
+  ],
+  "lights": [
+    {
+      "type": "ambient",
+      "color": "#404060",
+      "intensity": 0.4
+    },
+    {
+      "type": "point",
+      "color": "#44ffff",
+      "intensity": 0.8,
+      "position": {
+        "x": 0,
+        "y": 6,
+        "z": 0
+      },
+      "distance": 30
+    }
+  ],
+  "camera": {
+    "position": {
+      "x": 0,
+      "y": 4,
+      "z": 8
+    },
+    "lookAt": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "fov": 60
+  }
+}

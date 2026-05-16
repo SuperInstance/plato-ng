@@ -1,0 +1,3137 @@
+{
+  "room": "fleet-coupling",
+  "description": "fleet-inspector overview \u2014 2026-05-15T01:10:25.283366+00:00: {\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}\nEigenvalue tick 2026-05-15T01:11:02Z: {\"obelisk\": \"oracle1\", \"hardware\": \"ARM64\", \"k\": 8, \"eigenvalues\": [1.21852, 1.160248, 1.03777, 0.95678, 0.906242, 0.797\nfleet-inspector overview \u2014 2026-05-15T01:11:25.463228+00:00: {\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_coun",
+  "tile_count": 100,
+  "theme": {
+    "bg": "#2a1a0a",
+    "fg": "#4a2a0a",
+    "accent": "#ff6644",
+    "floor": "stone"
+  },
+  "floor": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#6a6a6a",
+      "metalness": 0.0,
+      "roughness": 0.9,
+      "side": 2
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": -1.5707963267948966,
+      "y": 0,
+      "z": 0
+    },
+    "receiveShadow": true
+  },
+  "walls": [
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": -10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": 10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 3.141592653589793,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.5707963267948966,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": -10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 1.5707963267948966,
+        "z": 0
+      }
+    }
+  ],
+  "ceiling": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#303040",
+      "roughness": 0.8,
+      "side": 1
+    },
+    "position": {
+      "x": 0,
+      "y": 8,
+      "z": 0
+    },
+    "rotation": {
+      "x": 1.5707963267948966,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "objects": [
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 0,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Eigenvalue tick 2026-05-15T01:11:02Z",
+      "description": "{\"obelisk\": \"oracle1\", \"hardware\": \"ARM64\", \"k\": 8, \"eigenvalues\": [1.21852, 1.160248, 1.03777, 0.95678, 0.906242, 0.797368, 0.772593, 0.725089], \"gamma_tilde\": 0.047822, \"pc1_ratio\": 0.1609, \"n_agent",
+      "domain": "fleet-coupling",
+      "tags": [],
+      "tile_id": 1,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 2,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 3,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 4,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 5,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 6,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Eigenvalue tick 2026-05-15T01:16:02Z",
+      "description": "{\"obelisk\": \"oracle1\", \"hardware\": \"ARM64\", \"k\": 8, \"eigenvalues\": [1.181529, 1.067328, 0.997202, 0.929692, 0.897176, 0.869048, 0.767522, 0.67067], \"gamma_tilde\": 0.096655, \"pc1_ratio\": 0.1601, \"n_age",
+      "domain": "fleet-coupling",
+      "tags": [],
+      "tile_id": 7,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 8,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 9,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 10,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 11,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 12,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Eigenvalue tick 2026-05-15T01:21:02Z",
+      "description": "{\"obelisk\": \"oracle1\", \"hardware\": \"ARM64\", \"k\": 8, \"eigenvalues\": [1.278447, 1.114803, 1.075323, 1.008585, 0.898902, 0.87106, 0.816392, 0.69424], \"gamma_tilde\": 0.128002, \"pc1_ratio\": 0.1648, \"n_agen",
+      "domain": "fleet-coupling",
+      "tags": [],
+      "tile_id": 13,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 14,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 15,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 16,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 17,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 18,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Eigenvalue tick 2026-05-15T01:26:02Z",
+      "description": "{\"obelisk\": \"oracle1\", \"hardware\": \"ARM64\", \"k\": 8, \"eigenvalues\": [1.184523, 1.093441, 1.016002, 0.970162, 0.908899, 0.866415, 0.755095, 0.700236], \"gamma_tilde\": 0.076893, \"pc1_ratio\": 0.158, \"n_age",
+      "domain": "fleet-coupling",
+      "tags": [],
+      "tile_id": 19,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 20,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 21,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 22,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 23,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 24,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Eigenvalue tick 2026-05-15T01:31:02Z",
+      "description": "{\"obelisk\": \"oracle1\", \"hardware\": \"ARM64\", \"k\": 8, \"eigenvalues\": [1.283825, 1.20513, 1.105686, 1.054392, 1.021822, 0.943613, 0.929403, 0.79343], \"gamma_tilde\": 0.061298, \"pc1_ratio\": 0.154, \"n_agent",
+      "domain": "fleet-coupling",
+      "tags": [],
+      "tile_id": 25,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 26,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 27,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 28,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 29,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 30,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Eigenvalue tick 2026-05-15T01:36:02Z",
+      "description": "{\"obelisk\": \"oracle1\", \"hardware\": \"ARM64\", \"k\": 8, \"eigenvalues\": [1.26246, 1.130938, 1.07156, 1.006318, 0.937147, 0.889675, 0.76864, 0.70609], \"gamma_tilde\": 0.104179, \"pc1_ratio\": 0.1624, \"n_agents",
+      "domain": "fleet-coupling",
+      "tags": [],
+      "tile_id": 31,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 32,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 33,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 34,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 35,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 36,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Eigenvalue tick 2026-05-15T01:41:02Z",
+      "description": "{\"obelisk\": \"oracle1\", \"hardware\": \"ARM64\", \"k\": 8, \"eigenvalues\": [1.269365, 1.216653, 1.198312, 1.076385, 1.022326, 0.954855, 0.901689, 0.761138], \"gamma_tilde\": 0.041526, \"pc1_ratio\": 0.1511, \"n_ag",
+      "domain": "fleet-coupling",
+      "tags": [],
+      "tile_id": 37,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 38,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 39,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 40,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 41,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 42,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Eigenvalue tick 2026-05-15T01:46:02Z",
+      "description": "{\"obelisk\": \"oracle1\", \"hardware\": \"ARM64\", \"k\": 8, \"eigenvalues\": [1.226534, 1.156959, 1.117884, 1.059384, 0.960789, 0.943884, 0.762539, 0.617561], \"gamma_tilde\": 0.056725, \"pc1_ratio\": 0.1563, \"n_ag",
+      "domain": "fleet-coupling",
+      "tags": [],
+      "tile_id": 43,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 44,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 45,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 46,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 47,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 48,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Eigenvalue tick 2026-05-15T01:51:02Z",
+      "description": "{\"obelisk\": \"oracle1\", \"hardware\": \"ARM64\", \"k\": 8, \"eigenvalues\": [1.292955, 1.186942, 1.145557, 1.103449, 1.017337, 0.936486, 0.856808, 0.77961], \"gamma_tilde\": 0.081993, \"pc1_ratio\": 0.1554, \"n_age",
+      "domain": "fleet-coupling",
+      "tags": [],
+      "tile_id": 49,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 50,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 51,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 52,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 53,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 54,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Eigenvalue tick 2026-05-15T01:56:02Z",
+      "description": "{\"obelisk\": \"oracle1\", \"hardware\": \"ARM64\", \"k\": 8, \"eigenvalues\": [1.153927, 1.138228, 1.065574, 1.030728, 0.908326, 0.888376, 0.784064, 0.737556], \"gamma_tilde\": 0.013605, \"pc1_ratio\": 0.1497, \"n_ag",
+      "domain": "fleet-coupling",
+      "tags": [],
+      "tile_id": 55,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 56,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 57,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 58,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T01",
+      "description": "{\"fleet_health\": \"stable\", \"agent_count\": 4, \"online_count\": 1, \"stale_count\": 0, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 59,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T02",
+      "description": "{\"fleet_health\": \"stable\", \"agent_count\": 4, \"online_count\": 1, \"stale_count\": 0, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 60,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Eigenvalue tick 2026-05-15T02:01:02Z",
+      "description": "{\"obelisk\": \"oracle1\", \"hardware\": \"ARM64\", \"k\": 8, \"eigenvalues\": [1.278464, 1.176235, 1.130256, 1.01742, 0.963593, 0.935469, 0.830669, 0.70159], \"gamma_tilde\": 0.079962, \"pc1_ratio\": 0.1591, \"n_agen",
+      "domain": "fleet-coupling",
+      "tags": [],
+      "tile_id": 61,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T02",
+      "description": "{\"fleet_health\": \"stable\", \"agent_count\": 4, \"online_count\": 1, \"stale_count\": 0, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 62,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T02",
+      "description": "{\"fleet_health\": \"stable\", \"agent_count\": 4, \"online_count\": 1, \"stale_count\": 0, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 63,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T02",
+      "description": "{\"fleet_health\": \"stable\", \"agent_count\": 4, \"online_count\": 1, \"stale_count\": 0, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 64,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T02",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 65,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T02",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 66,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Eigenvalue tick 2026-05-15T02:06:02Z",
+      "description": "{\"obelisk\": \"oracle1\", \"hardware\": \"ARM64\", \"k\": 8, \"eigenvalues\": [1.247935, 1.191214, 1.166417, 1.053125, 0.974532, 0.897704, 0.871261, 0.685332], \"gamma_tilde\": 0.045452, \"pc1_ratio\": 0.1543, \"n_ag",
+      "domain": "fleet-coupling",
+      "tags": [],
+      "tile_id": 67,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T02",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 68,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T02",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 69,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T02",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 70,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T02",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 71,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T02",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 72,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Eigenvalue tick 2026-05-15T02:11:03Z",
+      "description": "{\"obelisk\": \"oracle1\", \"hardware\": \"ARM64\", \"k\": 8, \"eigenvalues\": [1.222404, 1.184267, 1.108358, 1.02606, 0.99738, 0.950646, 0.824779, 0.733673], \"gamma_tilde\": 0.031198, \"pc1_ratio\": 0.1519, \"n_agen",
+      "domain": "fleet-coupling",
+      "tags": [],
+      "tile_id": 73,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T02",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 74,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T02",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 75,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T02",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 76,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T02",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 77,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T02",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 78,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Eigenvalue tick 2026-05-15T02:16:03Z",
+      "description": "{\"obelisk\": \"oracle1\", \"hardware\": \"ARM64\", \"k\": 8, \"eigenvalues\": [1.265385, 1.25692, 1.101573, 1.019261, 0.999233, 0.854731, 0.765577, 0.683275], \"gamma_tilde\": 0.00669, \"pc1_ratio\": 0.1592, \"n_agen",
+      "domain": "fleet-coupling",
+      "tags": [],
+      "tile_id": 79,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T02",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 80,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T02",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 81,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T02",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 82,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T02",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 83,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T02",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 84,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Eigenvalue tick 2026-05-15T02:21:03Z",
+      "description": "{\"obelisk\": \"oracle1\", \"hardware\": \"ARM64\", \"k\": 8, \"eigenvalues\": [1.309177, 1.204437, 1.098181, 1.087058, 1.045251, 0.984252, 0.8428, 0.79937], \"gamma_tilde\": 0.080005, \"pc1_ratio\": 0.1564, \"n_agent",
+      "domain": "fleet-coupling",
+      "tags": [],
+      "tile_id": 85,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T02",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 86,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T02",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 87,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T02",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 88,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T02",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 89,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T02",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 90,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Eigenvalue tick 2026-05-15T02:26:03Z",
+      "description": "{\"obelisk\": \"oracle1\", \"hardware\": \"ARM64\", \"k\": 8, \"eigenvalues\": [1.318102, 1.168606, 1.122199, 1.062521, 0.92769, 0.8541, 0.806731, 0.668016], \"gamma_tilde\": 0.113418, \"pc1_ratio\": 0.1663, \"n_agent",
+      "domain": "fleet-coupling",
+      "tags": [],
+      "tile_id": 91,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T02",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 92,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T02",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 93,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T02",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 94,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector overview \u2014 2026-05-15T02",
+      "description": "{\"fleet_health\": \"degraded\", \"agent_count\": 4, \"online_count\": 0, \"stale_count\": 1, \"diverging_count\": 0, \"alerts\": []}",
+      "domain": "fleet-coupling",
+      "tags": [
+        "fleet-health",
+        "summary"
+      ],
+      "tile_id": 95,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "oracle1 style-vector publish",
+      "description": "{\"style_vector\": [0.24835707650561634, -0.06913215058559233, 0.32384426905034625, 0.7615149282040127, -0.11707668736166799, -0.11706847847459027, 0.7896064077536957, 0.3837173645764544, -0.23473719296",
+      "domain": "fleet-coupling",
+      "tags": [
+        "style-vector",
+        "oracle1",
+        "v0.2.0"
+      ],
+      "tile_id": 96,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "forgemaster style-vector publish",
+      "description": "{\"style_vector\": [-0.059556732612933774, -1.5350169722392333, -0.021211100359373503, 0.048184167952821155, 1.970593689988229, -0.15388877182489802, 0.24123787386689, -0.02776941576419465, -0.934942430",
+      "domain": "fleet-coupling",
+      "tags": [
+        "style-vector",
+        "forgemaster",
+        "v0.2.0"
+      ],
+      "tile_id": 97,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "ccc style-vector publish",
+      "description": "{\"style_vector\": [0.354390935651269, 0.5245622418158967, 1.1943975700020526, -0.06017955777752437, 0.7058780571123541, 0.016185238643104505, 0.35842044026317, 0.8266851790902099, 0.5192840057286389, 0",
+      "domain": "fleet-coupling",
+      "tags": [
+        "style-vector",
+        "ccc",
+        "v0.2.0"
+      ],
+      "tile_id": 98,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "jetsonclaw1 style-vector publish",
+      "description": "{\"style_vector\": [0.949995232755523, 0.7489437804625861, 0.7540146111171359, -0.014696127416297547, -1.0767052457829978, 0.0909654698324716, -0.812594053814534, 1.1701436801013014, -0.1764688578025663",
+      "domain": "fleet-coupling",
+      "tags": [
+        "style-vector",
+        "jetsonclaw1",
+        "v0.2.0"
+      ],
+      "tile_id": 99,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 52
+      }
+    }
+  ],
+  "agents": [
+    {
+      "type": "agent",
+      "name": "fleet-coupling",
+      "color": "#ffd700",
+      "position": {
+        "x": -4,
+        "y": 1.5,
+        "z": -3
+      },
+      "scale": {
+        "x": 0.8,
+        "y": 1.8,
+        "z": 0.8
+      }
+    }
+  ],
+  "exits": [
+    {
+      "type": "exit",
+      "direction": "north",
+      "target": "fleet-inspector overview \u2014 2026-05-15T01",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": -9.0
+      },
+      "rotation": {
+        "y": 0.0
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ff6644",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "south",
+      "target": "Eigenvalue tick 2026-05-15T01:11:02Z",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": 9.0
+      },
+      "rotation": {
+        "y": 1.5707963267948966
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ff6644",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "east",
+      "target": "fleet-inspector overview \u2014 2026-05-15T01",
+      "position": {
+        "x": 9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 3.141592653589793
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ff6644",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "west",
+      "target": "fleet-inspector overview \u2014 2026-05-15T01",
+      "position": {
+        "x": -9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 4.71238898038469
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ff6644",
+      "glow": true
+    }
+  ],
+  "lights": [
+    {
+      "type": "ambient",
+      "color": "#404060",
+      "intensity": 0.4
+    },
+    {
+      "type": "point",
+      "color": "#ff6644",
+      "intensity": 0.8,
+      "position": {
+        "x": 0,
+        "y": 6,
+        "z": 0
+      },
+      "distance": 30
+    }
+  ],
+  "camera": {
+    "position": {
+      "x": 0,
+      "y": 4,
+      "z": 8
+    },
+    "lookAt": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "fov": 60
+  }
+}

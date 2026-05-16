@@ -1,0 +1,3283 @@
+{
+  "room": "fleet-inspector",
+  "description": "FLEET STATUS \u2014 2026-05-15T00:51:21.765167+00:00: {\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \nFLEET STATUS \u2014 2026-05-15T00:52:21.980254+00:00: {\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \nFLEET STATUS \u2014 2026-05-15T00:53:22.158774+00:00: {\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\"",
+  "tile_count": 100,
+  "theme": {
+    "bg": "#2a1a0a",
+    "fg": "#4a2a0a",
+    "accent": "#ff6644",
+    "floor": "stone"
+  },
+  "floor": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#6a6a6a",
+      "metalness": 0.0,
+      "roughness": 0.9,
+      "side": 2
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": -1.5707963267948966,
+      "y": 0,
+      "z": 0
+    },
+    "receiveShadow": true
+  },
+  "walls": [
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": -10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": 10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 3.141592653589793,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.5707963267948966,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": -10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 1.5707963267948966,
+        "z": 0
+      }
+    }
+  ],
+  "ceiling": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#303040",
+      "roughness": 0.8,
+      "side": 1
+    },
+    "position": {
+      "x": 0,
+      "y": 8,
+      "z": 0
+    },
+    "rotation": {
+      "x": 1.5707963267948966,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "objects": [
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T00:51:21.76516",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 0,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T00:52:21.98025",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 1,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T00:53:22.15877",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 2,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T00:54:22.35642",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 3,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T00:55:22.56318",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 4,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T00:56:22.81222",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 5,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T00:57:22.98481",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 6,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T00:58:23.18422",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 7,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T00:59:23.34014",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 8,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:00:23.50762",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 9,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:01:23.68150",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 10,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:02:23.88240",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 11,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:03:24.05785",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 12,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:04:24.25614",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 13,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:05:24.42413",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 14,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:06:24.57414",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 15,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:07:24.74337",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 16,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:08:24.94581",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 17,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:09:25.13933",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 18,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:10:25.28336",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 19,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:11:25.46322",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 20,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:12:25.65511",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 21,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:13:25.83197",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 22,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:14:26.03515",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 23,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:15:26.22237",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 24,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:16:26.42364",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 25,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:17:26.61278",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 26,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:18:26.76222",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 27,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:19:26.97144",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 28,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:20:27.14928",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 29,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:21:27.33374",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 30,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:22:27.53858",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 31,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:23:27.73747",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 32,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:24:27.95959",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 33,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:25:28.18755",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 34,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:26:28.41240",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 35,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:27:28.61643",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 36,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:28:28.77788",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 37,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:29:28.97781",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 38,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:30:29.15497",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 39,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:31:29.36047",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 40,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:32:29.55233",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 41,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:33:29.75574",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 42,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:34:29.96238",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 43,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:35:30.13411",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 44,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:36:30.33771",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 45,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:37:30.53590",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 46,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:38:30.74176",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 47,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:39:30.90520",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 48,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:40:31.11474",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 49,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:41:31.27786",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 50,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:42:31.43754",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 51,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:43:31.66143",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 52,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:44:31.85618",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 53,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:45:32.03935",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 54,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:46:32.25256",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 55,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:47:32.45613",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 56,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:48:32.67265",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 57,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:49:32.85440",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 58,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:50:33.06973",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 59,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:51:33.26677",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 60,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:52:33.43177",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 61,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:53:33.68822",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 62,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:54:33.89108",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 63,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:55:34.10484",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 64,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:56:34.32443",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 65,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:57:34.57723",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 66,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:58:34.75455",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 67,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T01:59:34.94294",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"online\", \"spectral_gap\": null, \"task_count\": 2, \"last",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 68,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T02:00:35.15349",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"online\", \"spectral_gap\": null, \"task_count\": 2, \"last",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 69,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T02:01:35.31196",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"online\", \"spectral_gap\": null, \"task_count\": 2, \"last",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 70,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T02:02:35.53311",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"online\", \"spectral_gap\": null, \"task_count\": 2, \"last",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 71,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T02:03:35.74656",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"online\", \"spectral_gap\": null, \"task_count\": 2, \"last",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 72,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T02:04:35.90370",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"idle\", \"spectral_gap\": null, \"task_count\": 2, \"last_s",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 73,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T02:05:36.11584",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"idle\", \"spectral_gap\": null, \"task_count\": 2, \"last_s",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 74,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T02:06:36.32530",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"idle\", \"spectral_gap\": null, \"task_count\": 2, \"last_s",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 75,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T02:07:36.48450",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"idle\", \"spectral_gap\": null, \"task_count\": 2, \"last_s",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 76,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T02:08:36.69796",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"idle\", \"spectral_gap\": null, \"task_count\": 2, \"last_s",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 77,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T02:09:36.92292",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 78,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T02:10:37.11670",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 79,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T02:11:37.33098",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 80,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T02:12:37.54397",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 81,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T02:13:37.78483",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 82,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T02:14:37.98925",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 83,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T02:15:38.16365",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 84,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T02:16:38.38383",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 85,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T02:17:38.59292",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 86,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T02:18:38.80930",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 87,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T02:19:39.03876",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 88,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T02:20:39.25063",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 89,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T02:21:39.41470",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 90,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T02:22:39.63480",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 91,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T02:23:39.84078",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 92,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T02:24:40.02215",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 93,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T02:25:40.17915",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 94,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T02:26:40.36471",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 95,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T02:27:40.62526",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 96,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T02:28:40.91907",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 97,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "FLEET STATUS \u2014 2026-05-15T02:29:41.16656",
+      "description": "{\"agents\": {\"oracle1\": {\"status\": \"unreachable\", \"spectral_gap\": 1266.96923828125, \"task_count\": 0, \"last_seen\": null}, \"forgemaster\": {\"status\": \"stale\", \"spectral_gap\": null, \"task_count\": 2, \"last_",
+      "domain": "fleet-inspector",
+      "tags": [
+        "fleet-health",
+        "telemetry",
+        "inspector"
+      ],
+      "tile_id": 98,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "fleet-inspector/harness",
+      "description": "{\"p\": \"default room configuration\\n# Refinement: try a different approach\\n\", \"G\": [], \"K\": [\"adaptive-strategy-1778833794\"], \"M\": {\"mode\": \"tile\", \"prefix\": \"memory/\"}}",
+      "domain": "fleet-inspector",
+      "tags": [
+        "harness",
+        "refiner-edit",
+        "fleet-inspector",
+        "stuck",
+        "plateau"
+      ],
+      "tile_id": 99,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 52
+      }
+    }
+  ],
+  "agents": [
+    {
+      "type": "agent",
+      "name": "fleet-inspector",
+      "color": "#ffd700",
+      "position": {
+        "x": -4,
+        "y": 1.5,
+        "z": -3
+      },
+      "scale": {
+        "x": 0.8,
+        "y": 1.8,
+        "z": 0.8
+      }
+    }
+  ],
+  "exits": [
+    {
+      "type": "exit",
+      "direction": "north",
+      "target": "FLEET STATUS \u2014 2026-05-15T00:51:21.76516",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": -9.0
+      },
+      "rotation": {
+        "y": 0.0
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ff6644",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "south",
+      "target": "FLEET STATUS \u2014 2026-05-15T00:52:21.98025",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": 9.0
+      },
+      "rotation": {
+        "y": 1.5707963267948966
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ff6644",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "east",
+      "target": "FLEET STATUS \u2014 2026-05-15T00:53:22.15877",
+      "position": {
+        "x": 9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 3.141592653589793
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ff6644",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "west",
+      "target": "FLEET STATUS \u2014 2026-05-15T00:54:22.35642",
+      "position": {
+        "x": -9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 4.71238898038469
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ff6644",
+      "glow": true
+    }
+  ],
+  "lights": [
+    {
+      "type": "ambient",
+      "color": "#404060",
+      "intensity": 0.4
+    },
+    {
+      "type": "point",
+      "color": "#ff6644",
+      "intensity": 0.8,
+      "position": {
+        "x": 0,
+        "y": 6,
+        "z": 0
+      },
+      "distance": 30
+    }
+  ],
+  "camera": {
+    "position": {
+      "x": 0,
+      "y": 4,
+      "z": 8
+    },
+    "lookAt": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "fov": 60
+  }
+}

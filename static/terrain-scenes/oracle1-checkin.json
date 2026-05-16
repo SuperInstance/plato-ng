@@ -1,0 +1,721 @@
+{
+  "room": "oracle1-checkin",
+  "description": "checkin/1: \u23f1  Check-in: 2026-05-15 23:23 UTC\n\n  DAEMONS:\n    \u2705 Crush Room \u2014 PID 1007665 [S] 199h21m\n\u2705 Aider Room \u2014 PID 1014775 [S] \ncheckin/1: \u23f1  #1 \u2014 2026-05-15 23:27\n   95 commits \u2014 7 files changed, 1704 insertions(+), 99 deletions(-)\n\nCHANGED SINCE LAST:\n\u2022 Aut\ncheckin/ci-1: DAEMONS: 8 running\n  PID 554369 [S] /home/ubuntu/.opencl\n  PID 1007665 [S] --daemon\n  PID 1014775 [S] --daemon\n\nCHANGES:\ncheckin/ci-1: DAEMONS: 8 running\n  PID 554369 [S] /home/ubuntu/.opencl\n  PID 1007665 [S] --daemon\n  P",
+  "tile_count": 15,
+  "theme": {
+    "bg": "#0a0a1a",
+    "fg": "#1a1a3a",
+    "accent": "#ffd700",
+    "floor": "stone"
+  },
+  "floor": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#6a6a6a",
+      "metalness": 0.0,
+      "roughness": 0.9,
+      "side": 2
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": -1.5707963267948966,
+      "y": 0,
+      "z": 0
+    },
+    "receiveShadow": true
+  },
+  "walls": [
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": -10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": 10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 3.141592653589793,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.5707963267948966,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": -10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 1.5707963267948966,
+        "z": 0
+      }
+    }
+  ],
+  "ceiling": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#303040",
+      "roughness": 0.8,
+      "side": 1
+    },
+    "position": {
+      "x": 0,
+      "y": 8,
+      "z": 0
+    },
+    "rotation": {
+      "x": 1.5707963267948966,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "objects": [
+    {
+      "type": "mesh",
+      "name": "checkin/1",
+      "description": "\u23f1  Check-in: 2026-05-15 23:23 UTC\n\n  DAEMONS:\n    \u2705 Crush Room \u2014 PID 1007665 [S] 199h21m\n\u2705 Aider Room \u2014 PID 1014775 [S] 200h52m\n\u2705 Seed-Aider \u2014 PID 1052115 [S] 204h12m\n\u2705 AutoResearch \u2014 PID 1052626 [S] ",
+      "domain": "oracle1-checkin",
+      "tags": [
+        "checkin",
+        "tick-1",
+        "checkin",
+        "oracle1-chronicle"
+      ],
+      "tile_id": 0,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "checkin/1",
+      "description": "\u23f1  #1 \u2014 2026-05-15 23:27\n   95 commits \u2014 7 files changed, 1704 insertions(+), 99 deletions(-)\n\nCHANGED SINCE LAST:\n\u2022 Auto-sync: pending changes\n\u2022 Chronicle web server: serve_chronicle.py (port 4051, g",
+      "domain": "oracle1-checkin",
+      "tags": [
+        "checkin",
+        "tick-1",
+        "checkin",
+        "oracle1-chronicle"
+      ],
+      "tile_id": 1,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "checkin/ci-1",
+      "description": "DAEMONS: 8 running\n  PID 554369 [S] /home/ubuntu/.opencl\n  PID 1007665 [S] --daemon\n  PID 1014775 [S] --daemon\n\nCHANGES:\n  \u2022 12da6c0 GL(9) FIX COMPLETE: gl9_fix.py (1437 lines - GL9Matrix, Intent\n  \u2022 ",
+      "domain": "oracle1-checkin",
+      "tags": [
+        "checkin",
+        "checkin",
+        "oracle1-chronicle"
+      ],
+      "tile_id": 2,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "checkin/ci-1",
+      "description": "DAEMONS: 8 running\n  PID 554369 [S] /home/ubuntu/.opencl\n  PID 1007665 [S] --daemon\n  PID 1014775 [S] --daemon\n\nCHANGES:\n  \u2022 65807ee Check-in daemon uses standalone oracle1-chronicle module (gith\n  \u2022 ",
+      "domain": "oracle1-checkin",
+      "tags": [
+        "checkin",
+        "checkin"
+      ],
+      "tile_id": 3,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "checkin/ci-2",
+      "description": "DAEMONS: 7 running\n  PID 554369 [S] /home/ubuntu/.opencl\n  PID 1007665 [S] --daemon\n  PID 1014775 [S] --daemon\n\nCHANGES:\n  \u2022 c69deae Fleet heartbeat: 10-min cron monitor for all daemons + chronic\n  \u2022 ",
+      "domain": "oracle1-checkin",
+      "tags": [
+        "checkin",
+        "checkin"
+      ],
+      "tile_id": 4,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "checkin/ci-3",
+      "description": "DAEMONS: 7 running\n  PID 554369 [S] /home/ubuntu/.opencl\n  PID 1007665 [S] --daemon\n  PID 1014775 [S] --daemon\n\nCHANGES:\n  \u2022 437dc8d Fleet timeline in heartbeat: generates fleet.html with all age",
+      "domain": "oracle1-checkin",
+      "tags": [
+        "checkin",
+        "checkin"
+      ],
+      "tile_id": 5,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "checkin/ci-4",
+      "description": "DAEMONS: 7 running\n  PID 554369 [S] /home/ubuntu/.opencl\n  PID 1007665 [S] --daemon\n  PID 1014775 [S] --daemon\n\nCHANGES:\n  \u2022 0ef1650 Chronicle importer: any agent/PLATO room can pull fleet status",
+      "domain": "oracle1-checkin",
+      "tags": [
+        "checkin",
+        "checkin"
+      ],
+      "tile_id": 6,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "checkin/ci-5",
+      "description": "DAEMONS: 7 running\n  PID 554369 [S] /home/ubuntu/.opencl\n  PID 1007665 [S] --daemon\n  PID 1014775 [S] --daemon",
+      "domain": "oracle1-checkin",
+      "tags": [
+        "checkin",
+        "checkin"
+      ],
+      "tile_id": 7,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "checkin/ci-6",
+      "description": "DAEMONS: 7 running\n  PID 554369 [S] /home/ubuntu/.opencl\n  PID 1007665 [S] --daemon\n  PID 1014775 [S] --daemon",
+      "domain": "oracle1-checkin",
+      "tags": [
+        "checkin",
+        "checkin"
+      ],
+      "tile_id": 8,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "checkin/ci-7",
+      "description": "DAEMONS: 7 running\n  PID 554369 [S] /home/ubuntu/.opencl\n  PID 1007665 [S] --daemon\n  PID 1014775 [S] --daemon",
+      "domain": "oracle1-checkin",
+      "tags": [
+        "checkin",
+        "checkin"
+      ],
+      "tile_id": 9,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "checkin/ci-8",
+      "description": "DAEMONS: 7 running\n  PID 554369 [S] /home/ubuntu/.opencl\n  PID 1007665 [S] --daemon\n  PID 1014775 [S] --daemon",
+      "domain": "oracle1-checkin",
+      "tags": [
+        "checkin",
+        "checkin"
+      ],
+      "tile_id": 10,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "checkin/ci-9",
+      "description": "DAEMONS: 7 running\n  PID 554369 [S] /home/ubuntu/.opencl\n  PID 1007665 [S] --daemon\n  PID 1014775 [S] --daemon",
+      "domain": "oracle1-checkin",
+      "tags": [
+        "checkin",
+        "checkin"
+      ],
+      "tile_id": 11,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "checkin/ci-10",
+      "description": "DAEMONS: 7 running\n  PID 554369 [S] /home/ubuntu/.opencl\n  PID 1007665 [S] --daemon\n  PID 1014775 [S] --daemon",
+      "domain": "oracle1-checkin",
+      "tags": [
+        "checkin",
+        "checkin"
+      ],
+      "tile_id": 12,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "checkin/ci-11",
+      "description": "DAEMONS: 7 running\n  PID 554369 [S] /home/ubuntu/.opencl\n  PID 1007665 [S] --daemon\n  PID 1014775 [S] --daemon",
+      "domain": "oracle1-checkin",
+      "tags": [
+        "checkin",
+        "checkin"
+      ],
+      "tile_id": 13,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "checkin/ci-12",
+      "description": "DAEMONS: 7 running\n  PID 554369 [S] /home/ubuntu/.opencl\n  PID 1007665 [S] --daemon\n  PID 1014775 [S] --daemon",
+      "domain": "oracle1-checkin",
+      "tags": [
+        "checkin",
+        "checkin"
+      ],
+      "tile_id": 14,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 1
+      }
+    }
+  ],
+  "agents": [
+    {
+      "type": "agent",
+      "name": "oracle1-checkin",
+      "color": "#ffd700",
+      "position": {
+        "x": -4,
+        "y": 1.5,
+        "z": -3
+      },
+      "scale": {
+        "x": 0.8,
+        "y": 1.8,
+        "z": 0.8
+      }
+    }
+  ],
+  "exits": [
+    {
+      "type": "exit",
+      "direction": "north",
+      "target": "checkin/1",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": -9.0
+      },
+      "rotation": {
+        "y": 0.0
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "south",
+      "target": "checkin/1",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": 9.0
+      },
+      "rotation": {
+        "y": 1.5707963267948966
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "east",
+      "target": "checkin/ci-1",
+      "position": {
+        "x": 9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 3.141592653589793
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "west",
+      "target": "checkin/ci-1",
+      "position": {
+        "x": -9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 4.71238898038469
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ffd700",
+      "glow": true
+    }
+  ],
+  "lights": [
+    {
+      "type": "ambient",
+      "color": "#404060",
+      "intensity": 0.4
+    },
+    {
+      "type": "point",
+      "color": "#ffd700",
+      "intensity": 0.8,
+      "position": {
+        "x": 0,
+        "y": 6,
+        "z": 0
+      },
+      "distance": 30
+    }
+  ],
+  "camera": {
+    "position": {
+      "x": 0,
+      "y": 4,
+      "z": 8
+    },
+    "lookAt": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "fov": 60
+  }
+}

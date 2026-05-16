@@ -1,0 +1,411 @@
+{
+  "room": "forgemaster-ffi-bridge",
+  "description": "What is the throughput of eisenstein_snap in the C bridge?: The C Eisenstein bridge achieves 25.9M single snaps/sec (38.7 ns/op) and 26.5M batch snaps/sec (37.8 ns/op) on eileen (W\nWhat is the holonomy throughput in the C Eisenstein bridge?: Holonomy checks are nearly free: 345M ops/sec for single 4-cycle checks (2.9 ns) and 654M ops/sec in batch mode (1.5 ns)\nWhat is the full pipeline throughput for snap + holonomy?: The full pipeline (snap + holonomy) processes 100K points in 3.79ms, yielding ",
+  "tile_count": 5,
+  "theme": {
+    "bg": "#0a1a2a",
+    "fg": "#1a3a4a",
+    "accent": "#44ffff",
+    "floor": "wood"
+  },
+  "floor": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#8b6914",
+      "metalness": 0.0,
+      "roughness": 0.8,
+      "side": 2
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": -1.5707963267948966,
+      "y": 0,
+      "z": 0
+    },
+    "receiveShadow": true
+  },
+  "walls": [
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": -10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": 10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 3.141592653589793,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.5707963267948966,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": -10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 1.5707963267948966,
+        "z": 0
+      }
+    }
+  ],
+  "ceiling": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#303040",
+      "roughness": 0.8,
+      "side": 1
+    },
+    "position": {
+      "x": 0,
+      "y": 8,
+      "z": 0
+    },
+    "rotation": {
+      "x": 1.5707963267948966,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "objects": [
+    {
+      "type": "mesh",
+      "name": "What is the throughput of eisenstein_sna",
+      "description": "The C Eisenstein bridge achieves 25.9M single snaps/sec (38.7 ns/op) and 26.5M batch snaps/sec (37.8 ns/op) on eileen (WSL2, gcc -O3 -march=native). This is 4.4x faster than the architecture spec esti",
+      "domain": "forgemaster-ffi-bridge",
+      "tags": [],
+      "tile_id": 0,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "What is the holonomy throughput in the C",
+      "description": "Holonomy checks are nearly free: 345M ops/sec for single 4-cycle checks (2.9 ns) and 654M ops/sec in batch mode (1.5 ns). The 4-cycle check is just 4 loads + 2 multiplies + 1 subtract + abs \u2014 pure FMA",
+      "domain": "forgemaster-ffi-bridge",
+      "tags": [],
+      "tile_id": 1,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "What is the full pipeline throughput for",
+      "description": "The full pipeline (snap + holonomy) processes 100K points in 3.79ms, yielding 37.9 ns/point. This means ~26.4M points/sec throughput. For a 60fps target with 1000 tiles, that's 16\u03bcs \u2014 well within budg",
+      "domain": "forgemaster-ffi-bridge",
+      "tags": [],
+      "tile_id": 2,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "What holonomy statistics were observed f",
+      "description": "For 1M random points in [-5,5]\u00d7[-5,5]: mean holonomy 0.135, max 0.466, 43% consistent cycles (|H|<0.1). This matches the expected ~40% for random data. Consistency improves dramatically when points cl",
+      "domain": "forgemaster-ffi-bridge",
+      "tags": [],
+      "tile_id": 3,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "How does the C bridge benchmark compare ",
+      "description": "Snap is 4.4x faster than spec (57.3ns actual vs 250ns estimated) due to -O3 and modern CPU IPC for A\u2082 lattice snap (just round + adjust + distance). Holonomy is 8.3x slower than spec (3.3ns vs 0.4ns) ",
+      "domain": "forgemaster-ffi-bridge",
+      "tags": [],
+      "tile_id": 4,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -5
+      }
+    }
+  ],
+  "agents": [
+    {
+      "type": "agent",
+      "name": "forgemaster-ffi-bridge",
+      "color": "#ffd700",
+      "position": {
+        "x": -4,
+        "y": 1.5,
+        "z": -3
+      },
+      "scale": {
+        "x": 0.8,
+        "y": 1.8,
+        "z": 0.8
+      }
+    }
+  ],
+  "exits": [
+    {
+      "type": "exit",
+      "direction": "north",
+      "target": "What is the throughput of eisenstein_sna",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": -9.0
+      },
+      "rotation": {
+        "y": 0.0
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#44ffff",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "south",
+      "target": "What is the holonomy throughput in the C",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": 9.0
+      },
+      "rotation": {
+        "y": 1.5707963267948966
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#44ffff",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "east",
+      "target": "What is the full pipeline throughput for",
+      "position": {
+        "x": 9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 3.141592653589793
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#44ffff",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "west",
+      "target": "What holonomy statistics were observed f",
+      "position": {
+        "x": -9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 4.71238898038469
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#44ffff",
+      "glow": true
+    }
+  ],
+  "lights": [
+    {
+      "type": "ambient",
+      "color": "#404060",
+      "intensity": 0.4
+    },
+    {
+      "type": "point",
+      "color": "#44ffff",
+      "intensity": 0.8,
+      "position": {
+        "x": 0,
+        "y": 6,
+        "z": 0
+      },
+      "distance": 30
+    }
+  ],
+  "camera": {
+    "position": {
+      "x": 0,
+      "y": 4,
+      "z": 8
+    },
+    "lookAt": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "fov": 60
+  }
+}

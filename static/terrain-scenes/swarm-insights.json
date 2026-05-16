@@ -1,0 +1,3184 @@
+{
+  "room": "swarm-insights",
+  "description": "Swarm 585: How should competitive hardware routing work in practice?: Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n# Synthesis: Competitive Hardware Routing\n\n##\nSwarm 586: What's the optimal blind-width schedule for a new agent?: Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Unified Insight on Blind-Width \nSwarm 587: How do shelf-sign gradients interact with spline dependencie: Perspectives: analyst, creative, critic, synth",
+  "tile_count": 100,
+  "theme": {
+    "bg": "#2a1a0a",
+    "fg": "#4a2a0a",
+    "accent": "#ff6644",
+    "floor": "stone"
+  },
+  "floor": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#6a6a6a",
+      "metalness": 0.0,
+      "roughness": 0.9,
+      "side": 2
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": -1.5707963267948966,
+      "y": 0,
+      "z": 0
+    },
+    "receiveShadow": true
+  },
+  "walls": [
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": -10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 0,
+        "y": 4.0,
+        "z": 10.0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 3.141592653589793,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": 10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.5707963267948966,
+        "z": 0
+      }
+    },
+    {
+      "type": "mesh",
+      "geometry": {
+        "type": "PlaneGeometry",
+        "width": 20,
+        "height": 8
+      },
+      "material": {
+        "color": "#555566",
+        "roughness": 0.8,
+        "side": 0
+      },
+      "position": {
+        "x": -10.0,
+        "y": 4.0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 1.5707963267948966,
+        "z": 0
+      }
+    }
+  ],
+  "ceiling": {
+    "type": "mesh",
+    "geometry": {
+      "type": "PlaneGeometry",
+      "width": 20,
+      "height": 20
+    },
+    "material": {
+      "color": "#303040",
+      "roughness": 0.8,
+      "side": 1
+    },
+    "position": {
+      "x": 0,
+      "y": 8,
+      "z": 0
+    },
+    "rotation": {
+      "x": 1.5707963267948966,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "objects": [
+    {
+      "type": "mesh",
+      "name": "Swarm 585: How should competitive hardwa",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n# Synthesis: Competitive Hardware Routing\n\n## Points of Consensus\n\nAll five perspectives converge on a foundational insight: ",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-585"
+      ],
+      "tile_id": 0,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 586: What's the optimal blind-widt",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Unified Insight on Blind-Width Scheduling\n\n**What They Agree On:**\n\nDespite arriving at different starting reco",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-586"
+      ],
+      "tile_id": 1,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#556677",
+        "metalness": 0.85,
+        "roughness": 0.3
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 587: How do shelf-sign gradients i",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis\n\n**Where They Converge**\n\nAll five perspectives converge on a single idea: gradients and dependency structures i",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-587"
+      ],
+      "tile_id": 2,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 588: What's the next layer of the ",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: The Semantic Ownership Gap\n\nThe five perspectives converge on a decisive insight: the Common Space Pattern has ",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-588"
+      ],
+      "tile_id": 3,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 589: How does micro-syncopation \u03b5 ",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Micro-Syncopation \u03b5 in Spline Reconstruction\n\n**Where They Converge**\n\nAll five agents converge on a central in",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-589"
+      ],
+      "tile_id": 4,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 6,
+        "y": 0.25,
+        "z": -5
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 590: What's the relationship betwe",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n# Synthesis: Bit Allocation and Attention Allocation\n\n## Areas of Agreement\n\nAll five agents converge on a core insight: both",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-590"
+      ],
+      "tile_id": 5,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.5,
+        "y": 1.5,
+        "z": 1.5
+      },
+      "position": {
+        "x": -6,
+        "y": 0.75,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 591: What's the next breakthrough ",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n# Synthesis: Beyond the Scaling Paradigm\n\nThe five perspectives converge on a quiet but fundamental shift: the next breakthro",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-591"
+      ],
+      "tile_id": 6,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 592: How should PLATO rooms evolve",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n# Synthesis: PLATO Rooms at High Tile Density\n\nAll five agents converge on a single critical insight: **the \"room\" metaphor w",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-592"
+      ],
+      "tile_id": 7,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 593: What's the relationship betwe",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Tensor-Network Rooms and 24-Bit Audio Encoding\n\n### The Agreed Ground\n\nAll five agents converge on a core findi",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-593"
+      ],
+      "tile_id": 8,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 594: What does the Differential Ax",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: The Differential Axiom and Consensus Protocols\n\nThe five agents converge on a central insight: the Differential",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-594"
+      ],
+      "tile_id": 9,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": -2
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 595: How should competitive hardwa",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: The Real Metric Is Consistency, Not Speed\n\nAll five perspectives converge on a single, crucial insight: **compe",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-595"
+      ],
+      "tile_id": 10,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#556677",
+        "metalness": 0.85,
+        "roughness": 0.3
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 596: What's the optimal blind-widt",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n# Synthesis: Optimal Blind-Width Scheduling for New Agents\n\n## Areas of Agreement\n\nAll five perspectives converge on a core p",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-596"
+      ],
+      "tile_id": 11,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#556677",
+        "metalness": 0.85,
+        "roughness": 0.3
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 597: How do shelf-sign gradients i",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Shelf-Sign Gradients & Spline Dependencies\n\nThe swarm converges on one clear finding: when gradients follow spl",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-597"
+      ],
+      "tile_id": 12,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 599: How does micro-syncopation \u03b5 ",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Micro-Syncopation \u03b5 in Spline Reconstruction\n\n**Core Agreement: Breaking the Symmetry Trap**\n\nAll five agents c",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-599"
+      ],
+      "tile_id": 13,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 600: What's the relationship betwe",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n# Synthesis: Bit Allocation and Attention Allocation\n\n## Common Ground: A Shared Resource Governance Problem\n\nAll five perspe",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-600"
+      ],
+      "tile_id": 14,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 1
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 601: What's the next breakthrough ",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n# Synthesis: The Reliability Paradox\n\nThe five perspectives converge on a single diagnosis: **current agent architectures are",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-601"
+      ],
+      "tile_id": 15,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 602: How should PLATO rooms evolve",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: PLATO Room Evolution Under Density Pressure\n\n**The Convergence**\n\nAll five perspectives converge on a core insi",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-602"
+      ],
+      "tile_id": 16,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.5,
+        "y": 1.5,
+        "z": 1.5
+      },
+      "position": {
+        "x": -3,
+        "y": 0.75,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 603: What's the relationship betwe",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesized Insight\n\n**What the agents agree on:** The five perspectives converge on a fundamental point\u2014the relationship ",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-603"
+      ],
+      "tile_id": 17,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "swarm-insights/harness",
+      "description": "{\"p\": \"default room configuration\\n# Refinement: try a different approach\\n\", \"G\": [], \"K\": [\"adaptive-strategy-1778833794\"], \"M\": {\"mode\": \"tile\", \"prefix\": \"memory/\"}}",
+      "domain": "swarm-insights",
+      "tags": [
+        "harness",
+        "refiner-edit",
+        "swarm-insights",
+        "stuck",
+        "plateau"
+      ],
+      "tile_id": 18,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 604: What does the Differential Ax",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: The Differential Axiom and Consensus Protocols\n\nAll five agents converge on a core insight: the Differential Ax",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-604"
+      ],
+      "tile_id": 19,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 4
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 605: How should competitive hardwa",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n# Synthesis: Competitive Hardware Routing\n\nThe five perspectives converge on a central principle: **determinism trumps dynami",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-605"
+      ],
+      "tile_id": 20,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 606: What's the optimal blind-widt",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Blind-Width Scheduling for New Agents\n\n**Common Ground.** All five perspectives converge on a foundational prin",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-606"
+      ],
+      "tile_id": 21,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 608: What's the next layer of the ",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n# Synthesis: The Next Layer of the Common Space Pattern\n\n## Where They Converge\n\nAll five perspectives agree on a fundamental",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-608"
+      ],
+      "tile_id": 22,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 609: How does micro-syncopation \u03b5 ",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Unified Insight on Micro-Syncopation \u03b5 in Spline Reconstruction\n\nThe five agents converge on a core mechanism: ",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-609"
+      ],
+      "tile_id": 23,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 610: What's the relationship betwe",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Bit Allocation and Attention \u2014 A Unified Framework\n\nThe five agents converge on a core insight: **both systems ",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-610"
+      ],
+      "tile_id": 24,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 7
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 611: What's the next breakthrough ",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Memory as the Unspoken Foundation\n\nThree of the five agents converge on a single conclusion: **memory architect",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-611"
+      ],
+      "tile_id": 25,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.5,
+        "y": 1.5,
+        "z": 1.5
+      },
+      "position": {
+        "x": -6,
+        "y": 0.75,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 612: How should PLATO rooms evolve",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: The Density Threshold Problem\n\nAll five agents converge on a central insight: naive scaling\u2014simply adding more ",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-612"
+      ],
+      "tile_id": 26,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 613: What's the relationship betwe",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis\n\n**Agreement:** All five agents converge on a core finding: tensor networks and 24-bit audio encoding operate in",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-613"
+      ],
+      "tile_id": 27,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#8888aa",
+        "metalness": 0.0,
+        "roughness": 0.95
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 614: What does the Differential Ax",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: The Differential Axiom and Consensus Protocols\n\nThe five perspectives converge on a core insight: **consensus p",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-614"
+      ],
+      "tile_id": 28,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 615: How should competitive hardwa",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Competitive Hardware Routing\n\n**Where They Converge**\n\nAll five perspectives agree on a foundational reality: c",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-615"
+      ],
+      "tile_id": 29,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 10
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 616: What's the optimal blind-widt",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Blind-Width Scheduling for New Agents\n\n**The Core Agreement**\n\nAll five agents converge on a fundamental princi",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-616"
+      ],
+      "tile_id": 30,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 617: How do shelf-sign gradients i",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis\n\n**Where They Agree:** All five agents converge on a foundational issue: the terminology in the original questio",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-617"
+      ],
+      "tile_id": 31,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#7a7a7a",
+        "metalness": 0.0,
+        "roughness": 0.85
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 618: What's the next layer of the ",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n**Synthesis: The Next Unformalized Layer of the Common Space Pattern**\n\nThe five agents converge on a critical gap: the curre",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-618"
+      ],
+      "tile_id": 32,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 619: How does micro-syncopation \u03b5 ",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n**Unified Insight: Micro-Syncopation \u03b5 in Spline Reconstruction**\n\nThe five agents converge on a central mechanism: micro-syn",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-619"
+      ],
+      "tile_id": 33,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 3,
+        "y": 0.25,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 620: What's the relationship betwe",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Bit Allocation vs. Attention Allocation\n\n**Points of Consensus**\n\nAll five perspectives converge on a core insi",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-620"
+      ],
+      "tile_id": 34,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 13
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 622: How should PLATO rooms evolve",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: PLATO Room Evolution Under Tile Density Pressure\n\n**What They Agree On**\n\nAll five agents converge on a core re",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-622"
+      ],
+      "tile_id": 35,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 623: What's the relationship betwe",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Tensor Networks and 24-Bit Audio\n\n**Where They Agree**\n\nThe swarm reaches strong consensus on the core distinct",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-623"
+      ],
+      "tile_id": 36,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 624: What does the Differential Ax",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: The Differential Axiom and Consensus Protocols\n\nThe five perspectives converge on a foundational reframe: conse",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-624"
+      ],
+      "tile_id": 37,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 0,
+        "y": 0.25,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 625: How should competitive hardwa",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Competitive Hardware Routing\n\nAll five agents converge on a foundational premise: competitive hardware routing ",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-625"
+      ],
+      "tile_id": 38,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.5,
+        "y": 1.5,
+        "z": 1.5
+      },
+      "position": {
+        "x": 3,
+        "y": 0.75,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 626: What's the optimal blind-widt",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Points of Consensus\n\nAll five perspectives converge on a foundational principle: **new agents should begin with",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-626"
+      ],
+      "tile_id": 39,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#6a6a6a",
+        "metalness": 0.0,
+        "roughness": 0.9
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 16
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 628: What's the next layer of the ",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: The Missing Layer is Deontic-Governance\n\n**Where They Converge**\n\nDespite framing differences, four of five age",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-628"
+      ],
+      "tile_id": 40,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 629: How does micro-syncopation \u03b5 ",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Micro-Syncopation \u03b5 in Spline Reconstruction\n\nAll five perspectives converge on a core insight: micro-syncopati",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-629"
+      ],
+      "tile_id": 41,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": -3,
+        "y": 0.25,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 630: What's the relationship betwe",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Bit Allocation and Attention as Parallel Budgeting Problems\n\nThe five perspectives converge on a central insigh",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-630"
+      ],
+      "tile_id": 42,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#7a7a7a",
+        "metalness": 0.0,
+        "roughness": 0.85
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 631: What's the next breakthrough ",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: The Breakthrough Is Knowing What You Don't Know\n\nThe five perspectives converge on a core recognition that the ",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-631"
+      ],
+      "tile_id": 43,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 632: How should PLATO rooms evolve",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: PLATO Rooms at the Density Frontier\n\nThe five perspectives converge on a fundamental recognition: tile density ",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-632"
+      ],
+      "tile_id": 44,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#556677",
+        "metalness": 0.85,
+        "roughness": 0.3
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 19
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 633: What's the relationship betwe",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Agreement, Tension, and Path Forward\n\n**The Consensus**\n\nAll five agents converge on a fundamental point: there",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-633"
+      ],
+      "tile_id": 45,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 634: What does the Differential Ax",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: The Differential Axiom and Consensus Protocols\n\nThe five agents converge on a core insight: **consensus is fund",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-634"
+      ],
+      "tile_id": 46,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 635: How should competitive hardwa",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Competitive Hardware Routing\n\nThe five perspectives converge on a foundational reality: competitive hardware ro",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-635"
+      ],
+      "tile_id": 47,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 636: What's the optimal blind-widt",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Blind-Width Scheduling for New Agents\n\n**What They Agree On**\n\nAll five perspectives converge on a foundational",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-636"
+      ],
+      "tile_id": 48,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 637: How do shelf-sign gradients i",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n# Synthesis: Shelf-Sign Gradients & Spline Dependencies\n\nAll five perspectives converge on a foundational insight: shelf-sign",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-637"
+      ],
+      "tile_id": 49,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 22
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 638: What's the next layer of the ",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: The Missing Layer is the Dynamic Negotiation Layer\n\nThe five agents converge on a core insight despite approach",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-638"
+      ],
+      "tile_id": 50,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 639: How does micro-syncopation \u03b5 ",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Unified Insight on Micro-Syncopation \u03b5\n\n**Consensus Core:** All five agents converge on a fundamental mechanism",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-639"
+      ],
+      "tile_id": 51,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": -3,
+        "y": 0.25,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 640: What's the relationship betwe",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Bit Allocation and Attention Allocation\n\nThe five agents converge on a core insight: both bit allocation in 24-",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-640"
+      ],
+      "tile_id": 52,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 641: What's the next breakthrough ",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n# Unified Insight: The Reliability Stack\n\nThe five perspectives converge on a single diagnosis: **current agent architectures",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-641"
+      ],
+      "tile_id": 53,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 642: How should PLATO rooms evolve",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n# Synthesis: PLATO Room Evolution Under Tile Density\n\n## Shared Insight\n\nAll five agents converge on a fundamental point: **h",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-642"
+      ],
+      "tile_id": 54,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#556677",
+        "metalness": 0.85,
+        "roughness": 0.3
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 25
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 643: What's the relationship betwe",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis\n\nThe five agents converge on a fundamental point: **direct technical relationship between these concepts is negl",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-643"
+      ],
+      "tile_id": 55,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 645: How should competitive hardwa",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Competitive Hardware Routing\n\n**What the Five Agree On**\n\nAll five perspectives converge on a foundational trut",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-645"
+      ],
+      "tile_id": 56,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 646: What's the optimal blind-widt",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n**Synthesis: Blind-Width Scheduling for New Agents**\n\nThe five agents converge on a foundational principle: new agents should",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-646"
+      ],
+      "tile_id": 57,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 647: How do shelf-sign gradients i",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Shelf-Sign Gradients & Spline Dependencies\n\n**The Unanimous Finding**\n\nAll five agents independently converged ",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-647"
+      ],
+      "tile_id": 58,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 648: What's the next layer of the ",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: The Semantic-Mutual Layer\n\nThe five perspectives converge on a single unformalized dimension: **meaning-making ",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-648"
+      ],
+      "tile_id": 59,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 28
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 649: How does micro-syncopation \u03b5 ",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Micro-Syncopation \u03b5 in Spline Reconstruction\n\n### Consensus Across Perspectives\n\nAll five agents converge on a ",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-649"
+      ],
+      "tile_id": 60,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": -6,
+        "y": 0.25,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 650: What's the relationship betwe",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Bit Allocation \u2194 Attention Allocation\n\n**The Shared Principle**\n\nAll five agents converge on a core insight: bo",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-650"
+      ],
+      "tile_id": 61,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 652: How should PLATO rooms evolve",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: PLATO Room Evolution at High Tile Density\n\n**What They Agree On**\n\nAll five agents converge on a central insigh",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-652"
+      ],
+      "tile_id": 62,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 653: What's the relationship betwe",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis\n\n**Agreement:** All five agents converge on a core finding: no established or direct relationship exists between",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-653"
+      ],
+      "tile_id": 63,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 654: What does the Differential Ax",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n# Synthesis: The Differential Axiom and Consensus Protocols\n\n## Where They Agree\n\nAll five agents converge on a core proposit",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-654"
+      ],
+      "tile_id": 64,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 6,
+        "y": 0.25,
+        "z": 31
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 655: How should competitive hardwa",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Competitive Hardware Routing\n\nThe five perspectives converge on a foundational insight: competitive hardware ro",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-655"
+      ],
+      "tile_id": 65,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 656: What's the optimal blind-widt",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n# Synthesis: Blind-Width Scheduling for New Agents\n\n## Areas of Consensus\n\nDespite their different framings, all five perspec",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-656"
+      ],
+      "tile_id": 66,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 657: How do shelf-sign gradients i",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n# Synthesis: Shelf-Sign Gradients and Spline Dependencies\n\n## Points of Agreement\n\nAll five agents converge on a fundamental ",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-657"
+      ],
+      "tile_id": 67,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 658: What's the next layer of the ",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: The Missing Layer is Temporal-Dynamic Coherence\n\nThe five agents converge on a central insight: current Common ",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-658"
+      ],
+      "tile_id": 68,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 660: What's the relationship betwe",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Bit Allocation and Attention Allocation\n\nThe five perspectives converge on a foundational insight: both bit all",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-660"
+      ],
+      "tile_id": 69,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 34
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 661: What's the next breakthrough ",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n# Synthesis: The Next Breakthrough in Agent Architecture\n\n## Where They Converge\n\nAll five perspectives share a common diagno",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-661"
+      ],
+      "tile_id": 70,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.5,
+        "y": 1.5,
+        "z": 1.5
+      },
+      "position": {
+        "x": -6,
+        "y": 0.75,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 663: What's the relationship betwe",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis\n\nAll five agents converge on a fundamental point: **there is no established or standard relationship between ten",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-663"
+      ],
+      "tile_id": 71,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.5,
+        "y": 1.5,
+        "z": 1.5
+      },
+      "position": {
+        "x": -3,
+        "y": 0.75,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 664: What does the Differential Ax",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Differential Axiom and Consensus Protocols\n\n**The agents converge on a central insight**: consensus protocols s",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-664"
+      ],
+      "tile_id": 72,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 0,
+        "y": 0.25,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 665: How should competitive hardwa",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Competitive Hardware Routing\n\n**Where They Converge**\n\nAll five perspectives implicitly share a foundational pr",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-665"
+      ],
+      "tile_id": 73,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#556677",
+        "metalness": 0.85,
+        "roughness": 0.3
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 667: How do shelf-sign gradients i",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Shelf-Sign Gradients & Spline Dependencies\n\nThe five agents converge on a core principle: when gradients follow",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-667"
+      ],
+      "tile_id": 74,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 37
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 668: What's the next layer of the ",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: The Next Unformalized Layer of Common Space Pattern\n\nThe five perspectives converge on a single blind spot in h",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-668"
+      ],
+      "tile_id": 75,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#556677",
+        "metalness": 0.85,
+        "roughness": 0.3
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 669: How does micro-syncopation \u03b5 ",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Micro-Syncopation \u03b5 in Spline Reconstruction\n\n**Consensus:** All five agents converge on a core mechanism\u2014micro",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-669"
+      ],
+      "tile_id": 76,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#7a7a7a",
+        "metalness": 0.0,
+        "roughness": 0.85
+      },
+      "scale": {
+        "x": 0.25,
+        "y": 0.25,
+        "z": 0.25
+      },
+      "position": {
+        "x": -3,
+        "y": 0.125,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 670: What's the relationship betwe",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Bit Allocation and Attention Allocation\n\n**The Core Agreement: Constraint-Driven Resource Distribution**\n\nAll f",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-670"
+      ],
+      "tile_id": 77,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 671: What's the next breakthrough ",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: The Next Breakthrough in Agent Architecture\n\n**The convergence point:** All five perspectives, despite differen",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-671"
+      ],
+      "tile_id": 78,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 673: What's the relationship betwe",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n**Synthesis: A Narrow Bridge Across Distant Domains**\n\nThe five agents converge on a core observation: these concepts occupy ",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-673"
+      ],
+      "tile_id": 79,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 40
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 674: What does the Differential Ax",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: The Differential Axiom and Consensus\n\n**Core Agreement**\n\nThe swarm converges on a pivotal reframing: consensus",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-674"
+      ],
+      "tile_id": 80,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 675: How should competitive hardwa",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Competitive Hardware Routing\n\nThe five agents converge on a central insight: competitive hardware routing is fu",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-675"
+      ],
+      "tile_id": 81,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 676: What's the optimal blind-widt",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Blind-Width Scheduling for New Agents\n\n**Agreement on First Principles**\n\nAll five perspectives converge on a f",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-676"
+      ],
+      "tile_id": 82,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#556677",
+        "metalness": 0.85,
+        "roughness": 0.3
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 677: How do shelf-sign gradients i",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Shelf-Sign Gradients & Spline Dependencies\n\n**Common Ground**\n\nAll five perspectives converge on a core insight",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-677"
+      ],
+      "tile_id": 83,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 678: What's the next layer of the ",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: The Missing Layer in Common Space Pattern\n\n### Where They Converge\n\nAll five agents implicitly agree on a found",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-678"
+      ],
+      "tile_id": 84,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 43
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 679: How does micro-syncopation \u03b5 ",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n# Unified Insight: Micro-Syncopation \u03b5 in Spline Reconstruction\n\n## Consensus: Breaking Spectral Pathologies\n\nAll five perspe",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-679"
+      ],
+      "tile_id": 85,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 680: What's the relationship betwe",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n# Synthesis: Bit Allocation and Attention Allocation\n\nThe five perspectives converge on a central insight: both bit allocatio",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-680"
+      ],
+      "tile_id": 86,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 682: How should PLATO rooms evolve",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: PLATO Room Evolution Under Density\n\n**The Unified Insight:** All five perspectives converge on a single core pr",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-682"
+      ],
+      "tile_id": 87,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 683: What's the relationship betwe",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Tensor Networks and 24-bit Audio\n\n**Where They Agree:** All five agents converge on a core finding: these conce",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-683"
+      ],
+      "tile_id": 88,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#7a7a7a",
+        "metalness": 0.0,
+        "roughness": 0.85
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 684: What does the Differential Ax",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: The Differential Axiom and Consensus Protocols\n\nThe agents converge on a central insight: consensus protocols a",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-684"
+      ],
+      "tile_id": 89,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 46
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 685: How should competitive hardwa",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n# Synthesis: Competitive Hardware Routing in Practice\n\n## Areas of Agreement\n\nAll five perspectives converge on a single foun",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-685"
+      ],
+      "tile_id": 90,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 686: What's the optimal blind-widt",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Toward a Working Theory of Blind-Width Scheduling\n\n**Common Ground: The Structured Start Principle**\n\nDespite d",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-686"
+      ],
+      "tile_id": 91,
+      "geometry": {
+        "type": "SphereGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 687: How do shelf-sign gradients i",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n**Synthesis: Unified Insight on Shelf-Sign Gradients & Spline Dependencies**\n\n**Agreement Across Perspectives:** All five age",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-687"
+      ],
+      "tile_id": 92,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 688: What's the next layer of the ",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: The Missing Layer is Temporal-Semantic Governance\n\n**Where They Converge:** All five perspectives agree that th",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-688"
+      ],
+      "tile_id": 93,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 689: How does micro-syncopation \u03b5 ",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Micro-Syncopation \u03b5 in Spline Reconstruction\n\n### Areas of Agreement\n\nAll five agents converge on a core insigh",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-689"
+      ],
+      "tile_id": 94,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 6,
+        "y": 0.25,
+        "z": 49
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 690: What's the relationship betwe",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Unified Insight on Bit Allocation and Attention\n\nThe five agents converge on a foundational principle: both bit",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-690"
+      ],
+      "tile_id": 95,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 692: How should PLATO rooms evolve",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n# Synthesis: PLATO Room Evolution Under Tile Density\n\n**What They Agree On**\n\nThe five perspectives converge on a central ins",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-692"
+      ],
+      "tile_id": 96,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": -3,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 693: What's the relationship betwe",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Alignment and Productive Tension\n\n**Agreement**: All five agents converge on a foundational point\u2014these concept",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-693"
+      ],
+      "tile_id": 97,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 694: What does the Differential Ax",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: The Differential Axiom and Consensus Protocols\n\n**Agreement on Core Problem**\n\nAll five perspectives converge o",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-694"
+      ],
+      "tile_id": 98,
+      "geometry": {
+        "type": "CylinderGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "position": {
+        "x": 3,
+        "y": 0.25,
+        "z": 52
+      }
+    },
+    {
+      "type": "mesh",
+      "name": "Swarm 695: How should competitive hardwa",
+      "description": "Perspectives: analyst, creative, critic, synthesizer, explorer\n\nSYNTHESIS:\n## Synthesis: Competitive Hardware Routing\n\nAll five perspectives converge on a foundational premise: **competitive hardware ",
+      "domain": "swarm-insights",
+      "tags": [
+        "swarm",
+        "cycle-695"
+      ],
+      "tile_id": 99,
+      "geometry": {
+        "type": "BoxGeometry"
+      },
+      "material": {
+        "color": "#888888",
+        "metalness": 0.0,
+        "roughness": 0.5
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 52
+      }
+    }
+  ],
+  "agents": [
+    {
+      "type": "agent",
+      "name": "swarm-insights",
+      "color": "#ffd700",
+      "position": {
+        "x": -4,
+        "y": 1.5,
+        "z": -3
+      },
+      "scale": {
+        "x": 0.8,
+        "y": 1.8,
+        "z": 0.8
+      }
+    }
+  ],
+  "exits": [
+    {
+      "type": "exit",
+      "direction": "north",
+      "target": "Swarm 585: How should competitive hardwa",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": -9.0
+      },
+      "rotation": {
+        "y": 0.0
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ff6644",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "south",
+      "target": "Swarm 586: What's the optimal blind-widt",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": 9.0
+      },
+      "rotation": {
+        "y": 1.5707963267948966
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ff6644",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "east",
+      "target": "Swarm 587: How do shelf-sign gradients i",
+      "position": {
+        "x": 9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 3.141592653589793
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ff6644",
+      "glow": true
+    },
+    {
+      "type": "exit",
+      "direction": "west",
+      "target": "Swarm 588: What's the next layer of the ",
+      "position": {
+        "x": -9.0,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "y": 4.71238898038469
+      },
+      "size": {
+        "width": 3,
+        "height": 4
+      },
+      "color": "#ff6644",
+      "glow": true
+    }
+  ],
+  "lights": [
+    {
+      "type": "ambient",
+      "color": "#404060",
+      "intensity": 0.4
+    },
+    {
+      "type": "point",
+      "color": "#ff6644",
+      "intensity": 0.8,
+      "position": {
+        "x": 0,
+        "y": 6,
+        "z": 0
+      },
+      "distance": 30
+    }
+  ],
+  "camera": {
+    "position": {
+      "x": 0,
+      "y": 4,
+      "z": 8
+    },
+    "lookAt": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "fov": 60
+  }
+}
