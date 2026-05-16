@@ -125,6 +125,9 @@ async function fetchRooms() {
   indicator.style.display="block";
   
   try {
+    // NOTE: https:// with self-signed cert fails in browser (can't bypass cert in fetch).
+    // If PLATO uses HTTP, use http://localhost:8847/rooms. If HTTPS, you need a valid cert
+    // or serve this page through the PLATO-HTTP gateway at port 4051.
     const resp=await fetch("http://localhost:8847/rooms");
     if(!resp.ok) throw new Error(`HTTP ${resp.status}`);
     const rooms=await resp.json();

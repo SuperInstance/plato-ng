@@ -16,9 +16,12 @@ Usage:
   curl localhost:8847/room/research_log/history | grep aider/tick
 """
 
-import json, urllib.request, subprocess, sys, os, time, uuid
+import json, urllib.request, subprocess, sys, os, time, uuid, ssl
 
-PLATO = "http://localhost:8847"
+PLATO = "https://localhost:8847"
+_SSL_CTX = ssl.create_default_context()
+_SSL_CTX.check_hostname = False
+_SSL_CTX.verify_mode = ssl.CERT_NONE
 AIDER = "/home/ubuntu/.local/bin/aider"
 WORK_DIR = "/tmp/aider-workspace"
 
@@ -28,12 +31,12 @@ def plato(q, a, tags):
     try:
         d = json.dumps(tile).encode()
         req = urllib.request.Request(f"{PLATO}/submit", data=d, headers={"Content-Type":"application/json"})
-        return json.loads(urllib.request.urlopen(req, timeout=10).read())
+        return json.loads(urllib.request.urlopen(req, timeout=10, context=_SSL_CTX).read())
     except: return {}
 
 def get_aider_tiles():
     try:
-        r = json.loads(urllib.request.urlopen(f"{PLATO}/room/research_log/history", timeout=10).read())
+        r = json.loads(urllib.request.urlopen(f"{PLATO}/room/research_log/history", timeout=10, context=_SSL_CTX).read())
         ts = r.get("tiles", []) if isinstance(r, dict) else r
         return [t for t in ts if "aider" in str(t.get("tags", []))]
     except: return []

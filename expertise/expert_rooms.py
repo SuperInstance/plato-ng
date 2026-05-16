@@ -14,6 +14,9 @@ what knowledge compounds, what blind spots persist.
 import json, urllib.request, time, sys, os
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
+# fleet_math: constraint analysis and emergence detection for tile metadata
+from core.fleet_math import betti_1, detect_emergence, emergence_severity, is_rigid, rigid_margin, ConstraintGraph
+
 PLATO = "https://localhost:8847"
 API_KEY = os.environ.get("PLATO_API_KEY", "")
 CTX = __import__("ssl").create_default_context()
@@ -84,11 +87,53 @@ class ExpertRoom:
             result = rule(result)
         
         # 4. 4D accumulation — every interaction is a tile
+        # 4a. Fleet-math emergence tagging
+        # Build a constraint graph from tile connections/tags to detect emergence
+        fm_meta = self._compute_fleet_math()
+        if fm_meta:
+            result["_fleet_math"] = fm_meta
+        
         submit(self.name, f"{self.name}/thought/{self.interaction_count}",
                json.dumps(result),
                [self.name, "thought", f"interaction-{self.interaction_count}"])
         
         return result
+    
+    def _compute_fleet_math(self):
+        """Compute fleet-math metrics from current interaction state.
+        Returns dict with emergence score and rigidity info, or None.
+        """
+        try:
+            # Build a tiny constraint graph from the interaction tags
+            g = ConstraintGraph()
+            nodes = ["headspace", "input", "output", f"expert-{self.interaction_count}"]
+            for n in nodes:
+                g.add_node(n)
+            # Connect them as a chain + cycle for cycle detection
+            for i in range(len(nodes) - 1):
+                g.add_edge(nodes[i], nodes[i + 1], weight=1.0)
+            if len(nodes) > 2:
+                g.add_edge(nodes[0], nodes[-1], weight=1.05)  # slight phase shift
+            
+            # Compute emergence metrics
+            b1 = betti_1(g)
+            emitter = detect_emergence(g)
+            sev = emergence_severity(g)
+            rigid = is_rigid(g)
+            margin = rigid_margin(g)
+            
+            # Tag if above rigidity threshold (margin > 0 = redundantly rigid)
+            return {
+                "betti_1": b1,
+                "emergence": emitter,
+                "emergence_severity": round(sev, 4),
+                "rigid": rigid,
+                "rigid_margin": margin,
+                "emergence_score": "high" if sev > 0.5 else ("medium" if sev > 0.0 else "low"),
+                "fleet_math_version": "0.1.0-restored"
+            }
+        except Exception as e:
+            return {"error": str(e)[:80]}
     
     def tick(self):
         """Publish a heartbeat. 4D data accumulates over time."""

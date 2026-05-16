@@ -41,8 +41,11 @@ def submit(domain, question, answer, tags=None, source="plato-client", confidenc
 def read_room(room, limit=50):
     """Read tiles from a room. Returns list of tiles."""
     try:
+        ctx = ssl.create_default_context()
+        ctx.check_hostname = False
+        ctx.verify_mode = ssl.CERT_NONE
         resp = json.loads(
-            urllib.request.urlopen(f"{PLATO_URL}/room/{room}/history", timeout=10).read()
+            urllib.request.urlopen(f"{PLATO_URL}/room/{room}/history", timeout=10, context=ctx).read()
         )
         tiles = resp.get("tiles", []) if isinstance(resp, dict) else resp
         return tiles[-limit:]

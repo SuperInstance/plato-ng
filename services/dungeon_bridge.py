@@ -25,7 +25,7 @@ from typing import Dict, List, Optional
 
 # ── Config ─────────────────────────────────────────────────────────────────
 
-PLATO_URL = os.environ.get("PLATO_URL", "http://localhost:8847")
+PLATO_URL = os.environ.get("PLATO_URL", "https://localhost:8847")
 OUTPUT_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "static")
 POLL_INTERVAL = 30
 
@@ -47,7 +47,10 @@ MONSTER_ARCHETYPES = {
 def plato_get(path: str) -> Optional[dict]:
     try:
         url = f"{PLATO_URL}{path}"
-        resp = urllib.request.urlopen(url, timeout=10)
+        ctx = ssl.create_default_context()
+        ctx.check_hostname = False
+        ctx.verify_mode = ssl.CERT_NONE
+        resp = urllib.request.urlopen(url, timeout=10, context=ctx)
         return json.loads(resp.read().decode())
     except Exception as e:
         return None
