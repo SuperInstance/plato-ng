@@ -1,0 +1,77 @@
+{
+  "name": "Crush Analyze \u2192 Aider Fix",
+  "description": "Submit code to Crush for analysis. If issues found, route to Aider for fixes.",
+  "nodes": [
+    {
+      "name": "PLATO Crush",
+      "type": "plato_crush",
+      "position": [
+        250,
+        300
+      ],
+      "parameters": {
+        "task": "={{$json.code}}",
+        "context": "={{$json.context}}"
+      },
+      "inputs": [
+        "main"
+      ],
+      "outputs": [
+        "main"
+      ]
+    },
+    {
+      "name": "Check Issues",
+      "type": "plato_conservation",
+      "position": [
+        500,
+        300
+      ],
+      "parameters": {
+        "tiles": "={{$json.tiles}}"
+      },
+      "inputs": [
+        "main"
+      ],
+      "outputs": [
+        "main"
+      ]
+    },
+    {
+      "name": "PLATO Aider",
+      "type": "plato_aider",
+      "position": [
+        750,
+        300
+      ],
+      "parameters": {
+        "task": "={{$json.fix_task}}",
+        "repo": "={{$json.repo_path}}"
+      },
+      "inputs": [
+        "main"
+      ],
+      "outputs": [
+        "main"
+      ]
+    }
+  ],
+  "connections": {
+    "PLATO Crush": {
+      "main": [
+        [
+          "Check Issues",
+          "main"
+        ]
+      ]
+    },
+    "Check Issues": {
+      "main": [
+        [
+          "PLATO Aider",
+          "main"
+        ]
+      ]
+    }
+  }
+}

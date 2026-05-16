@@ -23,9 +23,13 @@ Usage:
   curl localhost:8847/room/research_log/history | grep openhands/fail
 """
 
-import json, urllib.request, subprocess, sys, os, time, uuid, threading, re
+import json, urllib.request, subprocess, sys, os, time, uuid, threading, re, ssl
 
-PLATO = "http://localhost:8847"
+_SSL_CTX = ssl.create_default_context()
+_SSL_CTX.check_hostname = False
+_SSL_CTX.verify_mode = ssl.CERT_NONE
+
+PLATO = "https://localhost:8847"
 DOMAIN = "research_log"
 
 # Safety harness limits
@@ -57,7 +61,7 @@ def plato(q, a, tags):
         req = urllib.request.Request(
             f"{PLATO}/submit", data=d, headers={"Content-Type": "application/json"}
         )
-        return json.loads(urllib.request.urlopen(req, timeout=10).read())
+        return json.loads(urllib.request.urlopen(req, timeout=10, context=_SSL_CTX).read())
     except Exception as e:
         return {"error": str(e)}
 
@@ -66,7 +70,7 @@ def get_plato_tiles(pattern=""):
     """Get tiles from PLATO history, optionally filtered by pattern."""
     try:
         r = json.loads(
-            urllib.request.urlopen(f"{PLATO}/room/{DOMAIN}/history", timeout=10).read()
+            urllib.request.urlopen(f"{PLATO}/room/{DOMAIN}/history", timeout=10, context=_SSL_CTX).read()
         )
         ts = r.get("tiles", []) if isinstance(r, dict) else r
         if pattern:

@@ -7,10 +7,14 @@ discover and call PLATO rooms as tools.
 Protocol: JSON-RPC 2.0 over stdin/stdout
 """
 
-import json, sys, urllib.request, time, os, re
+import json, sys, urllib.request, time, os, re, ssl
 from typing import Any
 
-PLATO = os.environ.get("PLATO_URL", "http://localhost:8847")
+_SSL_CTX = ssl.create_default_context()
+_SSL_CTX.check_hostname = False
+_SSL_CTX.verify_mode = ssl.CERT_NONE
+
+PLATO = os.environ.get("PLATO_URL", "https://localhost:8847")
 
 # ── MCP Protocol Types ──
 
@@ -98,13 +102,13 @@ def discover_rooms():
 # ── Tool Handlers ──
 
 def plato_api(endpoint: str) -> dict:
-    resp = json.loads(urllib.request.urlopen(f"{PLATO}/{endpoint}", timeout=10).read())
+    resp = json.loads(urllib.request.urlopen(f"{PLATO}/{endpoint}", timeout=10, context=_SSL_CTX).read())
     return resp
 
 def plato_post(data: dict) -> dict:
     req = urllib.request.Request(f"{PLATO}/submit", data=json.dumps(data).encode(),
         headers={"Content-Type": "application/json"})
-    return json.loads(urllib.request.urlopen(req, timeout=10).read())
+    return json.loads(urllib.request.urlopen(req, timeout=10, context=_SSL_CTX).read())
 
 HANDLERS = {}
 

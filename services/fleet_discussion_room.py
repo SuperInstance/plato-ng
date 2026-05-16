@@ -19,9 +19,13 @@ Usage:
   python3 services/fleet_discussion_room.py --one-round   # Single discussion cycle
 """
 
-import json, urllib.request, subprocess, sys, os, time, uuid, random
+import json, urllib.request, subprocess, sys, os, time, uuid, random, ssl
 
-PLATO = os.environ.get("PLATO_URL", "http://localhost:8847")
+_SSL_CTX = ssl.create_default_context()
+_SSL_CTX.check_hostname = False
+_SSL_CTX.verify_mode = ssl.CERT_NONE
+
+PLATO = os.environ.get("PLATO_URL", "https://localhost:8847")
 PLATO_KEY = os.environ.get("PLATO_API_KEY", "")
 
 # Each agent type gets a persona prompt for cross-domain thinking
@@ -114,7 +118,7 @@ def plato_submit(q, a, tags=None):
         headers = {"Content-Type": "application/json"}
         if PLATO_KEY: headers["Authorization"] = f"Bearer {PLATO_KEY}"
         req = urllib.request.Request(f"{PLATO}/submit", data=data, headers=headers)
-        return json.loads(urllib.request.urlopen(req, timeout=10).read())
+        return json.loads(urllib.request.urlopen(req, timeout=10, context=_SSL_CTX).read())
     except:
         return {}
 

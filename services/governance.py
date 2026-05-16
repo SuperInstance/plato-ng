@@ -50,8 +50,11 @@ def allowed_actions(role, room):
     return POLICIES.get(room, {}).get(role, [])
 
 if __name__ == "__main__":
-    import json, urllib.request
-    PLATO = "http://localhost:8847"
+    import json, urllib.request, ssl
+    _SSL_CTX = ssl.create_default_context()
+    _SSL_CTX.check_hostname = False
+    _SSL_CTX.verify_mode = ssl.CERT_NONE
+    PLATO = "https://localhost:8847"
     def submit(q, a, tags):
         tile = {"domain": "research_log", "question": q, "answer": str(a)[:1950],
                 "tags": tags, "source": "governance", "confidence": 0.99}
@@ -59,7 +62,7 @@ if __name__ == "__main__":
             data = json.dumps(tile).encode()
             req = urllib.request.Request(f"{PLATO}/submit", data=data,
                 headers={"Content-Type": "application/json"})
-            urllib.request.urlopen(req, timeout=10)
+            urllib.request.urlopen(req, timeout=10, context=_SSL_CTX)
         except: pass
 
     for role, info in ROLES.items():

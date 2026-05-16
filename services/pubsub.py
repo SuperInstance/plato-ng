@@ -11,9 +11,13 @@ Usage:
   events = poll_events("game/move")
 """
 
-import json, urllib.request, time
+import json, urllib.request, time, ssl
 
-PLATO = "http://localhost:8847"
+_SSL_CTX = ssl.create_default_context()
+_SSL_CTX.check_hostname = False
+_SSL_CTX.verify_mode = ssl.CERT_NONE
+
+PLATO = "https://localhost:8847"
 EVENT_ROOM = "event-bus"
 
 EVENT_TYPES = {
@@ -32,7 +36,7 @@ def submit(q, a, tags):
         data = json.dumps(tile).encode()
         req = urllib.request.Request(f"{PLATO}/submit", data=data,
             headers={"Content-Type": "application/json"})
-        return json.loads(urllib.request.urlopen(req, timeout=10).read())
+        return json.loads(urllib.request.urlopen(req, timeout=10, context=_SSL_CTX).read())
     except Exception as e:
         return {"error": str(e)}
 
@@ -63,7 +67,7 @@ def publish(event_type, payload, source_room):
 
 def poll_events(event_type, limit=20):
     try:
-        resp = json.loads(urllib.request.urlopen(f"{PLATO}/room/research_log/history", timeout=5).read())
+        resp = json.loads(urllib.request.urlopen(f"{PLATO}/room/research_log/history", timeout=5, context=_SSL_CTX).read())
         tiles = resp.get("tiles", []) if isinstance(resp, dict) else resp
         return [t for t in tiles if f"event/{event_type}" in t.get("question", "")]
     except:

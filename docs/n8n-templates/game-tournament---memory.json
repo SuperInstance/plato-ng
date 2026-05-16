@@ -1,0 +1,56 @@
+{
+  "name": "Game Tournament \u2192 Memory",
+  "description": "Run tic-tac-toe tournament between agents, store results in PLATO memory.",
+  "nodes": [
+    {
+      "name": "PLATO Tic-Tac-Toe",
+      "type": "plato_tic_tac_toe",
+      "position": [
+        250,
+        200
+      ],
+      "parameters": {
+        "strategy": "aggressive"
+      },
+      "inputs": [
+        "main"
+      ],
+      "outputs": [
+        "main"
+      ]
+    },
+    {
+      "name": "Record Move",
+      "type": "plato_memory",
+      "position": [
+        500,
+        200
+      ],
+      "parameters": {
+        "operation": "crystallize",
+        "content": "={{$json.board}}",
+        "valence": 0.7,
+        "tags": [
+          "game",
+          "tournament"
+        ]
+      },
+      "inputs": [
+        "main"
+      ],
+      "outputs": [
+        "main"
+      ]
+    }
+  ],
+  "connections": {
+    "PLATO Tic-Tac-Toe": {
+      "main": [
+        [
+          "Record Move",
+          "main"
+        ]
+      ]
+    }
+  }
+}

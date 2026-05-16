@@ -16,8 +16,12 @@ n8n node structure:
   - Credentials: PLATO API key (stored securely in n8n credential store)
 """
 
-import json, time, hashlib
+import json, time, hashlib, ssl
 from typing import Any, Optional
+
+_SSL_CTX = ssl.create_default_context()
+_SSL_CTX.check_hostname = False
+_SSL_CTX.verify_mode = ssl.CERT_NONE
 
 # ── Node Registry ──────────────────────────────────────────────────────────────
 
@@ -504,7 +508,7 @@ class OutputField:
 class PlatoBridgeClient:
     """Client for PLATO tile operations via n8n nodes."""
 
-    def __init__(self, base_url: str = "http://localhost:8847", api_key: str = None):
+    def __init__(self, base_url: str = "https://localhost:8847", api_key: str = None):
         self.base_url = base_url
         self.api_key = api_key or ""
 
@@ -538,7 +542,7 @@ class PlatoBridgeClient:
                 data=data,
                 headers=headers
             )
-            resp = json.loads(urllib.request.urlopen(req, timeout=10).read())
+            resp = json.loads(urllib.request.urlopen(req, timeout=10, context=_SSL_CTX).read())
             return {"success": True, "tile": resp}
         except Exception as e:
             return {"success": False, "error": str(e)}
@@ -550,7 +554,7 @@ class PlatoBridgeClient:
             req = urllib.request.Request(
                 f"{self.base_url}/room/{domain}/history?limit={limit}"
             )
-            resp = json.loads(urllib.request.urlopen(req, timeout=10).read())
+            resp = json.loads(urllib.request.urlopen(req, timeout=10, context=_SSL_CTX).read())
             tiles = resp.get("tiles", []) if isinstance(resp, dict) else resp
             return tiles
         except Exception as e:

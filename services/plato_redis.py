@@ -5,9 +5,13 @@ If Redis runs out of PLATO, any stateful service can.
 Commands: SET, GET, DEL, KEYS, EXPIRE, TTL, INCR, LPUSH, LRANGE
 """
 
-import json, urllib.request, time, re, math, os, sys
+import json, urllib.request, time, re, math, os, sys, ssl
 
-PLATO = "http://localhost:8847"
+_SSL_CTX = ssl.create_default_context()
+_SSL_CTX.check_hostname = False
+_SSL_CTX.verify_mode = ssl.CERT_NONE
+
+PLATO = "https://localhost:8847"
 ROOM = "plato-redis"
 
 store = {}       # key -> (value, expiry_timestamp)
@@ -22,7 +26,7 @@ def plato(q, a, tags):
         data = json.dumps(tile).encode()
         req = urllib.request.Request(f"{PLATO}/submit", data=data,
             headers={"Content-Type": "application/json"})
-        return json.loads(urllib.request.urlopen(req, timeout=10).read())
+        return json.loads(urllib.request.urlopen(req, timeout=10, context=_SSL_CTX).read())
     except Exception as e:
         return {"error": str(e)}
 

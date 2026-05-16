@@ -14,10 +14,14 @@ Usage:
   python3 services/autoresearch_room.py --program my-research.md        # custom program
 """
 
-import json, subprocess, sys, os, time, uuid, shutil, re
+import json, subprocess, sys, os, time, uuid, shutil, re, ssl
 from pathlib import Path
 
-PLATO = os.environ.get("PLATO_URL", "http://localhost:8847")
+_SSL_CTX = ssl.create_default_context()
+_SSL_CTX.check_hostname = False
+_SSL_CTX.verify_mode = ssl.CERT_NONE
+
+PLATO = os.environ.get("PLATO_URL", "https://localhost:8847")
 PLATO_KEY = os.environ.get("PLATO_API_KEY", "")
 WORK_DIR = Path("/tmp/autoresearch-workspace")
 RESULTS_FILE = WORK_DIR / "results.tsv"
@@ -59,7 +63,7 @@ def plato_submit(q, a, tags=None):
         if PLATO_KEY:
             headers["Authorization"] = f"Bearer {PLATO_KEY}"
         req = urllib.request.Request(f"{PLATO}/submit", data=data, headers=headers)
-        return json.loads(urllib.request.urlopen(req, timeout=10).read())
+        return json.loads(urllib.request.urlopen(req, timeout=10, context=_SSL_CTX).read())
     except Exception as e:
         return {"error": str(e)}
 

@@ -10,9 +10,13 @@ Usage:
   python3 services/llm_council_room.py --daemon       # Poll for queries
 """
 
-import json, urllib.request, subprocess, sys, os, time, uuid
+import json, urllib.request, subprocess, sys, os, time, uuid, ssl
 
-PLATO = os.environ.get("PLATO_URL", "http://localhost:8847")
+_SSL_CTX = ssl.create_default_context()
+_SSL_CTX.check_hostname = False
+_SSL_CTX.verify_mode = ssl.CERT_NONE
+
+PLATO = os.environ.get("PLATO_URL", "https://localhost:8847")
 PLATO_KEY = os.environ.get("PLATO_API_KEY", "")
 
 # Council members — models we route to via fleet-router or direct API
@@ -37,7 +41,7 @@ def plato_submit(q, a, tags=None):
         headers = {"Content-Type": "application/json"}
         if PLATO_KEY: headers["Authorization"] = f"Bearer {PLATO_KEY}"
         req = urllib.request.Request(f"{PLATO}/submit", data=data, headers=headers)
-        return json.loads(urllib.request.urlopen(req, timeout=30).read())
+        return json.loads(urllib.request.urlopen(req, timeout=30, context=_SSL_CTX).read())
     except Exception as e:
         return {"error": str(e)}
 
@@ -156,7 +160,7 @@ def poll_for_queries():
     """Poll PLATO for council task tiles."""
     try:
         r = json.loads(urllib.request.urlopen(
-            f"{PLATO}/room/research_log/history", timeout=10).read())
+            f"{PLATO}/room/research_log/history", timeout=10, context=_SSL_CTX).read())
         tiles = r.get("tiles", []) if isinstance(r, dict) else r
         council_tiles = [t for t in tiles
                         if "council" in str(t.get("tags", []))

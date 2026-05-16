@@ -15,9 +15,13 @@ Usage:
 API key: reads DEEPINFRA_API_KEY from env — NEVER hardcoded.
 """
 
-import json, urllib.request, subprocess, sys, os, time, uuid, textwrap, random
+import json, urllib.request, subprocess, sys, os, time, uuid, textwrap, random, ssl
 
-PLATO = "http://localhost:8847"
+_SSL_CTX = ssl.create_default_context()
+_SSL_CTX.check_hostname = False
+_SSL_CTX.verify_mode = ssl.CERT_NONE
+
+PLATO = "https://localhost:8847"
 AIDER = "/home/ubuntu/.local/bin/aider"
 WORK_DIR = "/tmp/aider-seed-workspace"
 TASK_FILE = "/tmp/aider-seed-tasks.json"     # Task queue persisted to disk
@@ -146,7 +150,7 @@ def plato_submit(q, a, tags=None):
             headers={"Content-Type": "application/json"},
             method="POST",
         )
-        return json.loads(urllib.request.urlopen(req, timeout=10).read())
+        return json.loads(urllib.request.urlopen(req, timeout=10, context=_SSL_CTX).read())
     except Exception as e:
         print(f"PLATO submit error: {e}")
         return {}
@@ -155,7 +159,7 @@ def plato_history(room="research_log"):
     """Fetch room history."""
     try:
         r = json.loads(
-            urllib.request.urlopen(f"{PLATO}/room/{room}/history", timeout=10).read()
+            urllib.request.urlopen(f"{PLATO}/room/{room}/history", timeout=10, context=_SSL_CTX).read()
         )
         tiles = r.get("tiles", []) if isinstance(r, dict) else r
         return tiles

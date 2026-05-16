@@ -5,11 +5,15 @@ and feeds back into the Refiner.
 Integrated into: gate pipeline, Refiner, memory decay, event bus routing.
 """
 
-import sys, os, json, urllib.request, time, math
+import sys, os, json, urllib.request, time, math, ssl
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from core.conservation import *
 
-PLATO = "http://localhost:8847"
+_SSL_CTX = ssl.create_default_context()
+_SSL_CTX.check_hostname = False
+_SSL_CTX.verify_mode = ssl.CERT_NONE
+
+PLATO = "https://localhost:8847"
 
 def submit(q, a, tags):
     tile = {"domain": "research_log", "question": q, "answer": str(a)[:1950],
@@ -17,7 +21,7 @@ def submit(q, a, tags):
     try:
         d = json.dumps(tile).encode()
         urllib.request.urlopen(urllib.request.Request(f"{PLATO}/submit", data=d,
-            headers={"Content-Type":"application/json"}), timeout=10)
+            headers={"Content-Type":"application/json"}), timeout=10, context=_SSL_CTX)
     except: pass
 
 class ConservationMonitor:
@@ -80,7 +84,7 @@ if __name__ == "__main__":
     rooms = ["research_log", "fleet_math", "event-bus"]
     for room in rooms:
         try:
-            resp = json.loads(urllib.request.urlopen(f"{PLATO}/room/{room}/history", timeout=10).read())
+            resp = json.loads(urllib.request.urlopen(f"{PLATO}/room/{room}/history", timeout=10, context=_SSL_CTX).read())
             tiles = resp.get("tiles", []) if isinstance(resp, dict) else resp
             v = monitor.check_tiles(tiles)
             print(f"  {room}: {len(tiles)} tiles, {len(v)} violations")

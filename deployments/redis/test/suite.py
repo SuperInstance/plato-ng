@@ -7,7 +7,7 @@ def handle(cmd_str):
     if not parts: return "empty command"
     verb = parts[0].lower()
     if verb == "help": return "Commands: help, status, ping, echo"
-    if verb == "status": return f"ROOM: {ROOM} active"
+    if verb == "status": return f"ROOM: {{ROOM}} active"
     if verb == "ping": return "pong"
     if verb == "echo": return " ".join(parts[1:])
-    return f"unknown: {verb}"
+    return f"unknown: {{verb}}"
