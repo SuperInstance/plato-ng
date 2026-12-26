@@ -20,7 +20,7 @@ Usage:
   python3 dungeon_bridge.py --yaml                # YAML output
 """
 
-import json, os, sys, time, hashlib, urllib.request
+import json, os, sys, time, hashlib, ssl, urllib.request
 from typing import Dict, List, Optional
 
 # ── Config ─────────────────────────────────────────────────────────────────
