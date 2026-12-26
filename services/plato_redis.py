@@ -34,7 +34,7 @@ def plato(q, a, tags):
 
 def handle_command(cmd_str):
     """Process a Redis-style command string. Returns response string."""
-    global command_count, store, ttl_index
+    global command_count
     
     command_count += 1
     parts = cmd_str.strip().split()

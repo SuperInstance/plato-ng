@@ -1005,7 +1005,6 @@ _SELF_TEST_RESULTS: Dict[str, bool] = _self_test()
 __all__ = [
     "compile_constraint",
     "load_constraint_file",
-    "ConstellationGate",
     "ConservationLaw",
     "ConservationSpec",
     "GateResult",
